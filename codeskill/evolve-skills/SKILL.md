@@ -16,8 +16,8 @@ description: >-
 |------|------|
 | **codeskill（含本 skill）** | `~/Documents/code/skill/codeskill/<name>/` |
 | **ui-skills** | `~/Documents/code/skill/ui-skills/skills/<name>/` |
-| **其余全局 skill** | `~/.claude/skills/<name>/` |
-| **运行时** | `~/.claude/skills/` → 各 Agent symlink |
+| **其余全局 skill** | `~/.agents/skills/<name>/` |
+| **运行时** | `~/.agents/skills/` → 各 Agent symlink |
 | **Git 全量镜像** | `~/Documents/code/skill/global/`（勿作主编辑源） |
 | **场景路由** | `~/Documents/code/skill/SKILL_ROUTER.md` |
 | **同步脚本** | `~/Documents/code/rule/sync-global-agent-standards.sh` |
@@ -44,7 +44,7 @@ description: >-
 2. **起草**：
    - 属于 `codeskill/`（如 `evolve-skills`、`preview-first-sync`）→ 改 `~/Documents/code/skill/codeskill/<name>/`
    - 属于 ui-skills → 改 `~/Documents/code/skill/ui-skills/skills/<name>/`
-   - 其余 → 改 `~/.claude/skills/<name>/`
+   - 其余 → 改 `~/.agents/skills/<name>/`
    - 优先改 `description`、步骤、反模式；保持 `SKILL.md` < 500 行
 3. **路由**：若新增/改变触发场景，更新 `~/Documents/code/skill/SKILL_ROUTER.md`（及必要时 `global-agent-workflow.mdc`）。
 4. **记录**：说明触发场景、改了哪个文件、为何改。
@@ -73,7 +73,7 @@ description: >-
 **仅全局运行时：**
 
 ```text
-~/.claude/skills/<name>/SKILL.md
+~/.agents/skills/<name>/SKILL.md
 ```
 
 ## 与 writing-skills 的关系
@@ -83,7 +83,7 @@ description: >-
 
 ## 检查清单
 
-- [ ] codeskill 改在 `~/Documents/code/skill/codeskill/`；ui-skills 改在 `ui-skills/skills/`；其余改在 `~/.claude/skills/`
+- [ ] codeskill 改在 `~/Documents/code/skill/codeskill/`；ui-skills 改在 `ui-skills/skills/`；其余改在 `~/.agents/skills/`
 - [ ] `description` 含触发条件
 - [ ] 场景变化已更新 `SKILL_ROUTER.md`（如需要）
 - [ ] 无密钥 / 无项目私有路径硬编码

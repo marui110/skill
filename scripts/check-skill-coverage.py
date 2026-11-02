@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 HOME = Path.home()
-SKILL_ROOT = HOME / ".claude" / "skills"
+SKILL_ROOT = HOME / ".agents" / "skills"
 ROUTER = HOME / "Documents" / "code" / "skill" / "SKILL_ROUTER.md"
 WORKFLOW = HOME / ".cursor" / "rules" / "global-agent-workflow.mdc"
 MANIFEST = HOME / ".cursor" / "rules" / "global-agent-manifest.mdc"

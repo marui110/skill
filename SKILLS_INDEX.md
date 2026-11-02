@@ -1,15 +1,18 @@
 # Skills Index
 
-Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUTER.md`。
+Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global/`。路由：`SKILL_ROUTER.md`。  
+各端：Cursor `~/.cursor/skills` · WorkBuddy `~/.workbuddy/skills` · DeepSeek Harness 原生读 `~/.agents/skills`（全局指令 `~/.dsh/AGENTS.md`）。
 
 | Skill | Source | Description |
 |-------|--------|-------------|
 | `ab-testing` | coreyhaines31/marketingskills | When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. Also use when the us… |
 | `ad-creative` | coreyhaines31/marketingskills | When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid… |
 | `ads` | coreyhaines31/marketingskills | When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platform… |
+| `agent-kb` | user | 个人 Agent 知识库（agent_KB）的查询与入库。当用户要求查知识库、找之前沉淀的决策/踩坑/流程，或说「记一下 / 入库 / 沉淀 / 晋升」时使用。 |
 | `ai-seo` | coreyhaines31/marketingskills | When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user … |
 | `analytics` | coreyhaines31/marketingskills | When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "set up tracking," "GA4… |
 | `api-and-interface-design` | global | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or Graph… |
+| `ask-matt` | global | Ask which skill or flow fits your situation. A router over the skills in this repo. disable-model-invocation: true |
 | `aso` | coreyhaines31/marketingskills | When the user wants to audit or optimize an App Store or Google Play listing. Also use when the user mentions 'ASO audit,' 'app store optimi… |
 | `attribution` | coreyhaines31/marketingskills | When the user wants to figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reco… |
 | `baseline-ui` | ui-skills | Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or pol… |
@@ -23,6 +26,10 @@ Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUT
 | `brainstorming` | global | You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores u… |
 | `break` | jakubkrehel | Renders a component you choose in every state and scenario on a temporary page and stress tests it. |
 | `browser-testing-with-devtools` | global | Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect… |
+| `cavecrew` | global | Decision guide for delegating to caveman-style subagents. Tells the main thread WHEN to spawn `cavecrew-investigator` (locate code), `cavecrew-builder |
+| `caveman` | global | Ultra-compressed communication mode. Cuts output tokens 65% (measured) by speaking like caveman while keeping full technical accuracy. Supports intens |
+| `caveman-compress` | global | Compress natural language memory files (CLAUDE.md, todos, preferences) into caveman format to save input tokens. Preserves all technical substance, co |
+| `caveman-help` | global | Quick-reference card for all caveman modes, skills, and commands. One-shot display, not a persistent mode. Trigger: /caveman-help, "caveman help", "wh |
 | `churn-prevention` | coreyhaines31/marketingskills | When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategie… |
 | `ci-cd-and-automation` | global | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates… |
 | `co-marketing` | coreyhaines31/marketingskills | When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. Use when the user says 'co… |
@@ -33,18 +40,24 @@ Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUT
 | `community-marketing` | coreyhaines31/marketingskills | Build and leverage online communities to drive product growth and brand loyalty. Use when the user wants to create a community strategy, gro… |
 | `competitor-profiling` | coreyhaines31/marketingskills | When the user wants to research, profile, or analyze competitors from their URLs. Also use when the user mentions 'competitor profile,' 'com… |
 | `competitors` | coreyhaines31/marketingskills | When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions 'alte… |
+| `component-canvas` | ui-skills | Build a full-screen, interactive canvas to explore existing UI components and their variants with pan and zoom. |
 | `constraint-driven-development` | global | Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matt… |
 | `content-strategy` | coreyhaines31/marketingskills | When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user me… |
 | `context-engineering` | global | Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when yo… |
 | `context-mode` | mksglu/context-mode | Use context-mode tools (ctx_execute, ctx_execute_file) instead of Bash/cat when processing large outputs. Triggers: "analyze logs", "summari… |
+| `context-mode-ops` | mksglu/context-mode | Manage context-mode GitHub issues, PRs, releases, and marketing with parallel subagent army. Orchestrates 10-20 dynamic agents per task. Use when tria |
 | `copy-editing` | coreyhaines31/marketingskills | When the user wants to edit, review, or improve existing marketing copy, or refresh outdated content. Also use when the user mentions 'edit … |
 | `copywriting` | coreyhaines31/marketingskills | When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pa… |
+| `create-canvas` | ui-skills | Build a freeform canvas to explore, compare, and iterate on anything. |
 | `create-design-md` | ui-skills | Create or update a DESIGN.md from an existing product repository or public website. Use when asked to document an interface's design languag… |
 | `cro` | coreyhaines31/marketingskills | When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing… |
 | `ctx-doctor` | mksglu/context-mode | Run context-mode diagnostics. Checks runtimes, hooks, FTS5, plugin registration, npm and marketplace versions. Trigger: /context-mode:ctx-do… |
 | `ctx-index` | mksglu/context-mode | Index a local file or directory into context-mode's persistent FTS5 knowledge base so future ctx_search calls can retrieve focused snippets … |
+| `ctx-insight` | mksglu/context-mode | Open the context-mode Insight dashboard in your default browser. Insight is the hosted analytics layer for AI-assisted engineering teams — per-enginee |
+| `ctx-purge` | mksglu/context-mode | Purge the context-mode knowledge base. Permanently deletes all indexed content and resets session stats. This is destructive and cannot be undone. Tri |
 | `ctx-search` | mksglu/context-mode | Search context-mode's persistent FTS5 knowledge base for previously indexed local project content, documentation, or session memory. Trigger… |
 | `ctx-stats` | mksglu/context-mode | Show how much context window context-mode saved this session. Displays token consumption, context savings ratio, and per-tool breakdown. Rea… |
+| `ctx-upgrade` | mksglu/context-mode | Update context-mode from GitHub and fix hooks/settings. Pulls latest, builds, installs, updates npm global, configures hooks. Trigger: /context-mode:c |
 | `customer-research` | coreyhaines31/marketingskills | When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions "customer research," "ICP research," "t… |
 | `debugging-and-error-recovery` | global | Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match exp… |
 | `deploy-to-vercel` | global | Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy and give me the link… |
@@ -52,6 +65,23 @@ Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUT
 | `design-review` | global | Run a sharp, prioritized design critique of a UI — a URL, a screenshot/image, or a component file — covering visual hierarchy, typography, s… |
 | `design-taste-frontend` | global | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and shi… |
 | `diagnosing-bugs` | global | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwi… |
+| `dingtalk-aicard` | dingtalk | Create, edit, and validate DingTalk AI Card (A2UI) JSON files offline. Use for cards built from requirements or images, structural protocol errors,  |
+| `dingtalk-aisearch` | dingtalk | AI搜问：人员语义搜索、跨源主题检索与行为回溯。Use when 语义找人，或目标未知时按主题或行为发现内容。原生最近列表走所属产品；完整手机号精确反查走 dingtalk-contact。前缀：dws aisearch。 |
+| `dingtalk-aitable` | dingtalk | 钉钉 AI 表格（多维表）业务操作。Use when 用户需要操作 AI 表格/多维表/Base/Table、应用模式/App 页面/Widget、建表、查写记录、字段、记录评论、评论回复、访问密钥（API Key）、SQL/PostgreSQL/SELECT/JOIN、筛选、排序、公式、模板、批量 |
+| `dingtalk-calendar` | dingtalk | 钉钉日历与会议室。Use when 用户说 约会议/查日程/订会议室/查闲忙/加参会人/改期/取消会议/今天的日程/本周日程/共同空闲。不做视频会议发起/邀请入会/会中控制（走 dingtalk-misc）、AI 听记（走 dingtalk-minutes）、待办任务（走 dingtalk-todo |
+| `dingtalk-chat` | dingtalk | 钉钉群聊与消息。Use when 收发/搜索消息、建群、群治理、Bot/Webhook、文件、AI/A2UI 卡片流式，或仅限 IM 的消息谓词筛选。跨源主题/行为轨迹走 dingtalk-aisearch；DING/班级群走 dingtalk-misc；邮件走 dingtalk-mail。 |
+| `dingtalk-contact` | dingtalk | 钉钉通讯录精确查询。Use when 已有 userId 后查详情、部门、职位或邮箱，按完整手机号反查用户，或查询自己、部门成员及角色。姓名模糊搜索、工号、职责、上下级走 dingtalk-aisearch，拿到 userId 后用本 skill 补详情。命令前缀：dws contact。 |
+| `dingtalk-doc` | dingtalk | 钉钉在线文档（adoc）：查找、读写、块、评论、附件、导入导出、版本、模板、权限、分享、Markdown/JSONML；文档内白板卡片容器的插入、定位、删除。白板图形内容创建或修改走 dingtalk-misc。 |
+| `dingtalk-drive` | dingtalk | 钉钉文件管理（存储层，覆盖钉盘与文档空间）。Use when 用户说 钉盘/文档空间/我的文档中的普通文件或文件夹、查找/最近访问或编辑文档列表/上传/下载/复制/移动/重命名/删除/回收站/权限/评论/元信息，或本地与钉盘文件夹比较、拉取、推送、双向同步；也承接在线文档节点的存储管理。文档正文编辑 |
+| `dingtalk-event` | dingtalk | 钉钉个人 IM、OA 审批、VoIP 通话邀请、待办、互动卡片与好友事件长连接监听。Use when 用户说监听消息/@我/某人/某群/全部消息、已读/撤回/reaction、群成员加入/群成员退出，监听审批任务创建/完成/转交、审批实例发起/抄送/终止/完成、VoIP 通话邀请、待办创建/更新/删 |
+| `dingtalk-mail` | dingtalk | 钉钉邮箱读写、搜索、回复与转发。Use when 用户说发邮件/查邮件/回邮件/转发邮件/未读邮件/邮件搜索/邮箱附件。一句话发邮件时先用 dingtalk-contact 解析并确认收件人，再由本 skill 发送；不做钉钉消息（走 dingtalk-chat）、紧急通知（走 dingtalk-m |
+| `dingtalk-minutes` | dingtalk | 钉钉 AI 听记。Use when 查询或修改听记摘要、完整逐字稿、关键词、标签、行动项、录音、上传、思维导图、发言人洞察、ASR 热词/识别词配置或分享权限。写文档走 dingtalk-doc；建待办走 dingtalk-todo；日程走 dingtalk-calendar。命令前缀：dws mi |
+| `dingtalk-misc` | dingtalk | 钉钉独立白板（白板文件）的创建、绘图、保存和修改；文档内嵌白板仅在已有承载文档 nodeId 和 partId 时提供图形内容读写（dws whiteboard）。两类目标相互独立，不互相推断或切换；文档内白板卡片容器不属于本 skill。长尾产品集合技能，覆盖低频钉钉产品：OA审批查询与处理/法务 |
+| `dingtalk-shared` | dingtalk | 钉钉(DingTalk) MultiSkill 的轻量共享入口。Use when 用户泛称 DWS/钉钉操作但未明确产品、请求跨产品编排、需要 URL 类型预检或产品边界消歧。清晰的单产品操作优先使用对应 dingtalk-* 子 skill；本 skill 只提供全局执行契约和按需 referen |
+| `dingtalk-tag` | dingtalk | 钉钉数字员工的自然语言创建、查询、修改、发布、删除、能力资源、执行状态、本地 Profile 落盘与 DSH 接入。Use when 用户说创建或管理数字员工、改人设/岗位/响应模式、发布或询问下线能力、查执行状态或 trace、管理数字员工 Skill/MCP、把已有数字员工转换为本地 Profi |
+| `dingtalk-todo` | dingtalk | 钉钉待办 / TODO。Use when 用户说 创建待办/TODO/任务提醒/指派任务/标记完成/查待办/紧急待办/循环待办/批量建待办/逾期待办。不做日报周报（走 dingtalk-misc）、审批（走 dingtalk-misc）、日程（走 dingtalk-calendar）。命令前缀：dw |
+| `dingtalk-wiki` | dingtalk | 钉钉知识库与空间管理。Use when 用户明确说 知识库/wiki/创建、查找或列出知识库/命名的团队知识空间/个人知识库/知识库成员/库内节点创建、列表、搜索、复制、移动、删除或知识库动态。仅说“文档空间/我的文档”不触发：普通存储管理与全局文件搜索走 dingtalk-drive；节点正文读写 |
+| `directory-submissions` | coreyhaines31/marketingskills | When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and discove |
 | `dispatching-parallel-agents` | global | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
 | `documentation-and-adrs` | global | Records decisions and documentation. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, w… |
 | `domain-modeling` | global | Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiquitous language, record an archi… |
@@ -62,6 +92,7 @@ Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUT
 | `evolve-skills` | codeskill | Evolve global Agent Skills from corrections, repeated failures, or reusable workflows. Use when the user corrects the agent, asks to improve… |
 | `executing-plans` | global | Use when you have a written implementation plan to execute in a separate session with review checkpoints |
 | `explain-interface` | jakubkrehel | Helps you figure out how something was built on the web. |
+| `find-skills` | vercel-labs/skills | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or e |
 | `finishing-a-development-branch` | global | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work |
 | `fixing-accessibility` | ui-skills | Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use w… |
 | `fixing-metadata` | ui-skills | Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD stru… |
@@ -72,10 +103,14 @@ Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUT
 | `frontend-ui-engineering` | global | Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components,… |
 | `full-output-enforcement` | global | Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits clea… |
 | `git-workflow-and-versioning` | global | Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitt… |
+| `global-agent-standards` | global | 全局工程规范入口（Cursor global-*.mdc 的镜像）。改代码、改 UI、提交、新建项目、跨 Agent 同步前读本 skill 取规则路径与工作流；纯问答/闲聊不要加载。 |
 | `graphify` | global | Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, wher… |
+| `grilling` | global | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrase |
+| `handoff` | global | Compact the current conversation into a handoff document for another agent to pick up. argument-hint: "What will the next session be used for?" disabl |
 | `idea-refine` | global | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, whe… |
 | `image` | coreyhaines31/marketingskills | When the user wants to create, generate, edit, or optimize images for marketing — blog heroes, social graphics, product mockups, profile ban… |
 | `impeccable` | global | Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, e… |
+| `implement` | global | "Implement a piece of work based on a spec or set of tickets." disable-model-invocation: true |
 | `improve-codebase-architecture` | global | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
 | `improve-ui` | ui-skills | Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-contained implementation pl… |
 | `incremental-implementation` | global | Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or w… |
@@ -87,6 +122,7 @@ Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUT
 | `lead-magnets` | coreyhaines31/marketingskills | When the user wants to create, plan, or optimize a lead magnet for email capture or lead generation. Also use when the user mentions "lead m… |
 | `lean-build` | global | Build feature work with high overbuilding risk. Use for new behavior, product slices, or integrations where repository reuse, strict scope, … |
 | `local-shell-tooling-portability` | codeskill | Write shell scripts and CLI wrappers that survive a user's Mac terminal: bash 3.2 restrictions, zsh word-splitting differences, proxy-breaki… |
+| `marketing-council` | coreyhaines31/marketingskills | When the user wants multiple expert perspectives on a marketing question — a simulated board of advisors staffed by legendary marketers (Seth Godin,  |
 | `marketing-ideas` | coreyhaines31/marketingskills | When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the user asks for 'marketi… |
 | `marketing-loops` | coreyhaines31/marketingskills | When the user wants to set up a recurring, self-running marketing workflow — a repeatable loop an AI agent runs on a cadence (weekly, daily,… |
 | `marketing-plan` | coreyhaines31/marketingskills | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. Also use when the user mention… |
@@ -104,6 +140,7 @@ Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUT
 | `ponytail-audit` | global | Whole-repo audit for over-engineering. Like ponytail-review, but scans the entire codebase instead of a diff: a ranked list of what to delet… |
 | `ponytail-review` | global | Code review focused exclusively on over-engineering. Finds what to delete: reinvented standard library, unneeded dependencies, speculative a… |
 | `popups` | coreyhaines31/marketingskills | When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also use when the user me… |
+| `prd-writer` | global | 用于撰写标准、详细的产品需求文档。当用户提到"PRD"、"需求文档"、"产品规划"、"功能设计"、"需求分析"等产品管理相关话题时触发。适用于创作或评审PRD/MRD/BRD/用户故事等产品文档；诊断产品问题（留存低、转化差、增长瓶颈）并给出可执行策略。 |
 | `preview-first-sync` | codeskill | 实现「预览先展示、异步入库」三层缓存模式。用于 AI 生成内容需即时 UI 反馈、Radar/Insight 类批量生成、或用户要求 preview-first / optimistic display 时。 |
 | `pricing` | coreyhaines31/marketingskills | When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions 'pricing,' 'pricing ti… |
 | `prod-error-layered-triage` | codeskill | Triage production errors by layer before touching code: client stale JS, runtime env, data/dialect, build/minifier. Use when production show… |
@@ -114,6 +151,18 @@ Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUT
 | `receiving-code-review` | global | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable -… |
 | `redesign-existing-projects` | global | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design s… |
 | `referrals` | coreyhaines31/marketingskills | When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. Also use when the user… |
+| `remotion-best-practices` | remotion | Router for all Remotion skills |
+| `remotion-captions` | remotion | Transcribing, displaying and animating captions |
+| `remotion-create` | remotion | Create a new Remotion video |
+| `remotion-docs` | remotion | Search Remotion documentation |
+| `remotion-interactivity` | remotion | Structure Remotion markup for interactivity |
+| `remotion-maps` | remotion | Remotion Map animation knowledge |
+| `remotion-markup` | remotion | Content, animation and effects best practices |
+| `remotion-multimedia` | remotion | Interacting with Mediabunny |
+| `remotion-render` | remotion | Export a Remotion video |
+| `remotion-saas` | remotion | Build an app with Remotion |
+| `remotion-studio` | remotion | Preview a Remotion video |
+| `remotion-upgrade` | remotion | Upgrade Remotion, and related packages |
 | `requesting-code-review` | global | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
 | `research` | global | Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a… |
 | `resolving-merge-conflicts` | global | Use when you need to resolve an in-progress git merge/rebase conflict. |
@@ -138,7 +187,11 @@ Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUT
 | `supabase-postgres-best-practices` | global | Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, … |
 | `surgical-patch` | global | Fix bugs and small behavior changes at the narrowest responsible layer. Use when regression proof, preserved surrounding behavior, and task-… |
 | `systematic-debugging` | global | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
+| `teach` | global | Teach the user a new skill or concept, within this workspace. disable-model-invocation: true argument-hint: "What would you like to learn about?" |
 | `test-driven-development` | global | Use when implementing any feature or bugfix, before writing implementation code |
+| `to-spec` | global | Turn the current conversation into a spec and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed. |
+| `to-tickets` | global | Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tr |
+| `triage` | global | Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs. disable-mode |
 | `ui-skills-root` | ui-skills | Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI. |
 | `using-agent-skills` | global | Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow applies to the piece of … |
 | `using-git-worktrees` | global | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated wo… |
@@ -150,6 +203,7 @@ Runtime: `~/.claude/skills`（149）。镜像：`global/`。路由：`SKILL_ROUT
 | `vercel-react-best-practices` | global | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refacto… |
 | `verification-before-completion` | global | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and … |
 | `video` | coreyhaines31/marketingskills | When the user wants to create, generate, or produce video content using AI tools or programmatic frameworks. Also use when the user mentions… |
+| `wayfinder` | global | Plan a huge chunk of work — more than one agent session can hold — as a shared map of decision tickets on your issue tracker, and resolve them one at  |
 | `web-design-guidelines` | global | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX"… |
 | `writing-plans` | global | Use when you have a spec or requirements for a multi-step task, before touching code |
 | `writing-skills` | global | Use when creating new skills, editing existing skills, or verifying skills work before deployment |

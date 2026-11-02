@@ -951,9 +951,9 @@ const registrySource: RegistrySourceSkill[] = [
     user: "nextlevelbuilder",
     repo: "ui-ux-pro-max-skill",
     rawUrl:
-      "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/ui-ux-pro-max/SKILL.md",
+      "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.agents/skills/ui-ux-pro-max/SKILL.md",
     githubUrl:
-      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md",
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.agents/skills/ui-ux-pro-max/SKILL.md",
     name: "ui-ux-pro-max",
     topics: ["visual", "systems", "frontend"],
     description:
@@ -990,9 +990,9 @@ const registrySource: RegistrySourceSkill[] = [
     user: "Dammyjay93",
     repo: "interface-design",
     rawUrl:
-      "https://raw.githubusercontent.com/Dammyjay93/interface-design/main/.claude/skills/interface-design/SKILL.md",
+      "https://raw.githubusercontent.com/Dammyjay93/interface-design/main/.agents/skills/interface-design/SKILL.md",
     githubUrl:
-      "https://github.com/Dammyjay93/interface-design/blob/main/.claude/skills/interface-design/SKILL.md",
+      "https://github.com/Dammyjay93/interface-design/blob/main/.agents/skills/interface-design/SKILL.md",
     name: "interface-design",
     topics: ["visual", "systems", "interaction"],
     description:

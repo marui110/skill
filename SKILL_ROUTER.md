@@ -1,7 +1,17 @@
 # Skill Router — 场景 → Skill
 
-命中意图时**自动**读 `~/.claude/skills/<name>/SKILL.md`（各端 symlink 同名）。  
+命中意图时**自动**读 `~/.agents/skills/<name>/SKILL.md`（canonical 库，各端 symlink 同名）。  
 全量目录见 [SKILLS_INDEX.md](./SKILLS_INDEX.md)。Meta：`using-agent-skills`。
+
+## 本机端（2026-11）
+
+| 端 | 全局入口 | skill 位置 |
+|----|----------|-----------|
+| **WorkBuddy** | `~/.workbuddy/` | `~/.workbuddy/skills`（symlink 指向 `~/.agents/skills/*`）；项目级 `.workbuddy/` |
+| **DeepSeek Harness** | `~/.dsh/AGENTS.md`（全局指令）+ 工作区 `AGENTS.md` | 原生读 `~/.agents/skills`（rank 500），无需部署 |
+| **Cursor** | `~/.cursor/rules/global-*.mdc` | `~/.cursor/skills`（symlink） |
+
+已移除（本机未安装）：Claude Code · Codex · VS Code Copilot · CC Switch · Trae · Windsurf · Gemini CLI · opencode。
 
 > **「全面」≠ 每轮读完全部 skill。**  
 > 全面 = 每个已安装 skill 在本表有**可触达触发条件**；合理 = 分层限流；自动 = 命中即 Read，不必等用户点名。
@@ -97,6 +107,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 创建 / 编辑 skill | `writing-skills` |
 | 需求不清 | `interview-me` |
 | 概念发散 | `idea-refine` / `brainstorming` |
+| PRD / 需求文档 / 产品规划 / 功能设计 | `prd-writer` |
 | Spec | `spec-driven-development` |
 | 质量契约 | `constraint-driven-development` |
 | 计划 | `writing-plans` / `executing-plans` / `planning-and-task-breakdown` |
@@ -156,6 +167,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | UI 细节 / 排版 / 色 / 布局 / a11y / 产品文案 | `better-ui` / `better-typography` / `better-colors` / `better-layout` / `better-accessibility` / `better-writing` | L2（单项） |
 | DESIGN.md / a11y·meta·motion 修复 | `create-design-md` / `fixing-accessibility` / `fixing-metadata` / `fixing-motion-performance` | L2 |
 | 设计批判 / Web 指南 | `design-review` / `web-design-guidelines` | L2 |
+| 画布式探索（组件全景 / 自由比较） | `component-canvas` / `create-canvas` | L2 |
 | Framer Motion | `framer-motion-patterns` | L2 |
 | 生产级 UI 工程 | `frontend-ui-engineering` | L2（明确工程化时） |
 | 大改版 / 品味重建 | `redesign-existing-projects` / `impeccable` / `design-taste-frontend` / `frontend-design` | **L3 点名** |
@@ -202,10 +214,47 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | Supabase | `supabase` / `supabase-postgres-best-practices` |
 | 浏览器测试 | `playwright-skill` / `browser-testing-with-devtools` |
 | SaaS 脚手架 | `nextjs-saas-feature-scaffold` / `shadcn-app-components` / `preview-first-sync` / `saas-tenant-membership` |
+| 全局规范入口（镜像 `global-*.mdc`） | `global-agent-standards` |
+| 个人知识库查询 / 入库 | `agent-kb` |
 
-## 已卸载（禁止调用）
+### 钉钉（dingtalk 系列，需 DWS CLI）
 
-`context-mode-ops` · `ctx-insight` · `ctx-purge` · `ctx-upgrade` · `find-skills` · `remotion-best-practices` · `remotion-create` · `remotion-docs` · `remotion-interactivity` · `remotion-maps` · `remotion-markup` · `remotion-multimedia` · `remotion-render` · `remotion-saas` · `remotion-studio` · `ask-matt` · `cavecrew` · `caveman` · `caveman-compress` · `caveman-help` · `directory-submissions` · `grilling` · `handoff` · `implement` · `marketing-council` · `teach` · `to-spec` · `to-tickets` · `triage` · `wayfinder`
+| 场景 | Skill |
+|------|--------|
+| 消息 / 群聊 | `dingtalk-chat` |
+| AI 卡片 | `dingtalk-aicard` |
+| 文档 / 表格 / 多维表 | `dingtalk-doc` / `dingtalk-aitable` |
+| 日程 / 待办 / 会议 | `dingtalk-calendar` / `dingtalk-todo` / `dingtalk-minutes` |
+| 通讯录 / 标签 | `dingtalk-contact` / `dingtalk-tag` |
+| 云盘 / 知识库 | `dingtalk-drive` / `dingtalk-wiki` |
+| 语义搜索 / 事件 | `dingtalk-aisearch` / `dingtalk-event` |
+| 邮件 / 分享 / 杂项 | `dingtalk-mail` / `dingtalk-shared` / `dingtalk-misc` |
+
+## 通用工作流（spec / ticket / 交接）
+
+| 场景 | Skill |
+|------|--------|
+| 不知道用哪个 skill | `ask-matt`（仓库内导航）/ `find-skills`（跨仓库搜索） |
+| 对话落成 spec | `to-spec` → `to-tickets` |
+| 按 spec / ticket 实施 | `implement` |
+| issue / 外部 PR 分流 | `triage` |
+| 大块工作（跨多会话）拆解 | `wayfinder` |
+| 会话交接给下一个 agent | `handoff` |
+| 计划压测 / 逼问式review | `grilling` |
+| 工作区内教学 | `teach` |
+| 超压缩输出（省 token） | `caveman` / `caveman-compress` / `caveman-help` / `cavecrew` |
+
+## Remotion（视频）
+
+`remotion-best-practices`（总路由）→ 建片 `remotion-create` · 预览 `remotion-studio` · 导出 `remotion-render` · 文案结构 `remotion-markup` · 交互 `remotion-interactivity` · 素材 `remotion-multimedia` · 字幕 `remotion-captions` · 地图 `remotion-maps` · 应用集成 `remotion-saas` · 文档 `remotion-docs` · 升级 `remotion-upgrade`。**L3 点名**，日常不自动加载。
+
+## 上下文治理（context-mode 附属）
+
+`context-mode-ops`（多 agent 协作编排）· `ctx-insight`（用量洞察）· `ctx-purge`（清理）· `ctx-upgrade`（升级）。与 `context-mode` / `ctx-doctor` / `ctx-index` / `ctx-search` / `ctx-stats` 同族，按需点名。
+
+## 营销扩展
+
+`marketing-council`（名人顾问团模拟，只定方向不执行）· `directory-submissions`（目录/收录站投稿）。
 
 ## 选用原则
 
@@ -215,7 +264,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 4. UI 默认栈优先；营销短名与大改版视觉 skill 默认 L3。  
 5. 禁止手改 `~/.cursor/skills-cursor/`。  
 6. 改 skill 后跑 `~/Documents/code/rule/sync-global-agent-standards.sh`；日常更新用 `daily-sync.sh`。  
-7. **已卸载** skill 禁止调用；勿因 lock 残留条目重装，除非用户明确要求。
+7. Remotion / caveman / 通用工作流类默认 **L3 点名**，不自动触发；`caveman` 系列只在用户明确要求压缩输出时用。
 
 ## 维护
 
