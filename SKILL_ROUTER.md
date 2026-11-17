@@ -8,10 +8,9 @@
 | 端 | 全局入口 | skill 位置 |
 |----|----------|-----------|
 | **WorkBuddy** | `~/.workbuddy/` | `~/.workbuddy/skills`（symlink 指向 `~/.agents/skills/*`）；项目级 `.workbuddy/` |
-| **DeepSeek Harness** | `~/.dsh/AGENTS.md`（全局指令）+ 工作区 `AGENTS.md` | 原生读 `~/.agents/skills`（rank 500），无需部署 |
 | **Cursor** | `~/.cursor/rules/global-*.mdc` | `~/.cursor/skills`（symlink） |
 
-已移除（本机未安装）：Claude Code · Codex · VS Code Copilot · CC Switch · Trae · Windsurf · Gemini CLI · opencode。
+已移除（本机未安装）：Claude Code · Codex · VS Code Copilot · CC Switch · Trae · Windsurf · Gemini CLI · opencode · DeepSeek Harness。
 
 > **「全面」≠ 每轮读完全部 skill。**  
 > 全面 = 每个已安装 skill 在本表有**可触达触发条件**；合理 = 分层限流；自动 = 命中即 Read，不必等用户点名。

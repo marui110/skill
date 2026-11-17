@@ -1,7 +1,7 @@
 # Skills Index
 
 Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global/`。路由：`SKILL_ROUTER.md`。  
-各端：Cursor `~/.cursor/skills` · WorkBuddy `~/.workbuddy/skills` · DeepSeek Harness 原生读 `~/.agents/skills`（全局指令 `~/.dsh/AGENTS.md`）。
+各端：Cursor `~/.cursor/skills` · WorkBuddy `~/.workbuddy/skills`。
 
 | Skill | Source | Description |
 |-------|--------|-------------|

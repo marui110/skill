@@ -5,7 +5,7 @@ description: 个人 Agent 知识库（agent_KB）的查询与入库。当用户�
 
 # agent_KB — 个人 Agent 知识库
 
-用户将 `/Users/rui/Documents/code/agent_KB` 作为默认知识库（跨 WorkBuddy / DeepSeek Harness / Cursor 共用）。
+用户将 `/Users/rui/Documents/code/agent_KB` 作为默认知识库（跨 WorkBuddy / Cursor 共用）。
 
 ## 行为协议
 

@@ -7,7 +7,6 @@ interface:
 policy:
   products:
   - chatgpt
-  - deepseek-harness
   - api
   - atlas
   allow_implicit_invocation: true

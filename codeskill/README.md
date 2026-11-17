@@ -19,11 +19,10 @@
 ~/Documents/code/skill/codeskill/*        →  ~/.agents/skills/*   (rsync, canonical)
 ~/Documents/code/skill/ui-skills/skills/* →  ~/.agents/skills/*   (rsync, canonical)
 ~/.agents/skills/*                        →  ~/.cursor/skills, ~/.workbuddy/skills   (symlink)
-~/.agents/skills/*                        →  DeepSeek Harness 原生读取（rank 500，无需部署）
 ~/.agents/skills/*                        →  ~/Documents/code/skill/global/*   (全量镜像)
 ```
 
-本机端：Cursor（`~/.cursor/skills`）· WorkBuddy（`~/.workbuddy/skills`）· DeepSeek Harness（`~/.dsh/AGENTS.md` + 原生读 `~/.agents/skills`）。  
+本机端：Cursor（`~/.cursor/skills`）· WorkBuddy（`~/.workbuddy/skills`）。  
 已移除（本机未安装）：Claude Code · Codex · VS Code Copilot · CC Switch · Trae。
 
 场景路由：`../SKILL_ROUTER.md` · 全量目录：`../SKILLS_INDEX.md`
