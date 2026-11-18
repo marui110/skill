@@ -262,12 +262,12 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 3. Process skill（brainstorming / systematic-debugging / investigate-first）先于实现类。  
 4. UI 默认栈优先；营销短名与大改版视觉 skill 默认 L3。  
 5. 禁止手改 `~/.cursor/skills-cursor/`。  
-6. 改 skill 后跑 `~/Documents/code/rule/sync-global-agent-standards.sh`；日常更新用 `daily-sync.sh`。  
+6. 改 skill 后跑 `~/Documents/我的代码/rule/sync-global-agent-standards.sh`；日常更新用 `daily-sync.sh`。  
 7. Remotion / caveman / 通用工作流类默认 **L3 点名**，不自动触发；`caveman` 系列只在用户明确要求压缩输出时用。
 
 ## 维护
 
 ```bash
-python3 ~/Documents/code/skill/scripts/check-skill-coverage.py
-~/Documents/code/rule/sync-global-agent-standards.sh
+python3 ~/Documents/我的代码/skill/scripts/check-skill-coverage.py
+~/Documents/我的代码/rule/sync-global-agent-standards.sh
 ```

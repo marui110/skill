@@ -1,15 +1,15 @@
 ---
 name: agent-kb
-description: 个人 Agent 知识库（agent_KB）的查询与入库。当用户要求查知识库、找之前沉淀的决策/踩坑/流程、或说「记一下 / 入库 / 沉淀 / 晋升」时使用。库根：/Users/rui/Documents/code/agent_KB
+description: 个人 Agent 知识库（agent_KB）的查询与入库。当用户要求查知识库、找之前沉淀的决策/踩坑/流程、或说「记一下 / 入库 / 沉淀 / 晋升」时使用。库根：/Users/rui/Documents/我的代码/agent_KB
 ---
 
 # agent_KB — 个人 Agent 知识库
 
-用户将 `/Users/rui/Documents/code/agent_KB` 作为默认知识库（跨 WorkBuddy / Cursor 共用）。
+用户将 `/Users/rui/Documents/我的代码/agent_KB` 作为默认知识库（跨 WorkBuddy / Cursor 共用）。
 
 ## 行为协议
 
-唯一行为源：`/Users/rui/Documents/code/agent_KB/AGENTS.md`。执行任何库操作前先读它。
+唯一行为源：`/Users/rui/Documents/我的代码/agent_KB/AGENTS.md`。执行任何库操作前先读它。
 
 ## 查询
 

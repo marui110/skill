@@ -4,7 +4,7 @@ Full copy of `~/.agents/skills` for Git backup.
 
 - **Do not edit here** as the primary source.
 - Edit `../codeskill/<name>/` for engineering skills, `../ui-skills/skills/<name>/` for UI Skills, or `~/.agents/skills/<name>/` for other globals.
-- Then run `~/Documents/code/rule/sync-global-agent-standards.sh`.
+- Then run `~/Documents/我的代码/rule/sync-global-agent-standards.sh`.
 
 ## 本机端（2026-11）
 

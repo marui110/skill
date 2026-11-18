@@ -13,13 +13,13 @@
 
 ## 同步
 
-由 `~/Documents/code/rule/sync-global-agent-standards.sh` 部署：
+由 `~/Documents/我的代码/rule/sync-global-agent-standards.sh` 部署：
 
 ```
-~/Documents/code/skill/codeskill/*        →  ~/.agents/skills/*   (rsync, canonical)
-~/Documents/code/skill/ui-skills/skills/* →  ~/.agents/skills/*   (rsync, canonical)
+~/Documents/我的代码/skill/codeskill/*        →  ~/.agents/skills/*   (rsync, canonical)
+~/Documents/我的代码/skill/ui-skills/skills/* →  ~/.agents/skills/*   (rsync, canonical)
 ~/.agents/skills/*                        →  ~/.cursor/skills, ~/.workbuddy/skills   (symlink)
-~/.agents/skills/*                        →  ~/Documents/code/skill/global/*   (全量镜像)
+~/.agents/skills/*                        →  ~/Documents/我的代码/skill/global/*   (全量镜像)
 ```
 
 本机端：Cursor（`~/.cursor/skills`）· WorkBuddy（`~/.workbuddy/skills`）。  
@@ -30,7 +30,7 @@
 ## 编辑
 
 - 改本目录下的 `SKILL.md`（及 `references/` 等）
-- 运行 `~/Documents/code/rule/sync-global-agent-standards.sh`
+- 运行 `~/Documents/我的代码/rule/sync-global-agent-standards.sh`
 - **不要**只在 `../global/` 里改（会被覆盖）
 
 其余非 codeskill 的全局 skill 直接维护在 `~/.agents/skills/`。

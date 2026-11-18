@@ -1,7 +1,7 @@
 # Agent Instructions — Global Agent Standards
 
 > 本文件聚合 WorkBuddy / Cursor 共用的全局规则、Skills 路由与 agent_KB 协议。
-> 权威源：`~/.cursor/rules/global-*.mdc`、`~/Documents/code/skill/SKILL_ROUTER.md`、`~/Documents/code/agent_KB/AGENTS.md`
+> 权威源：`~/.cursor/rules/global-*.mdc`、`~/Documents/我的代码/skill/SKILL_ROUTER.md`、`~/Documents/我的代码/agent_KB/AGENTS.md`
 
 ## 资源路径
 
@@ -9,9 +9,9 @@
 |------|------|------|
 | 全局规则 | `~/.cursor/rules/global-*.mdc` | 12 个 `.mdc` 规则文件（Cursor 直读） |
 | Skills 目录 | `~/.agents/skills/`（canonical）→ `~/.cursor/skills`、`~/.workbuddy/skills` | 150+ skills，每个含 `SKILL.md` |
-| 场景路由 | `~/Documents/code/skill/SKILL_ROUTER.md` | 意图 → Skill 映射表 |
-| 全量目录 | `~/Documents/code/skill/SKILLS_INDEX.md` | 所有 skill 索引 |
-| 知识库 | `~/Documents/code/agent_KB/` | 协议见 `AGENTS.md` |
+| 场景路由 | `~/Documents/我的代码/skill/SKILL_ROUTER.md` | 意图 → Skill 映射表 |
+| 全量目录 | `~/Documents/我的代码/skill/SKILLS_INDEX.md` | 所有 skill 索引 |
+| 知识库 | `~/Documents/我的代码/agent_KB/` | 协议见 `AGENTS.md` |
 
 **本机端**：WorkBuddy（`~/.workbuddy/`，项目级 `.workbuddy/`）· Cursor（`~/.cursor/`）。  
 **已移除**（本机未安装）：Claude Code · Codex · VS Code Copilot · CC Switch · Trae · Windsurf · Gemini CLI · opencode。
@@ -140,16 +140,16 @@
 
 ## agent_KB 协议
 
-- 根目录：`~/Documents/code/agent_KB/`（→ `~/Documents/code/agent_KB`）
+- 根目录：`~/Documents/我的代码/agent_KB/`（→ `~/Documents/我的代码/agent_KB`）
 - 协议文件：`AGENTS.md`（唯一行为源）
 - **默认可写仅 `inbox/`**；正式区（memory / playbooks / profile）需用户确认
 - 分区：`inbox/`、`memory/`、`playbooks/`、`profile/`、`projects/`、`raw/`（只读源）、`_meta/index`（内容目录）
 - 会话开始：读 `_meta/index.md`、`profile/preferences.md`、相关 `playbooks/`、对应 `projects/*.md`
 - 有价值结论 / 查询答案写入 `inbox/`（除非用户禁止）
-- **新建或打开 `~/Documents/code/` 下未挂接仓**：立即  
-  `~/Documents/code/agent_KB/scripts/hook-project.sh <dir>`（创建完整 `AGENTS.md`）
-- 工具备份：`~/Documents/code/rule/agent_KB/README.md`
-- 同步：`~/Documents/code/rule/sync-global-agent-standards.sh`
+- **新建或打开 `~/Documents/我的代码/` 下未挂接仓**：立即  
+  `~/Documents/我的代码/agent_KB/scripts/hook-project.sh <dir>`（创建完整 `AGENTS.md`）
+- 工具备份：`~/Documents/我的代码/rule/agent_KB/README.md`
+- 同步：`~/Documents/我的代码/rule/sync-global-agent-standards.sh`
 
 ## UI Skills 自动启动
 
@@ -164,6 +164,6 @@
 ## Skill 自动调用
 
 1. 意图不明 → 读 `using-agent-skills`
-2. 意图明确 → 按 `~/Documents/code/skill/SKILL_ROUTER.md` 选 **1 个 L1 主 skill**，先 Read `SKILL.md` 再动手
+2. 意图明确 → 按 `~/Documents/我的代码/skill/SKILL_ROUTER.md` 选 **1 个 L1 主 skill**，先 Read `SKILL.md` 再动手
 3. UI → 先 `ui-skills-root`；生产报错 → 先 `prod-error-layered-triage`
 4. 禁止同轮多个 L1；完整协议见 Router「自动调用协议」

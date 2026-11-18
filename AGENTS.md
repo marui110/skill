@@ -13,7 +13,7 @@ canonical skill 库：`~/.agents/skills`；本仓 `global/` 是它的 Git 镜像
 
 ## 个人知识库
 
-- 根目录：`/Users/rui/Documents/code/agent_KB`
-- 协议：`/Users/rui/Documents/code/agent_KB/AGENTS.md`
-- 本项目页：`/Users/rui/Documents/code/agent_KB/projects/skill.md`
+- 根目录：`/Users/rui/Documents/我的代码/agent_KB`
+- 协议：`/Users/rui/Documents/我的代码/agent_KB/AGENTS.md`
+- 本项目页：`/Users/rui/Documents/我的代码/agent_KB/projects/skill.md`
 - 写入：仅 `inbox/`；正式区需用户确认晋升

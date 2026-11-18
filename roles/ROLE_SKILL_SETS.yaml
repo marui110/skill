@@ -1,0 +1,154 @@
+# 角色 → Skill 精选集（运行时只装子集，禁止把 global/ 全量 203 装进 ~/.agents/skills）
+# 权威路由场景表仍是 ../SKILL_ROUTER.md；本文件解决「目录税」与 Cursor Subagent 委派。
+# 源解析优先级：codeskill/ > ui-skills/skills/ > global/
+# 路径：/Users/rui/Documents/我的代码/skill
+
+version: 1
+updated: 2026-11-18
+
+# 各角色会话都可用；不计入「某一个角色独有」
+shared:
+  - using-agent-skills
+  - evolve-skills
+  - writing-skills
+  - agent-kb
+  - global-agent-standards
+
+# 钉钉协作（本机已在 ~/.agents/skills；单独成包，便于启停）
+collab:
+  - dingtalk-shared
+  - dingtalk-chat
+  - dingtalk-aicard
+  - dingtalk-doc
+  - dingtalk-aitable
+  - dingtalk-calendar
+  - dingtalk-todo
+  - dingtalk-minutes
+  - dingtalk-contact
+  - dingtalk-tag
+  - dingtalk-drive
+  - dingtalk-wiki
+  - dingtalk-aisearch
+  - dingtalk-event
+  - dingtalk-mail
+  - dingtalk-misc
+
+roles:
+  product:
+    title: 产品
+    description: PRD / 需求澄清 / 规划 / 领域建模。Use when 产品规划、写 PRD、澄清需求、拆计划。
+    skills:
+      - prd-writer
+      - idea-refine
+      - brainstorming
+      - interview-me
+      - constraint-driven-development
+      - writing-plans
+      - planning-and-task-breakdown
+      - research
+      - domain-modeling
+
+  design:
+    title: 设计
+    description: UI / 视觉 / 去 AI 味 / DESIGN.md。Use when 做界面、改视觉、设计评审。
+    skills:
+      - ui-skills-root
+      - baseline-ui
+      - improve-ui
+      - create-design-md
+      - fixing-accessibility
+      - fixing-metadata
+      - fixing-motion-performance
+      - design-review
+      - web-design-guidelines
+      - better-interface
+      - better-ui
+      - better-typography
+      - better-colors
+      - better-layout
+      - better-accessibility
+      - better-writing
+      - framer-motion-patterns
+
+  dev:
+    title: 开发
+    description: 实现 / 调试 / SaaS 脚手架 / 薄切片。Use when 写代码、修 bug、脚手架、并行子代理。
+    skills:
+      - spec-driven-development
+      - test-driven-development
+      - lean-build
+      - surgical-patch
+      - systematic-debugging
+      - investigate-first
+      - incremental-implementation
+      - subagent-driven-development
+      - dispatching-parallel-agents
+      - executing-plans
+      - writing-plans
+      - safe-refactor
+      - code-simplification
+      - codebase-design
+      - api-and-interface-design
+      - nextjs-saas-feature-scaffold
+      - shadcn-app-components
+      - preview-first-sync
+      - saas-tenant-membership
+      - framer-motion-patterns
+      - vercel-react-best-practices
+      - vercel-composition-patterns
+      - using-git-worktrees
+      - finishing-a-development-branch
+      - source-driven-development
+      - doubt-driven-development
+
+  test:
+    title: 测试
+    description: TDD / 验收 / 浏览器测 / 代码审查。Use when 写测、跑测、验收、评审。
+    skills:
+      - test-driven-development
+      - verification-before-completion
+      - playwright-skill
+      - browser-testing-with-devtools
+      - code-review-and-quality
+      - requesting-code-review
+      - receiving-code-review
+      - diagnosing-bugs
+      - debugging-and-error-recovery
+      - investigate-first
+
+  ops:
+    title: 运维
+    description: 部署 / CI / 生产排查 / 配置真相源。Use when 上线、部署、生产报错、多环境配置。
+    skills:
+      - deploy-to-vercel
+      - vercel-post-deploy-verify
+      - vercel-cli-with-tokens
+      - vercel-optimize
+      - ci-cd-and-automation
+      - shipping-and-launch
+      - prod-error-layered-triage
+      - runtime-config-source-of-truth
+      - encrypted-credential-cross-env-migration
+      - local-shell-tooling-portability
+      - observability-and-instrumentation
+      - git-workflow-and-versioning
+
+  presales:
+    title: 售前
+    description: 方案 / 竞品 / 营销文案 / 销售赋能。Use when 售前方案、竞品对比、报价叙事、营销立项。
+    skills:
+      - product-marketing
+      - competitor-profiling
+      - competitors
+      - copywriting
+      - copy-editing
+      - sales-enablement
+      - offers
+      - customer-research
+      - cold-email
+      - marketing-plan
+      - marketing-ideas
+      - seo-audit
+      - site-architecture
+      - cro
+      - research
