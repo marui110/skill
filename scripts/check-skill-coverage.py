@@ -8,7 +8,7 @@ from pathlib import Path
 
 HOME = Path.home()
 SKILL_ROOT = HOME / ".agents" / "skills"
-ROUTER = HOME / "Documents" / "code" / "skill" / "SKILL_ROUTER.md"
+ROUTER = Path("/Users/rui/Documents/我的代码/skill") / "SKILL_ROUTER.md"
 WORKFLOW = HOME / ".cursor" / "rules" / "global-agent-workflow.mdc"
 MANIFEST = HOME / ".cursor" / "rules" / "global-agent-manifest.mdc"
 
