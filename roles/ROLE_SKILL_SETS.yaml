@@ -71,6 +71,7 @@ roles:
       - better-accessibility
       - better-writing
       - framer-motion-patterns
+      - modern-web-guidance
 
   dev:
     title: 开发
@@ -109,6 +110,8 @@ roles:
       - database-schema-designer
       - senior-architect
       - gstack
+      - modern-web-guidance
+      - chrome-extensions
 
   test:
     title: 测试

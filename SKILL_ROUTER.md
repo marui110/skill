@@ -73,6 +73,8 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 实体关系 / 表结构 / 约束索引 | `database-schema-designer` |
 | 监控看板 / 告警与噪声梳理 | `observability-designer` |
 | 系统边界 / 外部关系 / 概念设计 | `architecture-designer` |
+| 现代 Web API / CSS 新特性 / 弹窗滚动表单性能 | `modern-web-guidance` |
+| Chrome 扩展 / manifest V3 / Web Store 发布 | `chrome-extensions` |
 | UI（默认） | `ui-skills-root` → `baseline-ui` / `improve-ui` |
 | 界面全面 polish（细则） | `better-interface`（L2，叠在 UI 默认栈后） |
 | UI 美学批判 | `design-review`（L2） |

@@ -62,7 +62,8 @@
         "better-layout",
         "better-accessibility",
         "better-writing",
-        "framer-motion-patterns"
+        "framer-motion-patterns",
+        "modern-web-guidance"
       ]
     },
     "dev": {
@@ -100,7 +101,9 @@
         "saga-orchestration",
         "database-schema-designer",
         "senior-architect",
-        "gstack"
+        "gstack",
+        "modern-web-guidance",
+        "chrome-extensions"
       ]
     },
     "test": {
