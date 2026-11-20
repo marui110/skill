@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "updated": "2026-11-19",
+  "note": "角色检索偏好面：不存正文。硬过滤靠页 frontmatter audience；本文件只做起手关键词提示与软加权（tags/playbooks）。权威角色清单仍见 ROLE_SKILL_SETS.json。",
+  "roles": {
+    "product": {
+      "title": "产品",
+      "seed_keywords": ["PRD", "需求", "领域建模", "规划", "验收标准"],
+      "prefer_tags": ["decision", "project", "distill"],
+      "prefer_playbooks": [
+        "playbooks/ai-dev-flow",
+        "playbooks/dev-skill-distill",
+        "playbooks/session-distill-audit"
+      ]
+    },
+    "design": {
+      "title": "设计",
+      "seed_keywords": ["排版", "字号", "字体", "DESIGN", "去AI味", "间距"],
+      "prefer_tags": ["preference", "flow"],
+      "prefer_playbooks": [
+        "playbooks/office-style-distill",
+        "playbooks/client-doc-revision"
+      ]
+    },
+    "dev": {
+      "title": "开发",
+      "seed_keywords": ["脚手架", "TDD", "重构", "API", "SaaS", "薄切片"],
+      "prefer_tags": ["pitfall", "decision", "migration", "config"],
+      "prefer_playbooks": [
+        "playbooks/ai-dev-flow",
+        "playbooks/dual-db-dialect-consistency",
+        "playbooks/encrypted-credential-cross-env-migration"
+      ]
+    },
+    "test": {
+      "title": "测试",
+      "seed_keywords": ["验收", "回归", "浏览器", "审查", "验证"],
+      "prefer_tags": ["pitfall", "triage"],
+      "prefer_playbooks": [
+        "playbooks/vercel-post-deploy-verify",
+        "playbooks/session-distill-audit"
+      ]
+    },
+    "ops": {
+      "title": "运维",
+      "seed_keywords": ["部署", "Vercel", "env", "生产报错", "CI", "配置真相"],
+      "prefer_tags": ["deploy", "vercel", "env", "config", "triage", "shell"],
+      "prefer_playbooks": [
+        "playbooks/prod-error-layered-triage",
+        "playbooks/runtime-config-source-of-truth",
+        "playbooks/vercel-post-deploy-verify",
+        "playbooks/single-cvm-deploy",
+        "playbooks/local-shell-tooling-portability"
+      ]
+    },
+    "presales": {
+      "title": "售前",
+      "seed_keywords": ["投标", "方案", "对客", "竞品", "物料", "口径", "政企"],
+      "prefer_tags": ["decision", "project", "flow"],
+      "prefer_playbooks": [
+        "playbooks/client-doc-revision",
+        "playbooks/office-style-distill",
+        "playbooks/external-doc-distill"
+      ]
+    }
+  }
+}

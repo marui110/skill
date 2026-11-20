@@ -38,6 +38,22 @@ npx ui-skills list --category <category>
 npx ui-skills get <slug>
 ```
 
+### CLI failure fallback
+
+If `npx ui-skills start` fails with `fetch failed`, timeout, or empty output:
+
+1. Retry with proxy env stripped:
+
+```bash
+env -u HTTP_PROXY -u HTTPS_PROXY -u http_proxy -u https_proxy -u ALL_PROXY -u all_proxy \
+  npx --yes ui-skills start
+```
+
+2. If still failing, **do not block**: read this file from the local install
+   (`~/.agents/skills/ui-skills-root/SKILL.md` or
+   `~/Documents/我的代码/skill/ui-skills/skills/ui-skills-root/SKILL.md`),
+   then load `baseline-ui` and/or `improve-ui` and continue.
+
 ## Selection Rules
 
 Prefer 1 skill.

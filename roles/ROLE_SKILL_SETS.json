@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-18",
+  "updated": "2026-11-20",
   "shared": [
     "using-agent-skills",
     "evolve-skills",
@@ -28,8 +28,7 @@
   ],
   "roles": {
     "product": {
-      "title": "产品",
-      "description": "PRD / 需求澄清 / 规划 / 领域建模。Use when 产品规划、写 PRD、澄清需求、拆计划。",
+      "title": "",
       "skills": [
         "prd-writer",
         "idea-refine",
@@ -39,12 +38,13 @@
         "writing-plans",
         "planning-and-task-breakdown",
         "research",
-        "domain-modeling"
+        "domain-modeling",
+        "senior-architect",
+        "architecture-designer"
       ]
     },
     "design": {
-      "title": "设计",
-      "description": "UI / 视觉 / 去 AI 味 / DESIGN.md。Use when 做界面、改视觉、设计评审。",
+      "title": "",
       "skills": [
         "ui-skills-root",
         "baseline-ui",
@@ -66,8 +66,7 @@
       ]
     },
     "dev": {
-      "title": "开发",
-      "description": "实现 / 调试 / SaaS 脚手架 / 薄切片。Use when 写代码、修 bug、脚手架、并行子代理。",
+      "title": "",
       "skills": [
         "spec-driven-development",
         "test-driven-development",
@@ -94,12 +93,18 @@
         "using-git-worktrees",
         "finishing-a-development-branch",
         "source-driven-development",
-        "doubt-driven-development"
+        "doubt-driven-development",
+        "architecture-patterns",
+        "api-design-principles",
+        "auth-implementation-patterns",
+        "saga-orchestration",
+        "database-schema-designer",
+        "senior-architect",
+        "gstack"
       ]
     },
     "test": {
-      "title": "测试",
-      "description": "TDD / 验收 / 浏览器测 / 代码审查。Use when 写测、跑测、验收、评审。",
+      "title": "",
       "skills": [
         "test-driven-development",
         "verification-before-completion",
@@ -110,12 +115,12 @@
         "receiving-code-review",
         "diagnosing-bugs",
         "debugging-and-error-recovery",
-        "investigate-first"
+        "investigate-first",
+        "gstack"
       ]
     },
     "ops": {
-      "title": "运维",
-      "description": "部署 / CI / 生产排查 / 配置真相源。Use when 上线、部署、生产报错、多环境配置。",
+      "title": "",
       "skills": [
         "deploy-to-vercel",
         "vercel-post-deploy-verify",
@@ -128,12 +133,12 @@
         "encrypted-credential-cross-env-migration",
         "local-shell-tooling-portability",
         "observability-and-instrumentation",
-        "git-workflow-and-versioning"
+        "git-workflow-and-versioning",
+        "observability-designer"
       ]
     },
     "presales": {
-      "title": "售前",
-      "description": "方案 / 竞品 / 营销文案 / 销售赋能。Use when 售前方案、竞品对比、报价叙事、营销立项。",
+      "title": "",
       "skills": [
         "product-marketing",
         "competitor-profiling",
@@ -149,7 +154,8 @@
         "seo-audit",
         "site-architecture",
         "cro",
-        "research"
+        "research",
+        "senior-architect"
       ]
     }
   }

@@ -4,7 +4,7 @@
 # 路径：/Users/rui/Documents/我的代码/skill
 
 version: 1
-updated: 2026-11-18
+updated: 2026-11-20
 
 # 各角色会话都可用；不计入「某一个角色独有」
 shared:
@@ -47,6 +47,8 @@ roles:
       - planning-and-task-breakdown
       - research
       - domain-modeling
+      - senior-architect
+      - architecture-designer
 
   design:
     title: 设计
@@ -100,6 +102,13 @@ roles:
       - finishing-a-development-branch
       - source-driven-development
       - doubt-driven-development
+      - architecture-patterns
+      - api-design-principles
+      - auth-implementation-patterns
+      - saga-orchestration
+      - database-schema-designer
+      - senior-architect
+      - gstack
 
   test:
     title: 测试
@@ -115,6 +124,7 @@ roles:
       - diagnosing-bugs
       - debugging-and-error-recovery
       - investigate-first
+      - gstack
 
   ops:
     title: 运维
@@ -132,6 +142,7 @@ roles:
       - local-shell-tooling-portability
       - observability-and-instrumentation
       - git-workflow-and-versioning
+      - observability-designer
 
   presales:
     title: 售前
@@ -152,3 +163,4 @@ roles:
       - site-architecture
       - cro
       - research
+      - senior-architect

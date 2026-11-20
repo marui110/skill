@@ -46,9 +46,13 @@ description: >-
 2. **先最小复现区分层级**：`node -e "fetch('<url>').then(r=>console.log(r.status))"`
    —— 裸 fetch 通而 CLI 不通 = CLI 问题；都不通 = 网络问题。
 3. **稳定解**：剥代理运行
-   `env -u HTTP_PROXY -u HTTPS_PROXY -u http_proxy -u https_proxy <cli> …`。
+   `env -u HTTP_PROXY -u HTTPS_PROXY -u http_proxy -u https_proxy -u ALL_PROXY -u all_proxy <cli> …`。
 4. **交互提示无法 stdin 管道绕过**时（如分支选择），改走该服务 **REST API**
    （token 从环境变量或 CLI 凭据取，**不写进脚本**）。
+5. **`npx ui-skills start`**：剥代理仍失败时，改读本地
+   `~/.agents/skills/ui-skills-root` → `baseline-ui` / `improve-ui`
+   （权威源 `~/Documents/我的代码/skill/ui-skills/skills/`），勿阻塞 UI 任务。
+   同类先例：Vercel CLI（见 memory `2026-08-18-vercel-cli-proxy-rest-env-api`）。
 
 ## 4. 配置恢复类脚本的形态
 

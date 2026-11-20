@@ -159,7 +159,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 
 | 场景 | Skill | 层 |
 |------|--------|----|
-| UI 入口（必做） | `ui-skills-root` | L0/L1 |
+| UI 入口（必做） | `ui-skills-root`（`npx ui-skills start` 失败 → 剥代理重试 → 读本地 skill） | L0/L1 |
 | 去 AI 味 / 间距 | `baseline-ui` | L2 |
 | 审计界面 | `improve-ui` | L2 |
 | 跨学科 polish | `better-interface` | L2 |
