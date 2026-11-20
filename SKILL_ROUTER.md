@@ -64,6 +64,15 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | merge/rebase 冲突中 | `resolving-merge-conflicts` |
 | 查官方/一手资料写进仓 | `research` |
 | 代码库地图 / 架构关系 | `graphify` |
+| 架构方案评审 / 检查取舍与失败路径 | `gstack`（→ `plan-eng-review`） |
+| 模块分层 / 依赖规则 / 内部职责 | `architecture-patterns` |
+| API 请求响应与错误约定 | `api-design-principles` |
+| 登录 / 角色权限 / 资源访问设计 | `auth-implementation-patterns` |
+| 跨服务事务 / 重试补偿编排 | `saga-orchestration` |
+| 系统模块划分 / 技术选型比较 | `senior-architect` |
+| 实体关系 / 表结构 / 约束索引 | `database-schema-designer` |
+| 监控看板 / 告警与噪声梳理 | `observability-designer` |
+| 系统边界 / 外部关系 / 概念设计 | `architecture-designer` |
 | UI（默认） | `ui-skills-root` → `baseline-ui` / `improve-ui` |
 | 界面全面 polish（细则） | `better-interface`（L2，叠在 UI 默认栈后） |
 | UI 美学批判 | `design-review`（L2） |
