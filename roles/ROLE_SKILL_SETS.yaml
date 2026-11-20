@@ -72,6 +72,7 @@ roles:
       - better-writing
       - framer-motion-patterns
       - modern-web-guidance
+      - baseline-status
 
   dev:
     title: 开发
@@ -112,6 +113,9 @@ roles:
       - gstack
       - modern-web-guidance
       - chrome-extensions
+      - codex-security
+      - security-review
+      - baseline-status
 
   test:
     title: 测试
@@ -128,6 +132,8 @@ roles:
       - debugging-and-error-recovery
       - investigate-first
       - gstack
+      - codex-security
+      - security-review
 
   ops:
     title: 运维
