@@ -1,9 +1,19 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-05",
-  "note": "按端 skill 排除表（端差异的清单层单一真相源）。sync-role-skills.py 读取本文件：某 end 的 exclude 列表里的 skill 不桥接到该端，且 --apply 时会 unlink 该端已存在的对应软链。end 标签：grok-build=~/.cursor/skills，claude=~/.claude/skills。Codex/Copilot 等读 ~/.agents/skills 的端由 ~/.codex/config.toml [[skills.config]] 控制，不在本文件。主人裁定 item30：architecture 对按端拆分（grok-build 留 architecture-designer，其余端留 senior-architect）。",
+  "note": "端差异 + 运行时隔离的清单层单一真相源，供 sync-role-skills.py 读取。exclude.<end>：该端不桥接这些 skill，--apply 时并 unlink 该端已存在的软链（end 标签 grok-build=~/.cursor/skills，claude=~/.claude/skills）。isolated：主人已裁定隔离/禁用的整包，sync 完全跳过（不重建 ~/.agents/skills 规范链接、不桥接任何端），防 --apply 复活。Codex/Copilot 读 ~/.agents/skills 的端由 ~/.codex/config.toml [[skills.config]] 控制，不在本文件。依据：item30 第一轮(禁用/隔离)+第二轮(architecture 按端拆分)+第三轮(防复活补全，主人授权纳入 claude 排除并跑 --apply)。",
   "exclude": {
     "grok-build": ["senior-architect"],
-    "claude": ["architecture-designer"]
-  }
+    "claude": [
+      "architecture-designer",
+      "api-design-principles",
+      "better-ui",
+      "design-taste-frontend",
+      "better-interface",
+      "fixing-accessibility",
+      "vercel-cli-with-tokens",
+      "vercel-composition-patterns"
+    ]
+  },
+  "isolated": ["gstack", "modern-web-guidance", "impeccable"]
 }
