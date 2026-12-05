@@ -1,7 +1,7 @@
 # Skill 库治理盘点报告 · 2026-12-05
 
-- 真相源：`/Users/rui/.agents/skills`（skill 数 198，软链条目 99）
-- 描述预算全量合计：**61093 字符**（name+description）；压到一行估算 20833 字符（省 65.9%）。
+- 真相源：`/Users/rui/.agents/skills`（skill 数 195，软链条目 99）
+- 描述预算全量合计：**59447 字符**（name+description）；压到一行估算 20447 字符（省 65.6%）。
 - 本报告只盘点，**不执行任何禁用/删除**；处置待主人裁定。
 
 ## 清单 1 · 触发域重复分组
@@ -19,7 +19,7 @@
 - 依据：architecture-designer ≈ senior-architect 高度重叠（都：高层系统设计 + ADR + 图 + 权衡 + 扩展性）。architecture-patterns 是另一维度（Clean/Hexagonal/DDD 的实现模式），保留。二选一建议在 designer/architect 间由主人按内容质量定，倾向 designer（描述更完整、带评审与选型）。
 
 ### 🔴 UI 审查（六个 + better-interface）  （需主人拍板）
-- 成员(7)：better-ui, improve-ui, impeccable, baseline-ui, design-review, design-taste-frontend, better-interface
+- 成员(6)：better-ui, improve-ui, baseline-ui, design-review, design-taste-frontend, better-interface
 - 建议保留：design-review, improve-ui, baseline-ui
 - 建议禁用/合并候选：impeccable, better-ui, design-taste-frontend, better-interface
 - 依据：最密集的一组，属编辑口味判断，非零风险。design-review/better-interface/improve-ui 都是『评审既有界面→排序问题』高度同构；impeccable 是 3.4MB 巨型包且正文覆盖 design/redesign/audit/polish/animate 几乎吞掉其余全部，重叠最高，建议优先隔离；baseline-ui(快修) 与 design-taste-frontend(landing/anti-slop) 与 better-ui(原子值 polish) 三者部分重叠。lean 建议留 design-review + improve-ui(产出给别的 agent 的实施计划) + baseline-ui(快修)。
@@ -67,9 +67,10 @@
 
 ## 清单 2 · 描述预算表
 
-- skill 数：198　全量合计：**61093 字符**
-- 压到一行估算合计：20833 字符　→ 可省 40260 字符（65.9%）
-- 参考：Codex 技能清单预算官方上限约 10000 字符；当前全量 61093 远超，靠 Codex path 禁用收敛。
+- skill 数：195　全量合计：**59447 字符**
+- Codex 已禁用 81 条 → 有效 114 条，**有效预算 32123 字符**（这才是 Codex 实际装载的目录税）。
+- 压到一行估算合计：20447 字符　→ 可省 39000 字符（65.6%）
+- 参考：Codex 技能清单预算官方上限约 10000 字符；当前全量 59447 远超，靠 Codex path 禁用收敛。
 
 最吃预算 Top 20（name+description 字符）：
 
@@ -87,7 +88,6 @@
 | `cold-email` | 894 | 163 | Write and run B2B cold outbound that gets replies, from cold |
 | `orca-cli` | 877 | 158 | Operate Orca-managed worktrees, folder contexts, terminals,  |
 | `chrome-extensions` | 875 | 86 | Build and publish Chrome Extensions using Manifest V3 best p |
-| `modern-web-guidance` | 874 | 73 | Search tool for modern web development best practices. MANDA |
 | `seo-audit` | 821 | 84 | When the user wants to audit, review, or diagnose SEO issues |
 | `competitor-profiling` | 796 | 101 | When the user wants to research, profile, or analyze competi |
 | `sales-enablement` | 746 | 130 | When the user wants to create sales collateral, pitch decks, |
@@ -95,6 +95,7 @@
 | `site-architecture` | 687 | 145 | When the user wants to plan, map, or restructure their websi |
 | `product-marketing` | 663 | 98 | When the user wants to create or update their product market |
 | `cro` | 657 | 203 | When the user wants to optimize, improve, or increase conver |
+| `git-workflow-and-versioning` | 643 | 61 | Structures git workflow practices. Use when making any code  |
 
 ## 清单 3 · 低频 / 大包候选
 
@@ -118,9 +119,6 @@
 
 | Skill | 包体 | 文件数 | budget |
 |---|--:|--:|--:|
-| `gstack` | 71.6 MB | 4059 | 177 |
-| `modern-web-guidance` | 16.5 MB | 226 | 874 |
-| `impeccable` | 3.6 MB | 130 | 599 |
 | `dingtalk-misc` | 1.6 MB | 190 | 1175 |
 | `pptx` | 1.4 MB | 67 | 742 |
 | `xlsx` | 1.2 MB | 53 | 954 |

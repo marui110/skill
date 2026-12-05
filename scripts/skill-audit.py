@@ -281,10 +281,25 @@ def detect_family(name: str) -> str:
     return ""
 
 
+def codex_disabled(cfg: Path) -> set[str]:
+    """从 ~/.codex/config.toml 读出 enabled=false 的 SKILL.md 绝对路径集合。"""
+    dis: set[str] = set()
+    if not cfg or not cfg.exists():
+        return dis
+    text = cfg.read_text(encoding="utf-8", errors="replace")
+    for block in re.findall(r"\[\[skills\.config\]\](.*?)(?=\[\[|\Z)", text, re.S):
+        p = re.search(r'path\s*=\s*"([^"]+)"', block)
+        e = re.search(r"enabled\s*=\s*(\w+)", block)
+        if p and e and e.group(1).lower() == "false":
+            dis.add(p.group(1))
+    return dis
+
+
 # --------------------------------------------------------------------------- #
 # 采集
 # --------------------------------------------------------------------------- #
-def collect(root: Path) -> list[dict]:
+def collect(root: Path, disabled: set[str] | None = None) -> list[dict]:
+    disabled = disabled or set()
     records = []
     for entry in sorted(root.iterdir()):
         if entry.name.startswith("."):
@@ -299,11 +314,14 @@ def collect(root: Path) -> list[dict]:
         nl = len(name)
         dl = len(desc)
         fs = first_sentence(desc)
+        agents_path = str(root / entry.name / "SKILL.md")
+        is_dis = agents_path in disabled
         records.append({
             "dir": entry.name,
             "name": name,
             "is_symlink": entry.is_symlink(),
             "target": str(real) if entry.is_symlink() else "",
+            "codex_disabled": is_dis,
             "description": desc,
             "name_len": nl,
             "desc_len": dl,
@@ -412,10 +430,17 @@ def build_groups(records: list[dict]) -> list[dict]:
 def build_budget(records: list[dict]) -> dict:
     total = sum(r["budget_len"] for r in records)
     oneline = sum(r["oneline_len"] for r in records)
+    dis = [r for r in records if r.get("codex_disabled")]
+    eff_total = total - sum(r["budget_len"] for r in dis)
+    eff_oneline = oneline - sum(r["oneline_len"] for r in dis)
     return {
         "skill_count": len(records),
+        "codex_disabled_count": len(dis),
+        "effective_count": len(records) - len(dis),
         "total_budget_chars": total,
         "estimated_oneline_chars": oneline,
+        "effective_budget_chars": eff_total,
+        "effective_oneline_chars": eff_oneline,
         "save_if_one_line": total - oneline,
         "save_pct": round((total - oneline) / total * 100, 1) if total else 0,
         "rows": [
@@ -497,6 +522,8 @@ def render_md(audit: dict) -> str:
     L.append("")
     b = audit["list2_budget"]
     L.append(f"- skill 数：{b['skill_count']}　全量合计：**{b['total_budget_chars']} 字符**")
+    L.append(f"- Codex 已禁用 {b['codex_disabled_count']} 条 → 有效 {b['effective_count']} 条，"
+             f"**有效预算 {b['effective_budget_chars']} 字符**（这才是 Codex 实际装载的目录税）。")
     L.append(f"- 压到一行估算合计：{b['estimated_oneline_chars']} 字符　→ 可省 {b['save_if_one_line']} 字符（{b['save_pct']}%）")
     L.append(f"- 参考：Codex 技能清单预算官方上限约 10000 字符；当前全量 {b['total_budget_chars']} 远超，靠 Codex path 禁用收敛。")
     L.append("")
@@ -538,6 +565,8 @@ def main() -> int:
     ap.add_argument("--root", default=str(DEFAULT_ROOT), help="canonical skills 目录")
     ap.add_argument("--out", default=str(DEFAULT_OUT), help="输出目录（写 audit.json/audit.md）")
     ap.add_argument("--date", default=date.today().isoformat())
+    ap.add_argument("--codex-config", default=str(HOME / ".codex" / "config.toml"),
+                    help="用于标注 Codex enabled=false 的 config.toml")
     ap.add_argument("--json-only", action="store_true", help="只把 JSON 打到 stdout，不落盘")
     args = ap.parse_args()
 
@@ -546,7 +575,8 @@ def main() -> int:
         print(f"root not found: {root}", file=sys.stderr)
         return 2
 
-    records = collect(root)
+    disabled = codex_disabled(Path(args.codex_config).expanduser())
+    records = collect(root, disabled)
     groups = build_groups(records)
     budget = build_budget(records)
     fam = build_families_large(records)
@@ -560,6 +590,9 @@ def main() -> int:
             "budget_total_chars": budget["total_budget_chars"],
             "budget_oneline_chars": budget["estimated_oneline_chars"],
             "budget_save_pct": budget["save_pct"],
+            "codex_disabled_count": budget["codex_disabled_count"],
+            "effective_count": budget["effective_count"],
+            "effective_budget_chars": budget["effective_budget_chars"],
         },
         "list1_groups": groups,
         "list2_budget": budget,
@@ -587,7 +620,8 @@ def main() -> int:
     print(f"[skill-audit] skills={audit['meta']['skill_count']} "
           f"symlinks={audit['meta']['symlink_count']} "
           f"budget={audit['meta']['budget_total_chars']}ch "
-          f"oneline_est={audit['meta']['budget_oneline_chars']}ch")
+          f"codex_disabled={audit['meta']['codex_disabled_count']} "
+          f"effective={audit['meta']['effective_count']}/{audit['meta']['effective_budget_chars']}ch")
     print(f"  groups={len(groups)}  families={len(fam['toolchain_families'])}  "
           f"large_pkgs={len(fam['large_packages'])}")
     print(f"  wrote {jpath}")
