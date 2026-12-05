@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "updated": "2026-12-05",
+  "note": "按端 skill 排除表（端差异的清单层单一真相源）。sync-role-skills.py 读取本文件：某 end 的 exclude 列表里的 skill 不桥接到该端，且 --apply 时会 unlink 该端已存在的对应软链。end 标签：grok-build=~/.cursor/skills，claude=~/.claude/skills。Codex/Copilot 等读 ~/.agents/skills 的端由 ~/.codex/config.toml [[skills.config]] 控制，不在本文件。主人裁定 item30：architecture 对按端拆分（grok-build 留 architecture-designer，其余端留 senior-architect）。",
+  "exclude": {
+    "grok-build": ["senior-architect"],
+    "claude": ["architecture-designer"]
+  }
+}
