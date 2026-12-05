@@ -1,7 +1,18 @@
 # Skills Index
 
 Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global/`。路由：`SKILL_ROUTER.md`。  
-各端：Cursor `~/.cursor/skills` · WorkBuddy `~/.workbuddy/skills`。
+各端：Cursor `~/.cursor/skills` · Claude Desktop `~/.claude/skills`。
+
+## 治理盘点（skill-audit）
+
+- 脚本：`scripts/skill-audit.py`（只读盘点，产出三张清单到 `audit/`；**不执行任何禁用/删除**）
+- 用法：`python3 scripts/skill-audit.py` → 写 `audit/skill-audit.json` + `audit/skill-audit.md`；加 `--json-only` 打到 stdout
+- 本轮结论（2026-12-05，全文见 `audit/skill-audit.md`）：
+  - **描述预算**全量 61,093 字符（远超 Codex 约 10,000 上限，靠 path 禁用收敛）；每份压到一行估算 20,833 字符（省 65.9%）。
+  - **高重叠·需主人拍板**：`api-and-interface-design`≈`api-design-principles`；`architecture-designer`≈`senior-architect`（`architecture-patterns` 独立保留）；`fixing-accessibility`≈`better-accessibility`；UI 审查簇（`impeccable` 3.6 MB 巨型、重叠最广，宜优先隔离）。
+  - **实测互补·不裁**：`competitor-profiling` vs `competitors`（调研 → 生成对比页）。
+  - **整族目录税**（归低频大包，按产品留用/禁用/隔离，不做族内去重）：`thcli-*` 17、`dingtalk-*` 16、`egm-*` 8；大包 `gstack` 71.6 MB/4059 文件、`modern-web-guidance` 16.5 MB 宜隔离不删。
+  - **结构性事实**：`~/.agents/skills` 198 条中 99 条为软链（指向本仓 `global/`、`codeskill/` 与 `~/.agents/plugins/egm/`），「实体全在此」并不成立——repo `global/` 是运行时的一部分。
 
 | Skill | Source | Description |
 |-------|--------|-------------|
@@ -90,6 +101,7 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `encrypted-credential-cross-env-migration` | codeskill | Migrate encrypted third-party credentials (model platform API keys, OAuth tokens, integration secrets) between independent databases of the … |
 | `events` | coreyhaines31/marketingskills | When the user wants to plan, run, sponsor, speak at, or get pipeline from events — webinars, conferences, trade shows, meetups, dinners, wor… |
 | `evolve-skills` | codeskill | Evolve global Agent Skills from corrections, repeated failures, or reusable workflows. Use when the user corrects the agent, asks to improve… |
+| `full-delivery-no-shortcuts` | codeskill | Enforce 100% / 1:1 task completion with no stubs, placeholders, or “good enough” cuts. Use when user asks for full parity or corrects shortcuts. |
 | `executing-plans` | global | Use when you have a written implementation plan to execute in a separate session with review checkpoints |
 | `explain-interface` | jakubkrehel | Helps you figure out how something was built on the web. |
 | `find-skills` | vercel-labs/skills | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or e |
