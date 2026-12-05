@@ -7,8 +7,8 @@
 
 | 端 | 全局入口 | skill 位置 |
 |----|----------|-----------|
-| **WorkBuddy** | `~/.workbuddy/` | `~/.workbuddy/skills`（symlink 指向 `~/.agents/skills/*`）；项目级 `.workbuddy/` |
-| **Cursor** | `~/.cursor/rules/global-*.mdc` | `~/.cursor/skills`（symlink） |
+| **Claude Desktop** | `~/.claude/` | `~/.claude/skills`（symlink 指向 `~/.agents/skills/*`）；项目级 `.claude/` |
+| **Grok Build** | `~/.cursor/rules/global-*.mdc` | `~/.cursor/skills`（symlink） |
 
 已移除（本机未安装）：Claude Code · Codex · VS Code Copilot · CC Switch · Trae · Windsurf · Gemini CLI · opencode · DeepSeek Harness。
 
@@ -56,6 +56,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 「按 skill / 用流程」且场景不清 | `using-agent-skills` |
 | 质量条 / Definition of Done 未写清 | `constraint-driven-development` |
 | 过度工程风险高的新功能 | `lean-build` / `ponytail` |
+| **1:1 / 100% / 完全对齐 / 指责偷工减料** | `full-delivery-no-shortcuts`（优先于 lean/ponytail） |
 | 小 bug / 窄修复 | `surgical-patch` |
 | 原因不明的失败 / 间歇性 | `investigate-first` → 再 `systematic-debugging` |
 | 只验证、不扩 scope | `verification-before-completion` |
@@ -107,7 +108,8 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | **营销入口** | `product-marketing` | 再叠 `marketing-ideas` / `marketing-plan` / `copywriting` / `cro` / `seo-audit` |
 | 产品发布营销 | `launch`（L3 点名或明确 GTM） | 工程上线用 `shipping-and-launch` |
 | 营销文案 | `copywriting` | UI 产品文案用 `better-writing` |
-| 极简实现 | `lean-build` / `ponytail` | 窄修用 `surgical-patch` |
+| 极简实现 | `lean-build` / `ponytail` | 窄修用 `surgical-patch`；**若用户要 1:1/100% 则改用 `full-delivery-no-shortcuts`** |
+| **完整交付 / 禁偷工减料** | `full-delivery-no-shortcuts` | 叠加 `verification-before-completion` |
 | 仅验收 | `verification-before-completion` | — |
 
 ## 会话与元流程
@@ -126,6 +128,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 子代理 | `subagent-driven-development` / `dispatching-parallel-agents` |
 | 薄切片实现 | `incremental-implementation` |
 | 高过度工程风险构建 | `lean-build` |
+| 1:1 / 100% / 禁偷工减料 | `full-delivery-no-shortcuts` |
 | 上下文（提示词 / 会话加载） | `context-engineering` |
 | 大输出沙箱（mksglu） | `context-mode` |
 | context-mode 工具（L3） | `ctx-doctor` / `ctx-index` / `ctx-search` / `ctx-stats` |

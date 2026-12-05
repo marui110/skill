@@ -25,7 +25,7 @@ description: >-
 | **入口模板** | `~/Documents/我的代码/rule/agents/` |
 
 
-**禁止**写入 `~/.cursor/skills-cursor/`（Cursor 内置）。
+**禁止**写入 `~/.cursor/skills-cursor/`（Grok Build 内置）。
 
 ## 何时进化
 

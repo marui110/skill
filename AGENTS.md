@@ -4,8 +4,8 @@
 
 | 端 | 全局入口 | skill 位置 |
 |----|----------|-----------|
-| WorkBuddy | `~/.workbuddy/` | `~/.workbuddy/skills`（symlink → `~/.agents/skills/*`） |
-| Cursor | `~/.cursor/rules/global-*.mdc` | `~/.cursor/skills`（symlink） |
+| Claude Desktop | `~/.claude/` | `~/.claude/skills`（symlink → `~/.agents/skills/*`） |
+| Grok Build | `~/.cursor/rules/global-*.mdc` | `~/.cursor/skills`（symlink） |
 
 canonical skill 库：`~/.agents/skills`；本仓 `global/` 是它的 Git 镜像。  
 已移除（本机未安装）：Claude Code · Codex · VS Code Copilot · CC Switch · Trae · DeepSeek Harness。  

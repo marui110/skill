@@ -1,6 +1,6 @@
 # 角色 Skill 包
 
-解决：Cursor **不能**给每个 Agent 配置 skill 白名单；只能靠「运行时少装」+「角色 Subagent 优先列表」分流。
+解决：Grok Build **不能**给每个 Agent 配置 skill 白名单；只能靠「运行时少装」+「角色 Subagent 优先列表」分流。
 
 | 文件 | 用途 |
 |------|------|

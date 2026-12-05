@@ -18,11 +18,11 @@
 ```
 ~/Documents/我的代码/skill/codeskill/*        →  ~/.agents/skills/*   (rsync, canonical)
 ~/Documents/我的代码/skill/ui-skills/skills/* →  ~/.agents/skills/*   (rsync, canonical)
-~/.agents/skills/*                        →  ~/.cursor/skills, ~/.workbuddy/skills   (symlink)
+~/.agents/skills/*                        →  ~/.cursor/skills, ~/.claude/skills   (symlink)
 ~/.agents/skills/*                        →  ~/Documents/我的代码/skill/global/*   (全量镜像)
 ```
 
-本机端：Cursor（`~/.cursor/skills`）· WorkBuddy（`~/.workbuddy/skills`）。  
+本机端：Grok Build（`~/.cursor/skills`）· Claude Desktop（`~/.claude/skills`）。  
 已移除（本机未安装）：Claude Code · Codex · VS Code Copilot · CC Switch · Trae。
 
 场景路由：`../SKILL_ROUTER.md` · 全量目录：`../SKILLS_INDEX.md`

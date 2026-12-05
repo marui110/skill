@@ -1,7 +1,7 @@
 # Skills Index
 
 Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global/`。路由：`SKILL_ROUTER.md`。  
-各端：Cursor `~/.cursor/skills` · Claude Desktop `~/.claude/skills`。
+各端：Grok Build `~/.cursor/skills` · Claude Desktop `~/.claude/skills`。
 
 ## 治理盘点（skill-audit）
 
@@ -115,7 +115,7 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `frontend-ui-engineering` | global | Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components,… |
 | `full-output-enforcement` | global | Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits clea… |
 | `git-workflow-and-versioning` | global | Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitt… |
-| `global-agent-standards` | global | 全局工程规范入口（Cursor global-*.mdc 的镜像）。改代码、改 UI、提交、新建项目、跨 Agent 同步前读本 skill 取规则路径与工作流；纯问答/闲聊不要加载。 |
+| `global-agent-standards` | global | 全局工程规范入口（Grok Build global-*.mdc 的镜像）。改代码、改 UI、提交、新建项目、跨 Agent 同步前读本 skill 取规则路径与工作流；纯问答/闲聊不要加载。 |
 | `graphify` | global | Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, wher… |
 | `grilling` | global | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrase |
 | `handoff` | global | Compact the current conversation into a handoff document for another agent to pick up. argument-hint: "What will the next session be used for?" disabl |

@@ -1,5 +1,5 @@
 # 角色 → Skill 精选集（运行时只装子集，禁止把 global/ 全量 203 装进 ~/.agents/skills）
-# 权威路由场景表仍是 ../SKILL_ROUTER.md；本文件解决「目录税」与 Cursor Subagent 委派。
+# 权威路由场景表仍是 ../SKILL_ROUTER.md；本文件解决「目录税」与 Grok Build Subagent 委派。
 # 源解析优先级：codeskill/ > ui-skills/skills/ > global/
 # 路径：/Users/rui/Documents/我的代码/skill
 
