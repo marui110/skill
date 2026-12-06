@@ -1,12 +1,16 @@
 {
   "version": 1,
-  "updated": "2026-11-20",
+  "updated": "2026-12-06",
   "shared": [
     "using-agent-skills",
     "evolve-skills",
     "writing-skills",
     "agent-kb",
-    "global-agent-standards"
+    "global-agent-standards",
+    "pptx",
+    "xlsx",
+    "doc-coauthoring",
+    "algorithmic-art"
   ],
   "collab": [
     "dingtalk-shared",
@@ -64,7 +68,9 @@
         "better-writing",
         "framer-motion-patterns",
         "modern-web-guidance",
-        "baseline-status"
+        "baseline-status",
+        "google-design-md",
+        "gemini-frontend-design"
       ]
     },
     "dev": {
@@ -164,7 +170,8 @@
         "site-architecture",
         "cro",
         "research",
-        "senior-architect"
+        "senior-architect",
+        "pptagent"
       ]
     }
   }
