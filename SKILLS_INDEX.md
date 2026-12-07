@@ -185,7 +185,7 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `sales-enablement` | coreyhaines31/marketingskills | When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also use when the user me… |
 | `schema` | coreyhaines31/marketingskills | When the user wants to add, fix, or optimize schema markup and structured data on their site. Also use when the user mentions "schema markup… |
 | `security-and-hardening` | global | Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data… |
-| `seo-audit` | coreyhaines31/marketingskills | When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "w… |
+| `claude-seo` | coreyhaines31/marketingskills | When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "w… |
 | `shadcn-app-components` | codeskill | shadcn SaaS 应用组件模板与三层分层。用于新建 shared 组件、空状态、页面头、工作区布局、或搭建 components/ui + shared + domain 结构时。 |
 | `shipping-and-launch` | global | Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when… |
 | `signup` | coreyhaines31/marketingskills | When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions "signup c… |

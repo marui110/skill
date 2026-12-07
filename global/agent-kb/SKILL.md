@@ -3,15 +3,23 @@ name: agent-kb
 description: >-
   个人知识库 agent_KB（/Users/rui/Documents/我的代码/agent_KB）的对话时检索与沉淀入口。
   当用户提出实质性问题时使用——决策、方案、经验教训、历史口径、"为什么/如何/是否/对比/评估/规范"类问题、
-  涉及过往项目（龙门、省博、智慧文化平台、stockanalysis、workbuddy 配置等）的追问，
+  涉及过往项目（龙门、省博、智慧文化平台、stockanalysis、Claude Desktop 配置等）的追问，
   或用户说"记一下/入库/沉淀/查知识库/知识库里有没有"。
   对话结束产生可复用结论时，按本 skill 的沉淀规范写入知识库。
+  每次回答后立即沉淀或记录不沉淀理由；回答前先检索并标 [KB 检索]。
   跳过：寒暄、单步执行指令、纯格式转换、通用语法问答。
 ---
 
 # agent_KB 对话检索与沉淀
 
-知识库根：`/Users/rui/Documents/我的代码/agent_KB`（协议唯一行为源：根目录 `AGENTS.md`；四环设计：`docs/specs/2026-11-06-kb-four-loops.md`）。
+知识库根：`/Users/rui/Documents/我的代码/agent_KB`（协议唯一行为源：根目录 `AGENTS.md`；三环设计：`docs/specs/2026-11-06-kb-four-loops.md`）。
+
+## 零、每轮自检（强制）
+
+1. **回答前**：实质问题先检索；回答里保留 `[KB 检索] 命中 N 页：<页路径>` 或 `[KB 检索] 未命中`。
+2. **回答中**：引用页路径 + 结论 + 边界；多页冲突明示双方与时间，不静默择一；只命中 inbox 标「草稿级」。
+3. **回答后立即**：判断本轮是否产生判断 / 口径 / 参数 / 踩坑。有 → 写 `inbox/YYYY-MM-DD-短标题.md`（`sessions:` + `sources:`）；无 → 记录不沉淀理由。不等到会话结束，Claude Desktop 没有可靠的结束钩子。
+4. **完成前自问**：检索了吗？有 `[KB 检索]` 标记吗？沉淀或 dismiss 了吗？
 
 ## 一、问前检索（每个实质问题先做）
 
@@ -46,7 +54,7 @@ python3 "/Users/rui/Documents/我的代码/agent_KB/scripts/kb-retrieve.py" "<�
 
 **写入步骤**：
 1. `inbox/YYYY-MM-DD-短标题.md`（文件名日期=事实发生日；用 `_templates/` 对应模板）
-2. frontmatter：`type/status/layer/tags/project/sessions/sources/valid_from/updated`；可选 `audience: [shared|角色…]`（缺省 shared）；`sessions:` 必须写本轮会话 id 前 8 位（取自 WorkBuddy jsonl 或 Cursor `~/.cursor/projects/*/agent-transcripts/<uuid>.jsonl` 文件名）——这是唯一溯源凭证
+2. frontmatter：`type/status/layer/tags/project/sessions/sources/valid_from/updated`；可选 `audience: [shared|角色…]`（缺省 shared）；`sessions:` 必须写本轮会话 id 前 8 位（取自 Claude Desktop jsonl 或 Cursor `~/.cursor/projects/*/agent-transcripts/<uuid>.jsonl` 文件名）——这是唯一溯源凭证
 3. 正文四段：**一句话结论 → 参数(值+边界) → 不适用/边界 → 相关**(至少一条 `[[projects/…]]` wikilink)
 4. 通用结论（跨项目仍成立）→ 同轮自动晋升：`python3 scripts/kb-promote.py --apply`（在库根执行），或按 AGENTS.md「自动晋升」步骤手写 memory 页
 5. 结论推翻旧页：新页 `supersedes`，旧页加 `invalid_at` + 顶部警告行，**不删旧页**

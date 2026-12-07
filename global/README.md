@@ -10,7 +10,7 @@ Full copy of `~/.agents/skills` for Git backup.
 
 | 端 | 入口 |
 |----|------|
-| WorkBuddy | `~/.workbuddy/skills`（symlink → `~/.agents/skills/*`） |
+| Claude Desktop | `~/.claude/skills`（symlink → `~/.agents/skills/*`） |
 | Cursor | `~/.cursor/skills`（symlink） |
 
 已移除（本机未安装）：Claude Code · Codex · VS Code Copilot · CC Switch · Trae · Windsurf · Gemini CLI · opencode。

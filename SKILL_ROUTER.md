@@ -78,6 +78,8 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | Chrome 扩展 / manifest V3 / Web Store 发布 | `chrome-extensions` |
 | 安全评审 / OWASP / 代码安全检查 | `codex-security` → `security-review` |
 | 浏览器兼容性 / Baseline 状态 | `baseline-status` |
+| 写 / lint 规范版 DESIGN.md（Google 开源规范） | `google-design-md` |
+| 前端界面设计与重构（Google 官方技能，245 行数值规则） | `gemini-frontend-design` |
 | UI（默认） | `ui-skills-root` → `baseline-ui` / `improve-ui` |
 | 界面全面 polish（细则） | `better-interface`（L2，叠在 UI 默认栈后） |
 | UI 美学批判 | `design-review`（L2） |
@@ -87,7 +89,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | context-mode 诊断/索引/搜索/统计 | `ctx-doctor` / `ctx-index` / `ctx-search` / `ctx-stats`（L3） |
 | 营销立项 / ICP | `product-marketing` |
 | 营销点子 / 计划 | `marketing-ideas` / `marketing-plan` |
-| SEO / CRO / 营销文案 | `seo-audit` / `cro` / `copywriting` |
+| SEO / CRO / 营销文案 | `claude-seo` / `cro` / `copywriting` |
 | 写/改 skill | `writing-skills` → 经 `evolve-skills` 写回 |
 
 ## 同主题优先级
@@ -105,7 +107,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 配置不生效 | `runtime-config-source-of-truth` | 再叠 `vercel-post-deploy-verify` |
 | 写 skill | `writing-skills` | 经 `evolve-skills` 写回权威源 |
 | 上下文窗口 / 大工具输出 | `context-mode` | 提示词裁剪用 `context-engineering`；`ctx-*` 为 L3 |
-| **营销入口** | `product-marketing` | 再叠 `marketing-ideas` / `marketing-plan` / `copywriting` / `cro` / `seo-audit` |
+| **营销入口** | `product-marketing` | 再叠 `marketing-ideas` / `marketing-plan` / `copywriting` / `cro` / `claude-seo` |
 | 产品发布营销 | `launch`（L3 点名或明确 GTM） | 工程上线用 `shipping-and-launch` |
 | 营销文案 | `copywriting` | UI 产品文案用 `better-writing` |
 | 极简实现 | `lean-build` / `ponytail` | 窄修用 `surgical-patch`；**若用户要 1:1/100% 则改用 `full-delivery-no-shortcuts`** |
@@ -204,7 +206,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 心理 / 行为科学 | `marketing-psychology` |
 | 文案 / 润色 | `copywriting` / `copy-editing` |
 | CRO / 引导 | `cro` / `onboarding` |
-| SEO / AI 搜索 / 站内架构 / 程序化页 | `seo-audit` / `ai-seo` / `site-architecture` / `programmatic-seo` |
+| SEO / AI 搜索 / 站内架构 / 程序化页 | `claude-seo` / `ai-seo` / `site-architecture` / `programmatic-seo` |
 | 内容战略 | `content-strategy` |
 | 素材 / 归因 / A/B | `ad-creative` / `attribution` / `ab-testing` |
 | 获客 / 冷邮件 / 线索磁铁 / 免费工具 | `prospecting` / `cold-email` / `lead-magnets` / `free-tools` |
@@ -220,7 +222,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 
 ### 覆盖自检（已装营销 skill）
 
-`ab-testing` · `ad-creative` · `ads` · `ai-seo` · `analytics` · `aso` · `attribution` · `churn-prevention` · `co-marketing` · `cold-email` · `community-marketing` · `competitor-profiling` · `competitors` · `content-strategy` · `copy-editing` · `copywriting` · `cro` · `customer-research` · `emails` · `events` · `free-tools` · `image` · `influencer-marketing` · `launch` · `lead-magnets` · `marketing-ideas` · `marketing-loops` · `marketing-plan` · `marketing-psychology` · `offers` · `onboarding` · `paywalls` · `popups` · `pricing` · `product-marketing` · `programmatic-seo` · `prospecting` · `public-relations` · `referrals` · `revops` · `sales-enablement` · `schema` · `seo-audit` · `signup` · `site-architecture` · `sms` · `social` · `video`
+`ab-testing` · `ad-creative` · `ads` · `ai-seo` · `analytics` · `aso` · `attribution` · `churn-prevention` · `co-marketing` · `cold-email` · `community-marketing` · `competitor-profiling` · `competitors` · `content-strategy` · `copy-editing` · `copywriting` · `cro` · `customer-research` · `emails` · `events` · `free-tools` · `image` · `influencer-marketing` · `launch` · `lead-magnets` · `marketing-ideas` · `marketing-loops` · `marketing-plan` · `marketing-psychology` · `offers` · `onboarding` · `paywalls` · `popups` · `pricing` · `product-marketing` · `programmatic-seo` · `prospecting` · `public-relations` · `referrals` · `revops` · `sales-enablement` · `schema` · `claude-seo` · `signup` · `site-architecture` · `sms` · `social` · `video`
 
 ## 其它
 

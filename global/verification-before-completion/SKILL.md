@@ -46,6 +46,7 @@ Skip any step = lying, not verifying
 | Regression test works | Red-green cycle verified | Test passes once |
 | Agent completed | VCS diff shows changes | Agent reports "success" |
 | Requirements met | Line-by-line checklist | Tests passing |
+| 1:1 / 100% / 完全对齐 | Checklist from `full-delivery-no-shortcuts` all ✅ + fresh verify | Partial UI, stubs, “mostly done”, undocumented cuts |
 
 ## Red Flags - STOP
 
@@ -95,6 +96,12 @@ Skip any step = lying, not verifying
 ```
 ✅ Re-read plan → Create checklist → Verify each → Report gaps or completion
 ❌ "Tests pass, phase complete"
+```
+
+**1:1 / full parity (also read `full-delivery-no-shortcuts`):**
+```
+✅ Reference inventory → map every default item → evidence each works
+❌ Stub widgets / “optional” cuts / bridge-only excuses without user-approved scope shrink
 ```
 
 **Agent delegation:**
