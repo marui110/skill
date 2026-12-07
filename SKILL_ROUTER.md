@@ -79,7 +79,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 安全评审 / OWASP / 代码安全检查 | `codex-security` → `security-review` |
 | 浏览器兼容性 / Baseline 状态 | `baseline-status` |
 | 写 / lint 规范版 DESIGN.md（Google 开源规范） | `google-design-md` |
-| 前端界面设计与重构（Google 官方技能，245 行数值规则） | `gemini-frontend-design` |
+| 前端界面设计与重构（数值细则见 frontend-design/references/gemini-rules.md） | `frontend-design` |
 | UI（默认） | `ui-skills-root` → `baseline-ui` / `improve-ui` |
 | 界面全面 polish（细则） | `better-interface`（L2，叠在 UI 默认栈后） |
 | UI 美学批判 | `design-review`（L2） |

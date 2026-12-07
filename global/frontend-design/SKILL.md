@@ -53,3 +53,9 @@ Use active voice as default. A control should say exactly what happens when it's
 Treat failure and emptiness as moments for direction, not mood. Explain what went wrong and how to fix it, in the interface's voice rather than a person's. Errors don't apologize, and they are never vague about what happened. An empty screen is an invitation to act.
 
 Keep the register conversational and tuned: plain verbs, sentence case, no filler, with tone matched to the brand and the audience. Let each element do exactly one job. A label labels, an example demonstrates, and nothing quietly does double duty.
+
+## Google Gemini 数值规则（可选参考）
+
+需要具体数值阈值（字号阶梯、间距、对比度、动效时长等硬规则）时，Read
+`references/gemini-rules.md`（原 gemini-frontend-design 技能 v1.0.0，Apache-2.0）。
+本技能给方向与判断，数值细则以该参考件为准；两者冲突时以本项目 DESIGN.md/设计系统为准。
