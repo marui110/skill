@@ -1,15 +1,15 @@
 {
   "meta": {
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "root": "/Users/rui/.agents/skills",
-    "skill_count": 195,
-    "symlink_count": 99,
-    "budget_total_chars": 59447,
-    "budget_oneline_chars": 20447,
-    "budget_save_pct": 65.6,
-    "codex_disabled_count": 81,
-    "effective_count": 114,
-    "effective_budget_chars": 32123
+    "skill_count": 181,
+    "symlink_count": 102,
+    "budget_total_chars": 57294,
+    "budget_oneline_chars": 19002,
+    "budget_save_pct": 66.8,
+    "codex_disabled_count": 80,
+    "effective_count": 101,
+    "effective_budget_chars": 30509
   },
   "list1_groups": [
     {
@@ -177,42 +177,9 @@
       "id": "thcli",
       "title": "腾讯云 TokenHub 家族（族内重叠评估）",
       "kind": "curated",
-      "members": [
-        "thcli-3d",
-        "thcli-agent",
-        "thcli-audio",
-        "thcli-auth",
-        "thcli-chat",
-        "thcli-doctor",
-        "thcli-endpoint",
-        "thcli-image",
-        "thcli-key",
-        "thcli-models",
-        "thcli-monitor",
-        "thcli-overview",
-        "thcli-plan",
-        "thcli-shared",
-        "thcli-tokenhub-docs",
-        "thcli-usage",
-        "thcli-video"
-      ],
-      "count": 17,
-      "overlap_pairs": [
-        {
-          "pair": [
-            "thcli-3d",
-            "thcli-image"
-          ],
-          "jaccard": 0.295
-        },
-        {
-          "pair": [
-            "thcli-endpoint",
-            "thcli-key"
-          ],
-          "jaccard": 0.294
-        }
-      ],
+      "members": [],
+      "count": 0,
+      "overlap_pairs": [],
       "suggested_keep": [],
       "disable_candidates": [],
       "risk": "decide",
@@ -298,15 +265,15 @@
     }
   ],
   "list2_budget": {
-    "skill_count": 195,
-    "codex_disabled_count": 81,
-    "effective_count": 114,
-    "total_budget_chars": 59447,
-    "estimated_oneline_chars": 20447,
-    "effective_budget_chars": 32123,
-    "effective_oneline_chars": 12017,
-    "save_if_one_line": 39000,
-    "save_pct": 65.6,
+    "skill_count": 181,
+    "codex_disabled_count": 80,
+    "effective_count": 101,
+    "total_budget_chars": 57294,
+    "estimated_oneline_chars": 19002,
+    "effective_budget_chars": 30509,
+    "effective_oneline_chars": 10673,
+    "save_if_one_line": 38292,
+    "save_pct": 66.8,
     "rows": [
       {
         "dir": "dingtalk-misc",
@@ -381,10 +348,10 @@
         "desc": "Build and publish Chrome Extensions using Manifest V3 best practices. Use this s"
       },
       {
-        "dir": "seo-audit",
-        "budget": 821,
-        "oneline": 84,
-        "desc": "When the user wants to audit, review, or diagnose SEO issues on their site. Also"
+        "dir": "modern-web-guidance",
+        "budget": 874,
+        "oneline": 73,
+        "desc": "Search tool for modern web development best practices. MANDATORY: Execute FIRST "
       },
       {
         "dir": "competitor-profiling",
@@ -429,6 +396,12 @@
         "desc": "Structures git workflow practices. Use when making any code change. Use when com"
       },
       {
+        "dir": "claude-seo",
+        "budget": 628,
+        "oneline": 70,
+        "desc": "Comprehensive SEO analysis for any website or business type. Full site audits, s"
+      },
+      {
         "dir": "competitors",
         "budget": 612,
         "oneline": 113,
@@ -457,12 +430,6 @@
         "budget": 568,
         "oneline": 217,
         "desc": "Drives the GUI of a local app window in the background through `orca computer`, "
-      },
-      {
-        "dir": "thcli-tokenhub-docs",
-        "budget": 548,
-        "oneline": 201,
-        "desc": "提供腾讯云大模型服务平台 TokenHub 官方产品文档的索引地图，以及把 TokenHub 模型接入各类 AI 工具/Agent（WorkBuddy、Clau"
       },
       {
         "dir": "saga-orchestration",
@@ -505,6 +472,12 @@
         "budget": 464,
         "oneline": 156,
         "desc": "Review workspace changes, PRs, commits, or branch comparisons with OCR's native "
+      },
+      {
+        "dir": "google-design-md",
+        "budget": 459,
+        "oneline": 126,
+        "desc": "Write or validate a DESIGN.md that follows Google's open DESIGN.md format (googl"
       },
       {
         "dir": "runtime-config-source-of-truth",
@@ -639,12 +612,6 @@
         "desc": "Audit and fix HTML metadata including page titles, meta descriptions, canonical "
       },
       {
-        "dir": "thcli-agent",
-        "budget": 353,
-        "oneline": 186,
-        "desc": "用 thcli equip 把腾讯云 TokenHub 的模型一键接入本地 AI 工具——Claude Code、Codex、CodeBuddy Code、Op"
-      },
-      {
         "dir": "debugging-and-error-recovery",
         "budget": 351,
         "oneline": 67,
@@ -697,12 +664,6 @@
         "budget": 319,
         "oneline": 97,
         "desc": "Generate an interactive bash wizard that walks a human through steps only they c"
-      },
-      {
-        "dir": "thcli-video",
-        "budget": 316,
-        "oneline": 87,
-        "desc": "用 thcli +gen <接口> 生成视频（腾讯云 TokenHub 16 个接口 24 个模型，覆盖文生/图生/首尾帧/参考生/全能编辑/动作控制；含 Kl"
       },
       {
         "dir": "egm-brainstorm",
@@ -775,6 +736,12 @@
         "budget": 264,
         "oneline": 58,
         "desc": "Breaks work into ordered tasks. Use when you have a spec or clear requirements a"
+      },
+      {
+        "dir": "pptagent",
+        "budget": 261,
+        "oneline": 128,
+        "desc": "Create and revise editable PowerPoint presentations from a brief using HTML slid"
       },
       {
         "dir": "code-review-and-quality",
@@ -885,12 +852,6 @@
         "desc": "Master REST and GraphQL API design principles to build intuitive, scalable, and "
       },
       {
-        "dir": "thcli-3d",
-        "budget": 240,
-        "oneline": 152,
-        "desc": "用 thcli +gen <接口> 生成 360° 全景图、交互式 3D 场景或 3D 模型（腾讯云 TokenHub 3 个接口：世界模型 hy-world2"
-      },
-      {
         "dir": "fixing-accessibility",
         "budget": 238,
         "oneline": 154,
@@ -919,12 +880,6 @@
         "budget": 229,
         "oneline": 99,
         "desc": "Evolve global Agent Skills from corrections, repeated failures, or reusable work"
-      },
-      {
-        "dir": "thcli-image",
-        "budget": 228,
-        "oneline": 92,
-        "desc": "用 thcli +gen <接口> 生成或编辑图片（腾讯云 TokenHub 6 个接口 13 个模型，覆盖文生图/图生图/多轮会话编辑/组图/透明底/图层拆分"
       },
       {
         "dir": "ci-cd-and-automation",
@@ -1029,12 +984,6 @@
         "desc": "Diagnose ambiguous failures before editing. Use for unknown causes, intermittent"
       },
       {
-        "dir": "thcli-audio",
-        "budget": 186,
-        "oneline": 95,
-        "desc": "用 thcli +gen <接口> 做语音与音乐生成（腾讯云 TokenHub 8 个接口 15 个模型，覆盖语音识别/合成/音色克隆/音色设计/视频配音/音乐"
-      },
-      {
         "dir": "executing-plans",
         "budget": 185,
         "oneline": 185,
@@ -1053,12 +1002,6 @@
         "desc": "钉钉(DingTalk) MultiSkill 的轻量共享入口。Use when 用户泛称 DWS/钉钉操作但未明确产品、请求跨产品编排、需要 URL 类型预检"
       },
       {
-        "dir": "thcli-plan",
-        "budget": 178,
-        "oneline": 109,
-        "desc": "用 thcli plan 查询腾讯云 TokenHub 的套餐（TokenPlan，企业版/轻享版）与专属 Key——列出套餐、看套餐详情与额度、看套餐可用模型"
-      },
-      {
         "dir": "surgical-patch",
         "budget": 176,
         "oneline": 85,
@@ -1075,12 +1018,6 @@
         "budget": 174,
         "oneline": 174,
         "desc": "Writes and reviews interface copy, from labels and errors to empty states and co"
-      },
-      {
-        "dir": "thcli-monitor",
-        "budget": 174,
-        "oneline": 103,
-        "desc": "用 thcli monitor 查腾讯云 TokenHub 的服务健康度——文本模型的请求量/错误率/延迟/TPM 等指标，以及非文本模型（图片/视频/音频/3"
       },
       {
         "dir": "database-schema-designer",
@@ -1111,12 +1048,6 @@
         "budget": 169,
         "oneline": 56,
         "desc": "Restructure code while preserving behavior. Use for extraction, consolidation, o"
-      },
-      {
-        "dir": "thcli-usage",
-        "budget": 165,
-        "oneline": 97,
-        "desc": "用 thcli usage 查腾讯云 TokenHub 的 token 用量——按模型/接入点/API Key 维度的用量排行（终端图表）、账号整体用量走势、导"
       },
       {
         "dir": "dingtalk-contact",
@@ -1155,22 +1086,10 @@
         "desc": "钉钉群聊与消息。Use when 收发/搜索消息、建群、群治理、Bot/Webhook、文件、AI/A2UI 卡片流式，或仅限 IM 的消息谓词筛选。跨源主题/"
       },
       {
-        "dir": "thcli-models",
-        "budget": 159,
-        "oneline": 88,
-        "desc": "用 thcli models 查腾讯云 TokenHub 模型广场——列出模型、看单个模型详情与规格、查比价、按自然语言需求推荐模型、横向对比多个模型。当用户想"
-      },
-      {
         "dir": "to-spec",
         "budget": 156,
         "oneline": 156,
         "desc": "Turn the current conversation into a spec and publish it to the project issue tr"
-      },
-      {
-        "dir": "thcli-overview",
-        "budget": 155,
-        "oneline": 73,
-        "desc": "用 thcli 命令行查询腾讯云 TokenHub（模型广场/推理调用/API 密钥/套餐/用量/端点）的总览与导航。当用户想查模型、查 API Key、跑对话"
       },
       {
         "dir": "improve-codebase-architecture",
@@ -1185,40 +1104,10 @@
         "desc": "Test-driven development. Use when the user wants to build features or fix bugs t"
       },
       {
-        "dir": "thcli-endpoint",
-        "budget": 152,
-        "oneline": 94,
-        "desc": "用 thcli endpoint 查询腾讯云 TokenHub 的推理接入点（Endpoint）——列出接入点、查看单个接入点的状态/计费/免费额度/停止原因。"
-      },
-      {
-        "dir": "thcli-doctor",
-        "budget": 151,
-        "oneline": 110,
-        "desc": "用 thcli doctor 对腾讯云 TokenHub 做只读体检与排障——检查登录凭证/站点/云 API 连通/对话用的 Key、诊断某个 Key/接入点/"
-      },
-      {
-        "dir": "thcli-key",
-        "budget": 148,
-        "oneline": 76,
-        "desc": "用 thcli key 查询腾讯云 TokenHub 的 API 密钥——列出密钥、查看单个密钥的状态/绑定范围/额度/IP 白名单。当用户想\"看看有哪些 Ke"
-      },
-      {
         "dir": "better-colors",
         "budget": 143,
         "oneline": 143,
         "desc": "Builds and checks color systems by generating palettes, naming semantic tokens, "
-      },
-      {
-        "dir": "thcli-auth",
-        "budget": 143,
-        "oneline": 77,
-        "desc": "用 thcli auth 管理腾讯云 TokenHub 的登录与凭证——查看当前登录态、浏览器 OAuth 登录、手填永久密钥、登出。当用户\"没登录/登录过期\""
-      },
-      {
-        "dir": "thcli-chat",
-        "budget": 143,
-        "oneline": 66,
-        "desc": "用 thcli +chat 跑腾讯云 TokenHub 模型对话（文本/图片多模态/联网搜索/深度思考/流式）。当用户想让某个腾讯云 TokenHub 模型回答"
       },
       {
         "dir": "triage",
@@ -1321,12 +1210,6 @@
         "budget": 115,
         "oneline": 115,
         "desc": "Shared language for designing a software factory: the tasks it runs and the serv"
-      },
-      {
-        "dir": "thcli-shared",
-        "budget": 115,
-        "oneline": 52,
-        "desc": "thcli（腾讯云 TokenHub 命令行）所有 skill 的公共执行协议。定义认证前提、命令选择顺序、只读/写操作边界、输出与安全规则。任何 thcli-"
       },
       {
         "dir": "ui-skills-root",
@@ -1483,32 +1366,6 @@
   "list3_families_large": {
     "toolchain_families": [
       {
-        "family": "thcli",
-        "count": 17,
-        "bytes": 198584,
-        "budget_chars": 3554,
-        "members": [
-          "thcli-3d",
-          "thcli-agent",
-          "thcli-audio",
-          "thcli-auth",
-          "thcli-chat",
-          "thcli-doctor",
-          "thcli-endpoint",
-          "thcli-image",
-          "thcli-key",
-          "thcli-models",
-          "thcli-monitor",
-          "thcli-overview",
-          "thcli-plan",
-          "thcli-shared",
-          "thcli-tokenhub-docs",
-          "thcli-usage",
-          "thcli-video"
-        ],
-        "note": "处置选项: 保留(确实天天用) / 禁用整族(Codex [[skills.config]] path 或安装层不链) / 隔离(挪出扫描路径 ~/.agents/_quarantine/)"
-      },
-      {
         "family": "dingtalk",
         "count": 16,
         "bytes": 3870704,
@@ -1651,6 +1508,12 @@
         "budget": 954
       },
       {
+        "dir": "claude-seo",
+        "bytes": 911969,
+        "file_count": 174,
+        "budget": 628
+      },
+      {
         "dir": "vercel-optimize",
         "bytes": 827340,
         "file_count": 156,
@@ -1745,7 +1608,7 @@
       "name": "architecture-designer",
       "is_symlink": false,
       "target": "",
-      "codex_disabled": false,
+      "codex_disabled": true,
       "description": "Use when designing new high-level system architecture, reviewing existing designs, or making architectural decisions. Invoke to create architecture diagrams, write Architecture Decision Records (ADRs), evaluate technology trade-offs, design component interactions, and plan for scalability. Use for system design, architecture review, microservices structuring, ADR authoring, scalability planning, and infrastructure pattern selection — distinct from code-level design patterns or database-only design tasks.",
       "name_len": 21,
       "desc_len": 509,
@@ -2062,6 +1925,23 @@
       "bytes": 1565,
       "family": "",
       "first_section": "Write a handoff summary of the current conversation so a fresh agent can continue the work. Save it to the temporary directory of the user's OS, then launch a background agent seeded with it as its prompt: `claude --bg -"
+    },
+    {
+      "dir": "claude-seo",
+      "name": "claude-seo",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/claude-seo",
+      "codex_disabled": false,
+      "description": "Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (crawlability, indexability, Core Web Vitals with INP), schema markup, content quality (E-E-A-T), image optimization, sitemap analysis, and GEO for AI Overviews/ChatGPT/Perplexity. Industry detection for SaaS, e-commerce, local, publishers, agencies. Triggers on: SEO, audit, schema, Core Web Vitals, sitemap, E-E-A-T, AI Overviews, GEO, technical SEO, content quality, page speed. Use this hub only when the SEO domain is clear and the requested workflow is not; otherwise use the specific seo-* skill.",
+      "name_len": 10,
+      "desc_len": 618,
+      "budget_len": 628,
+      "first_sentence": "Comprehensive SEO analysis for any website or business type.",
+      "oneline_len": 70,
+      "file_count": 174,
+      "bytes": 911969,
+      "family": "",
+      "first_section": "数据类：seo-dataforseo / seo-posthog / seo-drift / seo-flow / seo-image-gen / seo-agentic"
     },
     {
       "dir": "code-review",
@@ -3118,6 +2998,23 @@
       "first_section": "| 新 skill 链接 | `ln -sfn ~/.agents/skills/<name> ~/.cursor/skills/<name>`，Claude Desktop 同法（`~/.claude/skills/<name>`） |"
     },
     {
+      "dir": "google-design-md",
+      "name": "google-design-md",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/google-design-md",
+      "codex_disabled": false,
+      "description": "Write or validate a DESIGN.md that follows Google's open DESIGN.md format (google-labs-code/design.md, alpha). Use when asked for a machine-readable design system file — colors, typography, rounded, spacing tokens plus prose — readable by Stitch, aistudio and coding agents, and checkable with `npx @google/design.md lint`. Prefer this over create-design-md when the project must interop with the DESIGN.md spec or a lintable file is required.",
+      "name_len": 16,
+      "desc_len": 443,
+      "budget_len": 459,
+      "first_sentence": "Write or validate a DESIGN.md that follows Google's open DESIGN.md format (google-labs-code/design.md, alpha).",
+      "oneline_len": 126,
+      "file_count": 15,
+      "bytes": 135835,
+      "family": "",
+      "first_section": "- Prose sections (Overview, Colors rationale, Do/Don't) stay in the body; do not move rationale into frontmatter."
+    },
+    {
       "dir": "grill-me",
       "name": "grill-me",
       "is_symlink": false,
@@ -3424,6 +3321,23 @@
       "first_section": "- [ ] Run type check to verify"
     },
     {
+      "dir": "modern-web-guidance",
+      "name": "modern-web-guidance",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/modern-web-guidance",
+      "codex_disabled": false,
+      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns. Trigger immediately for: modals/dialogs/popovers, tables, dark mode, anchor positioning, container queries, view transitions, scroll-driven animations, parallax/reveals, forms, validation, autofill, accessibility, custom selects, scrollbars, CWV (LCP, INP, CLS), content-visibility, fetch priority, image optimization, security, passkeys, HTML sanitization, web components, dates/timezones, built-in AI, WebAssembly, standard HTML/CSS/DOM in frameworks, etc. DO NOT trigger for: backend (SQL, ORMs, API routes), infra/scripts (CI/CD, Docker, Actions, Python/Go, Git), or tooling/trivial (Vite, tsconfig, ESLint, tests, copy/renames, 3P docs), etc.",
+      "name_len": 19,
+      "desc_len": 855,
+      "budget_len": 874,
+      "first_sentence": "Search tool for modern web development best practices.",
+      "oneline_len": 73,
+      "file_count": 1,
+      "bytes": 8890,
+      "family": "",
+      "first_section": "* **Reactive Policy Discovery**: Suggest documenting a policy in `AGENTS.md` or `CLAUDE.md` (e.g., `**Browser Support:** Allow Newly Available features, but only adopt custom fallback code that adds <= 20 lines and no ex"
+    },
+    {
       "dir": "nextjs-saas-feature-scaffold",
       "name": "nextjs-saas-feature-scaffold",
       "is_symlink": true,
@@ -3677,6 +3591,23 @@
       "bytes": 2383,
       "family": "ponytail",
       "first_section": "\"stop ponytail-review\" or \"normal mode\": revert to verbose review style."
+    },
+    {
+      "dir": "pptagent",
+      "name": "pptagent",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/pptagent",
+      "codex_disabled": false,
+      "description": "Create and revise editable PowerPoint presentations from a brief using HTML slide sources, rendering, and visual review. Use when the requested deliverable is a PPTX deck. The host authors the slides; text-only hosts can use an external visual reviewer.",
+      "name_len": 8,
+      "desc_len": 253,
+      "budget_len": 261,
+      "first_sentence": "Create and revise editable PowerPoint presentations from a brief using HTML slide sources, rendering, and visual review.",
+      "oneline_len": 128,
+      "file_count": 23,
+      "bytes": 143203,
+      "family": "",
+      "first_section": "Keep API keys in environment variables or the skill's `.env`, outside artifacts."
     },
     {
       "dir": "pptx",
@@ -4006,7 +3937,7 @@
       "name": "senior-architect",
       "is_symlink": false,
       "target": "",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams. Load whenever the user asks should we split, which database, will it scale, or wants an ADR.",
       "name_len": 16,
       "desc_len": 232,
@@ -4017,23 +3948,6 @@
       "bytes": 122900,
       "family": "",
       "first_section": "3. Use `--verbose` flag for detailed explanations and recommendations"
-    },
-    {
-      "dir": "seo-audit",
-      "name": "seo-audit",
-      "is_symlink": true,
-      "target": "/Users/rui/Documents/我的代码/skill/global/seo-audit",
-      "codex_disabled": true,
-      "description": "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions \"SEO audit,\" \"technical SEO,\" \"why am I not ranking,\" \"SEO issues,\" \"on-page SEO,\" \"meta tags review,\" \"SEO health check,\" \"my traffic dropped,\" \"lost rankings,\" \"not showing up in Google,\" \"site isn't ranking,\" \"Google update hit me,\" \"page speed,\" \"core web vitals,\" \"crawl errors,\" \"indexing issues,\" \"stuck on page 2,\" \"striking distance keywords,\" \"title tag rewrite,\" \"low CTR,\" \"local SEO,\" \"Google Business Profile,\" or \"map pack.\" Use this even if the user just says something vague like \"my SEO is bad\" or \"help with SEO\" — start with an audit. For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema. For AI search optimization, see ai-seo.",
-      "name_len": 9,
-      "desc_len": 812,
-      "budget_len": 821,
-      "first_sentence": "When the user wants to audit, review, or diagnose SEO issues on their site.",
-      "oneline_len": 84,
-      "file_count": 9,
-      "bytes": 80633,
-      "family": "",
-      "first_section": "- **analytics**: For measuring SEO performance"
     },
     {
       "dir": "setup-matt-pocock-skills",
@@ -4289,295 +4203,6 @@
       "bytes": 17283,
       "family": "",
       "first_section": "No exceptions without your human partner's permission."
-    },
-    {
-      "dir": "thcli-3d",
-      "name": "thcli-3d",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli +gen <接口> 生成 360° 全景图、交互式 3D 场景或 3D 模型（腾讯云 TokenHub 3 个接口：世界模型 hy-world2-panorama/hy-world2-scene + 混元 3D 三模型，支持 GLB/FBX/OBJ/STL 等格式导出）。当用户要生成全景图、3D 场景、可漫游可交互空间，文生/图生 3D 模型，或查询 3D 生成任务进度时使用。会消耗 token 产生费用，但不修改任何云端资源配置，可引导执行。",
-      "name_len": 8,
-      "desc_len": 232,
-      "budget_len": 240,
-      "first_sentence": "用 thcli +gen <接口> 生成 360° 全景图、交互式 3D 场景或 3D 模型（腾讯云 TokenHub 3 个接口：世界模型 hy-world2-panorama/hy-world2-scene + 混元 3D 三模型，支持 GLB/FBX/OBJ/STL 等格式导出）。",
-      "oneline_len": 152,
-      "file_count": 1,
-      "bytes": 7980,
-      "family": "thcli",
-      "first_section": "- 环境体检：**thcli-doctor**"
-    },
-    {
-      "dir": "thcli-agent",
-      "name": "thcli-agent",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli equip 把腾讯云 TokenHub 的模型一键接入本地 AI 工具——Claude Code、Codex、CodeBuddy Code、OpenCode、OpenClaw、Kimi Code、Pi、WorkBuddy、Kilo Code（写配置文件），以及 Cursor、Cline、Roo Code、Trae（给出界面填写项）。当用户说\"帮我把 Claude Code 接到 TokenHub\"\"用我的个人套餐配 Codex\"\"我的 Agent 该填什么 Base URL\"\"先把 Codex 装上\"时使用。查看类可执行；equip（完整接入）/ equip install（纯安装）/ equip restore 会改本地环境或配置文件，只输出命令给用户执行。",
-      "name_len": 11,
-      "desc_len": 342,
-      "budget_len": 353,
-      "first_sentence": "用 thcli equip 把腾讯云 TokenHub 的模型一键接入本地 AI 工具——Claude Code、Codex、CodeBuddy Code、OpenCode、OpenClaw、Kimi Code、Pi、WorkBuddy、Kilo Code（写配置文件），以及 Cursor、Cline、Roo Code、Trae（给出界面填写项）。",
-      "oneline_len": 186,
-      "file_count": 1,
-      "bytes": 9365,
-      "family": "thcli",
-      "first_section": "- 排障：**thcli-doctor**"
-    },
-    {
-      "dir": "thcli-audio",
-      "name": "thcli-audio",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli +gen <接口> 做语音与音乐生成（腾讯云 TokenHub 8 个接口 15 个模型，覆盖语音识别/合成/音色克隆/音色设计/视频配音/音乐生成）。当用户要转写音视频或提取字幕（SRT/VTT）、文字合成语音、克隆或设计音色、视频翻译配音、生成音乐或写歌时使用。会消耗 token 产生费用，但不修改任何云端资源配置，可引导执行。",
-      "name_len": 11,
-      "desc_len": 175,
-      "budget_len": 186,
-      "first_sentence": "用 thcli +gen <接口> 做语音与音乐生成（腾讯云 TokenHub 8 个接口 15 个模型，覆盖语音识别/合成/音色克隆/音色设计/视频配音/音乐生成）。",
-      "oneline_len": 95,
-      "file_count": 1,
-      "bytes": 15079,
-      "family": "thcli",
-      "first_section": "- 环境体检：**thcli-doctor**"
-    },
-    {
-      "dir": "thcli-auth",
-      "name": "thcli-auth",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli auth 管理腾讯云 TokenHub 的登录与凭证——查看当前登录态、浏览器 OAuth 登录、手填永久密钥、登出。当用户\"没登录/登录过期\"\"想切换账号登录\"\"查看当前用哪个账号\"或任何命令报鉴权错误时使用。登录与本地凭证属使用前提，可引导执行。",
-      "name_len": 10,
-      "desc_len": 133,
-      "budget_len": 143,
-      "first_sentence": "用 thcli auth 管理腾讯云 TokenHub 的登录与凭证——查看当前登录态、浏览器 OAuth 登录、手填永久密钥、登出。",
-      "oneline_len": 77,
-      "file_count": 1,
-      "bytes": 4362,
-      "family": "thcli",
-      "first_section": "- 对话用的 Key（+chat 用）：**thcli-chat** / `thcli chat-config`"
-    },
-    {
-      "dir": "thcli-chat",
-      "name": "thcli-chat",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli +chat 跑腾讯云 TokenHub 模型对话（文本/图片多模态/联网搜索/深度思考/流式）。当用户想让某个腾讯云 TokenHub 模型回答问题、理解图片、读文本文件内容时使用。会消耗 token 产生费用，但不修改任何云端资源配置，可引导执行。",
-      "name_len": 10,
-      "desc_len": 133,
-      "budget_len": 143,
-      "first_sentence": "用 thcli +chat 跑腾讯云 TokenHub 模型对话（文本/图片多模态/联网搜索/深度思考/流式）。",
-      "oneline_len": 66,
-      "file_count": 1,
-      "bytes": 7914,
-      "family": "thcli",
-      "first_section": "- 环境体检：**thcli-doctor**"
-    },
-    {
-      "dir": "thcli-doctor",
-      "name": "thcli-doctor",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli doctor 对腾讯云 TokenHub 做只读体检与排障——检查登录凭证/站点/云 API 连通/对话用的 Key、诊断某个 Key/接入点/模型/套餐为何调不通、查错误码含义。当用户报告\"调不通\"\"401\"\"额度不对\"\"接入点停了\"或想做整体健康检查时使用。",
-      "name_len": 12,
-      "desc_len": 139,
-      "budget_len": 151,
-      "first_sentence": "用 thcli doctor 对腾讯云 TokenHub 做只读体检与排障——检查登录凭证/站点/云 API 连通/对话用的 Key、诊断某个 Key/接入点/模型/套餐为何调不通、查错误码含义。",
-      "oneline_len": 110,
-      "file_count": 2,
-      "bytes": 7789,
-      "family": "thcli",
-      "first_section": "- 相关域：**thcli-key**（Key 查询）、**thcli-endpoint**（接入点查询）、**thcli-plan**（套餐查询）、**thcli-chat**（对话报错联动）"
-    },
-    {
-      "dir": "thcli-endpoint",
-      "name": "thcli-endpoint",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli endpoint 查询腾讯云 TokenHub 的推理接入点（Endpoint）——列出接入点、查看单个接入点的状态/计费/免费额度/停止原因。当用户想\"有哪些接入点\"\"这个 ep-xxx 什么状态\"\"接入点为什么停了\"时使用。仅查询，不涉及部署/修改/删除。",
-      "name_len": 14,
-      "desc_len": 138,
-      "budget_len": 152,
-      "first_sentence": "用 thcli endpoint 查询腾讯云 TokenHub 的推理接入点（Endpoint）——列出接入点、查看单个接入点的状态/计费/免费额度/停止原因。",
-      "oneline_len": 94,
-      "file_count": 2,
-      "bytes": 5797,
-      "family": "thcli",
-      "first_section": "- 接入点用量：**thcli-usage**（`usage rank --dimension endpoint`）"
-    },
-    {
-      "dir": "thcli-image",
-      "name": "thcli-image",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli +gen <接口> 生成或编辑图片（腾讯云 TokenHub 6 个接口 13 个模型，覆盖文生图/图生图/多轮会话编辑/组图/透明底/图层拆分；含混元 v3.5、Seedream、Vidu、Kling 组图与主体引用）。当用户要生成图片、把文字描述转成图片、用参考图生成或编辑图片、做透明底商品图、拆分图层，或查询图片生成任务状态与可用模型时使用。会消耗 token 产生费用，但不修改任何云端资源配置，可引导执行。",
-      "name_len": 11,
-      "desc_len": 217,
-      "budget_len": 228,
-      "first_sentence": "用 thcli +gen <接口> 生成或编辑图片（腾讯云 TokenHub 6 个接口 13 个模型，覆盖文生图/图生图/多轮会话编辑/组图/透明底/图层拆分；",
-      "oneline_len": 92,
-      "file_count": 1,
-      "bytes": 14648,
-      "family": "thcli",
-      "first_section": "- 环境体检：**thcli-doctor**"
-    },
-    {
-      "dir": "thcli-key",
-      "name": "thcli-key",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli key 查询腾讯云 TokenHub 的 API 密钥——列出密钥、查看单个密钥的状态/绑定范围/额度/IP 白名单。当用户想\"看看有哪些 Key\"\"这把 Key 绑了什么\"\"Key 额度用了多少\"\"Key 是不是停用了\"时使用。仅查询，不涉及创建/修改/删除。",
-      "name_len": 9,
-      "desc_len": 139,
-      "budget_len": 148,
-      "first_sentence": "用 thcli key 查询腾讯云 TokenHub 的 API 密钥——列出密钥、查看单个密钥的状态/绑定范围/额度/IP 白名单。",
-      "oneline_len": 76,
-      "file_count": 2,
-      "bytes": 7287,
-      "family": "thcli",
-      "first_section": "- 授权的资源（接入点）：**thcli-endpoint**"
-    },
-    {
-      "dir": "thcli-models",
-      "name": "thcli-models",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli models 查腾讯云 TokenHub 模型广场——列出模型、看单个模型详情与规格、查比价、按自然语言需求推荐模型、横向对比多个模型。当用户想\"有哪些模型\"\"这个模型多少钱\"\"帮我找个能做 X 的模型\"\"对比这几个模型\"时使用。仅查询，不涉及开通付费/领取额度等写与计费操作。",
-      "name_len": 12,
-      "desc_len": 147,
-      "budget_len": 159,
-      "first_sentence": "用 thcli models 查腾讯云 TokenHub 模型广场——列出模型、看单个模型详情与规格、查比价、按自然语言需求推荐模型、横向对比多个模型。",
-      "oneline_len": 88,
-      "file_count": 2,
-      "bytes": 9243,
-      "family": "thcli",
-      "first_section": "- 接入点：**thcli-endpoint**"
-    },
-    {
-      "dir": "thcli-monitor",
-      "name": "thcli-monitor",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli monitor 查腾讯云 TokenHub 的服务健康度——文本模型的请求量/错误率/延迟/TPM 等指标，以及非文本模型（图片/视频/音频/3D）的产出量与质量。当用户想知道\"服务稳不稳\"\"错误率高不高\"\"延迟多少\"\"视频生成了多少时长\"\"图片生成量\"时使用。纯只读观测，不涉及任何云端资源写或计费操作。",
-      "name_len": 13,
-      "desc_len": 161,
-      "budget_len": 174,
-      "first_sentence": "用 thcli monitor 查腾讯云 TokenHub 的服务健康度——文本模型的请求量/错误率/延迟/TPM 等指标，以及非文本模型（图片/视频/音频/3D）的产出量与质量。",
-      "oneline_len": 103,
-      "file_count": 2,
-      "bytes": 5402,
-      "family": "thcli",
-      "first_section": "- 指标分组依据与下钻规则见 `references/perf-metrics.md`"
-    },
-    {
-      "dir": "thcli-overview",
-      "name": "thcli-overview",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli 命令行查询腾讯云 TokenHub（模型广场/推理调用/API 密钥/套餐/用量/端点）的总览与导航。当用户想查模型、查 API Key、跑对话、看用量、查套餐或排障时，从这里开始，再进入对应的资源域 skill。仅查询与导航，不涉及创建/修改/删除/计费等写操作。",
-      "name_len": 14,
-      "desc_len": 141,
-      "budget_len": 155,
-      "first_sentence": "用 thcli 命令行查询腾讯云 TokenHub（模型广场/推理调用/API 密钥/套餐/用量/端点）的总览与导航。",
-      "oneline_len": 73,
-      "file_count": 1,
-      "bytes": 5909,
-      "family": "thcli",
-      "first_section": "- 各资源域：**thcli-models** / **thcli-key** / **thcli-endpoint** / **thcli-plan** / **thcli-usage** / **thcli-monitor** / **thcli-doctor** / **thcli-chat** / **thcli-agent** / **thcli-auth**"
-    },
-    {
-      "dir": "thcli-plan",
-      "name": "thcli-plan",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli plan 查询腾讯云 TokenHub 的套餐（TokenPlan，企业版/轻享版）与专属 Key——列出套餐、看套餐详情与额度、看套餐可用模型、看用量明细、列出与查看专属 Key。当用户想\"有哪些套餐\"\"套餐额度还剩多少\"\"这个套餐能用哪些模型\"\"专属 Key 列表\"时使用。仅查询，不涉及购买/续费/升配等计费操作。",
-      "name_len": 10,
-      "desc_len": 168,
-      "budget_len": 178,
-      "first_sentence": "用 thcli plan 查询腾讯云 TokenHub 的套餐（TokenPlan，企业版/轻享版）与专属 Key——列出套餐、看套餐详情与额度、看套餐可用模型、看用量明细、列出与查看专属 Key。",
-      "oneline_len": 109,
-      "file_count": 2,
-      "bytes": 10080,
-      "family": "thcli",
-      "first_section": "- 普通 API 密钥（非专属）：**thcli-key**"
-    },
-    {
-      "dir": "thcli-shared",
-      "name": "thcli-shared",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "thcli（腾讯云 TokenHub 命令行）所有 skill 的公共执行协议。定义认证前提、命令选择顺序、只读/写操作边界、输出与安全规则。任何 thcli-* skill 在执行命令前都应先遵循本协议。",
-      "name_len": 12,
-      "desc_len": 103,
-      "budget_len": 115,
-      "first_sentence": "thcli（腾讯云 TokenHub 命令行）所有 skill 的公共执行协议。",
-      "oneline_len": 52,
-      "file_count": 1,
-      "bytes": 8094,
-      "family": "thcli",
-      "first_section": "具体命令用法见各资源域 skill：`thcli-overview`（总览导航）、`thcli-models`、`thcli-key`、`thcli-endpoint`、`thcli-plan`、`thcli-usage`、`thcli-monitor`、`thcli-doctor`、`thcli-chat`、`thcli-auth`、`thcli-image`、`thcli-video`、`thcli-audio`、`thcli-3d"
-    },
-    {
-      "dir": "thcli-tokenhub-docs",
-      "name": "thcli-tokenhub-docs",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "提供腾讯云大模型服务平台 TokenHub 官方产品文档的索引地图，以及把 TokenHub 模型接入各类 AI 工具/Agent（WorkBuddy、Claude Code、Cursor、CodeBuddy Code、OpenCode、Cline、OpenClaw、Hermes Agent、Kilo Code、Roo Code、Codex 等）的完整配置模板。**同时区分国内站（cloud.tencent.com，域名 tokenhub.tencentmaas.com）与国际站（tencentcloud.com，域名 tokenhub-intl.tencentcloudmaas.com）**——两站的 Base URL、控制台地址、部分可用模型均不同，绝不能用国内站配置套给国际站用户，反之亦然。当用户用自然语言表达\"帮我把 TokenHub 的 xxx 模型接入 workbuddy/claude code/cursor 等\"这类接入配置需求时使用；也在用户询问 TokenHub 的功能、计费、API Key 管理、Token Plan、模型列表等任何官方文档涉及的问题、且需要快速定位到对应文档或直接给出答案（而不是让用户自己翻文档）时使用。",
-      "name_len": 19,
-      "desc_len": 529,
-      "budget_len": 548,
-      "first_sentence": "提供腾讯云大模型服务平台 TokenHub 官方产品文档的索引地图，以及把 TokenHub 模型接入各类 AI 工具/Agent（WorkBuddy、Claude Code、Cursor、CodeBuddy Code、OpenCode、Cline、OpenClaw、Hermes Agent、Kilo Code、Roo Code、Codex 等）的完整配置模板。",
-      "oneline_len": 201,
-      "file_count": 4,
-      "bytes": 45303,
-      "family": "thcli",
-      "first_section": "- **API Key 安全**：协助用户配置时不要把明文 API Key 写入非目标配置文件之外的任何地方（如日志、注释、多余的中间文件）。"
-    },
-    {
-      "dir": "thcli-usage",
-      "name": "thcli-usage",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli usage 查腾讯云 TokenHub 的 token 用量——按模型/接入点/API Key 维度的用量排行（终端图表）、账号整体用量走势、导出 CSV。当用户想知道\"谁用得最多\"\"这个月用了多少 token\"\"用量趋势\"\"导出用量报表\"时使用。纯只读统计，不涉及任何云端资源写或计费操作。",
-      "name_len": 11,
-      "desc_len": 154,
-      "budget_len": 165,
-      "first_sentence": "用 thcli usage 查腾讯云 TokenHub 的 token 用量——按模型/接入点/API Key 维度的用量排行（终端图表）、账号整体用量走势、导出 CSV。",
-      "oneline_len": 97,
-      "file_count": 2,
-      "bytes": 5903,
-      "family": "thcli",
-      "first_section": "- 细节（响应结构、分页与全量的范围差异、非文本模型处理）见 `references/metrics.md`"
-    },
-    {
-      "dir": "thcli-video",
-      "name": "thcli-video",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "用 thcli +gen <接口> 生成视频（腾讯云 TokenHub 16 个接口 24 个模型，覆盖文生/图生/首尾帧/参考生/全能编辑/动作控制；含 Kling、Vidu、PixVerse、MiniMax、混元、vega），及管理 Kling 自定义主体与音色（+gen resource kling-element/kling-voice）。当用户要生成视频、图生视频、参考视频、首尾帧补间、复刻动作、编辑已有视频（换背景等），创建/查询 Kling 主体与音色，或查询视频生成任务进度时使用。生成消耗 token 产生费用；Kling 主体/音色的创建与删除是云端写操作，须先提示用户并确认后再执行。",
-      "name_len": 11,
-      "desc_len": 305,
-      "budget_len": 316,
-      "first_sentence": "用 thcli +gen <接口> 生成视频（腾讯云 TokenHub 16 个接口 24 个模型，覆盖文生/图生/首尾帧/参考生/全能编辑/动作控制；",
-      "oneline_len": 87,
-      "file_count": 1,
-      "bytes": 28429,
-      "family": "thcli",
-      "first_section": "- 环境体检：**thcli-doctor**"
     },
     {
       "dir": "to-questionnaire",

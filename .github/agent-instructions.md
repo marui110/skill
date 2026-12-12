@@ -1,26 +1,26 @@
 # Agent Instructions — Global Agent Standards
 
-> 本文件聚合 WorkBuddy / Cursor 共用的全局规则、Skills 路由与 agent_KB 协议。
+> 本文件聚合 Claude Desktop / Grok Build 共用的全局规则、Skills 路由与 agent_KB 协议。
 > 权威源：`~/.cursor/rules/global-*.mdc`、`~/Documents/我的代码/skill/SKILL_ROUTER.md`、`~/Documents/我的代码/agent_KB/AGENTS.md`
 
 ## 资源路径
 
 | 资源 | 路径 | 说明 |
 |------|------|------|
-| 全局规则 | `~/.cursor/rules/global-*.mdc` | 12 个 `.mdc` 规则文件（Cursor 直读） |
-| Skills 目录 | `~/.agents/skills/`（canonical）→ `~/.cursor/skills`、`~/.workbuddy/skills` | 150+ skills，每个含 `SKILL.md` |
+| 全局规则 | `~/.cursor/rules/global-*.mdc` | 12 个 `.mdc` 规则文件（Grok Build 直读） |
+| Skills 目录 | `~/.agents/skills/`（canonical）→ `~/.cursor/skills`、`~/.claude/skills` | 150+ skills，每个含 `SKILL.md` |
 | 场景路由 | `~/Documents/我的代码/skill/SKILL_ROUTER.md` | 意图 → Skill 映射表 |
 | 全量目录 | `~/Documents/我的代码/skill/SKILLS_INDEX.md` | 所有 skill 索引 |
 | 知识库 | `~/Documents/我的代码/agent_KB/` | 协议见 `AGENTS.md` |
 
-**本机端**：WorkBuddy（`~/.workbuddy/`，项目级 `.workbuddy/`）· Cursor（`~/.cursor/`）。  
+**本机端**：Claude Desktop（`~/.claude/`，项目级 `.claude/`）· Grok Build（`~/.cursor/`）。  
 **已移除**（本机未安装）：Claude Code · Codex · VS Code Copilot · CC Switch · Trae · Windsurf · Gemini CLI · opencode。
 
 ## 全局规则摘要
 
 ### Agent 工作流
 
-- **项目本地规则优先**于全局：先扫 `AGENTS.md`、`.cursor/rules/`、`.workbuddy/`、`README.md`、`package.json` scripts。
+- **项目本地规则优先**于全局：先扫 `AGENTS.md`、`.cursor/rules/`、`.claude/`、`README.md`、`package.json` scripts。
 - 非平凡改动先 spec / plan，再实现与验证。
 - **Phase A（规划）**：意图探索 → spec → 任务分解 → 计划 → Todo
 - **Phase B（实现）**：TDD（失败测试 → 最小实现 → 全绿 → 重构）+ 薄切片交付；UI 先走 ui-skills 路由
@@ -97,7 +97,7 @@
 
 ## Skills 路由（按意图自动匹配）
 
-命中意图时读 `~/.agents/skills/<name>/SKILL.md`（WorkBuddy / Cursor 侧为 symlink 同名路径）。同主题优先级：`test-driven-development`、`design-taste-frontend`；UI 先 `ui-skills-root`。
+命中意图时读 `~/.agents/skills/<name>/SKILL.md`（Claude Desktop / Grok Build 侧为 symlink 同名路径）。同主题优先级：`test-driven-development`、`design-taste-frontend`；UI 先 `ui-skills-root`。
 
 | 意图 | Skill |
 |------|-------|

@@ -1,0 +1,1150 @@
+[
+  {
+    "dir": "site-architecture",
+    "backing": "repo",
+    "len": 670,
+    "cons_len": 606,
+    "cons_save": 64,
+    "nav_removed": [
+      "For SEO audits, see seo-audit.",
+      "For structured data, see schema."
+    ],
+    "cons_lost_tokens": [
+      "audits",
+      "data",
+      "schema",
+      "structured"
+    ],
+    "one_line": 145
+  },
+  {
+    "dir": "agent-kb",
+    "backing": "realdir",
+    "len": 262,
+    "cons_len": 262,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 70
+  },
+  {
+    "dir": "algorithmic-art",
+    "backing": "repo",
+    "len": 324,
+    "cons_len": 324,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 113
+  },
+  {
+    "dir": "architecture-designer",
+    "backing": "realdir",
+    "len": 509,
+    "cons_len": 509,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 138
+  },
+  {
+    "dir": "architecture-patterns",
+    "backing": "realdir",
+    "len": 376,
+    "cons_len": 376,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 147
+  },
+  {
+    "dir": "ask-matt",
+    "backing": "realdir",
+    "len": 83,
+    "cons_len": 83,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 52
+  },
+  {
+    "dir": "auth-implementation-patterns",
+    "backing": "realdir",
+    "len": 231,
+    "cons_len": 231,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 178
+  },
+  {
+    "dir": "brainstorming",
+    "backing": "repo",
+    "len": 213,
+    "cons_len": 213,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 226
+  },
+  {
+    "dir": "browser-testing-with-devtools",
+    "backing": "repo",
+    "len": 326,
+    "cons_len": 326,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 76
+  },
+  {
+    "dir": "chief-of-staff",
+    "backing": "realdir",
+    "len": 126,
+    "cons_len": 126,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 140
+  },
+  {
+    "dir": "chrome-extensions",
+    "backing": "realdir",
+    "len": 858,
+    "cons_len": 858,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 86
+  },
+  {
+    "dir": "ci-cd-and-automation",
+    "backing": "repo",
+    "len": 207,
+    "cons_len": 207,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 51
+  },
+  {
+    "dir": "code-review",
+    "backing": "realdir",
+    "len": 419,
+    "cons_len": 419,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 251
+  },
+  {
+    "dir": "code-review-and-quality",
+    "backing": "repo",
+    "len": 237,
+    "cons_len": 237,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 55
+  },
+  {
+    "dir": "code-simplification",
+    "backing": "repo",
+    "len": 418,
+    "cons_len": 418,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 47
+  },
+  {
+    "dir": "codebase-design",
+    "backing": "repo",
+    "len": 265,
+    "cons_len": 265,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 60
+  },
+  {
+    "dir": "constraint-driven-development",
+    "backing": "repo",
+    "len": 880,
+    "cons_len": 880,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 124
+  },
+  {
+    "dir": "database-schema-designer",
+    "backing": "realdir",
+    "len": 147,
+    "cons_len": 147,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 113
+  },
+  {
+    "dir": "dispatching-parallel-agents",
+    "backing": "repo",
+    "len": 106,
+    "cons_len": 106,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 133
+  },
+  {
+    "dir": "doc-coauthoring",
+    "backing": "repo",
+    "len": 428,
+    "cons_len": 428,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 88
+  },
+  {
+    "dir": "domain-modeling",
+    "backing": "repo",
+    "len": 216,
+    "cons_len": 216,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 58
+  },
+  {
+    "dir": "doubt-driven-development",
+    "backing": "repo",
+    "len": 487,
+    "cons_len": 487,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 115
+  },
+  {
+    "dir": "evolve-skills",
+    "backing": "repo",
+    "len": 216,
+    "cons_len": 216,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 99
+  },
+  {
+    "dir": "executing-plans",
+    "backing": "repo",
+    "len": 170,
+    "cons_len": 170,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 185
+  },
+  {
+    "dir": "fast-anything",
+    "backing": "realdir",
+    "len": 333,
+    "cons_len": 333,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 220
+  },
+  {
+    "dir": "finishing-a-development-branch",
+    "backing": "repo",
+    "len": 101,
+    "cons_len": 101,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 131
+  },
+  {
+    "dir": "full-delivery-no-shortcuts",
+    "backing": "realdir",
+    "len": 264,
+    "cons_len": 264,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 81
+  },
+  {
+    "dir": "git-guardrails-claude-code",
+    "backing": "realdir",
+    "len": 243,
+    "cons_len": 243,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 148
+  },
+  {
+    "dir": "git-workflow-and-versioning",
+    "backing": "repo",
+    "len": 616,
+    "cons_len": 616,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 61
+  },
+  {
+    "dir": "global-agent-standards",
+    "backing": "realdir",
+    "len": 96,
+    "cons_len": 96,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 118
+  },
+  {
+    "dir": "grilling",
+    "backing": "realdir",
+    "len": 152,
+    "cons_len": 152,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 68
+  },
+  {
+    "dir": "handoff",
+    "backing": "realdir",
+    "len": 86,
+    "cons_len": 86,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 93
+  },
+  {
+    "dir": "implement-spec",
+    "backing": "realdir",
+    "len": 57,
+    "cons_len": 57,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 71
+  },
+  {
+    "dir": "improve-codebase-architecture",
+    "backing": "realdir",
+    "len": 125,
+    "cons_len": 125,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 154
+  },
+  {
+    "dir": "incremental-implementation",
+    "backing": "repo",
+    "len": 343,
+    "cons_len": 343,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 84
+  },
+  {
+    "dir": "interview-me",
+    "backing": "repo",
+    "len": 485,
+    "cons_len": 485,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 94
+  },
+  {
+    "dir": "investigate-first",
+    "backing": "repo",
+    "len": 169,
+    "cons_len": 169,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 60
+  },
+  {
+    "dir": "lean-build",
+    "backing": "repo",
+    "len": 178,
+    "cons_len": 178,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 57
+  },
+  {
+    "dir": "local-shell-tooling-portability",
+    "backing": "repo",
+    "len": 365,
+    "cons_len": 365,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 224
+  },
+  {
+    "dir": "loop-me",
+    "backing": "realdir",
+    "len": 78,
+    "cons_len": 78,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 85
+  },
+  {
+    "dir": "nextjs-saas-feature-scaffold",
+    "backing": "repo",
+    "len": 89,
+    "cons_len": 89,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 117
+  },
+  {
+    "dir": "observability-and-instrumentation",
+    "backing": "repo",
+    "len": 307,
+    "cons_len": 307,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 100
+  },
+  {
+    "dir": "observability-designer",
+    "backing": "realdir",
+    "len": 225,
+    "cons_len": 225,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 121
+  },
+  {
+    "dir": "open-code-review",
+    "backing": "realdir",
+    "len": 448,
+    "cons_len": 448,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 156
+  },
+  {
+    "dir": "open-code-review-delegate",
+    "backing": "realdir",
+    "len": 428,
+    "cons_len": 428,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 115
+  },
+  {
+    "dir": "orca-cli",
+    "backing": "realdir",
+    "len": 869,
+    "cons_len": 869,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 158
+  },
+  {
+    "dir": "orca-computer-use",
+    "backing": "realdir",
+    "len": 551,
+    "cons_len": 551,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 341
+  },
+  {
+    "dir": "orchestration",
+    "backing": "realdir",
+    "len": 991,
+    "cons_len": 991,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 80
+  },
+  {
+    "dir": "performance-optimization",
+    "backing": "realdir",
+    "len": 295,
+    "cons_len": 295,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 107
+  },
+  {
+    "dir": "planning-and-task-breakdown",
+    "backing": "repo",
+    "len": 237,
+    "cons_len": 237,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 58
+  },
+  {
+    "dir": "playwright-skill",
+    "backing": "repo",
+    "len": 378,
+    "cons_len": 378,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 60
+  },
+  {
+    "dir": "ponytail",
+    "backing": "realdir",
+    "len": 366,
+    "cons_len": 366,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 127
+  },
+  {
+    "dir": "ponytail-audit",
+    "backing": "realdir",
+    "len": 400,
+    "cons_len": 400,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 52
+  },
+  {
+    "dir": "ponytail-review",
+    "backing": "realdir",
+    "len": 456,
+    "cons_len": 456,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 67
+  },
+  {
+    "dir": "pptx",
+    "backing": "repo",
+    "len": 738,
+    "cons_len": 738,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 101
+  },
+  {
+    "dir": "pr",
+    "backing": "realdir",
+    "len": 27,
+    "cons_len": 27,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 29
+  },
+  {
+    "dir": "prd-writer",
+    "backing": "repo",
+    "len": 127,
+    "cons_len": 127,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 137
+  },
+  {
+    "dir": "preview-first-sync",
+    "backing": "repo",
+    "len": 104,
+    "cons_len": 104,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 122
+  },
+  {
+    "dir": "prod-error-layered-triage",
+    "backing": "repo",
+    "len": 356,
+    "cons_len": 356,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 140
+  },
+  {
+    "dir": "prototype",
+    "backing": "realdir",
+    "len": 179,
+    "cons_len": 179,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 65
+  },
+  {
+    "dir": "receiving-code-review",
+    "backing": "repo",
+    "len": 234,
+    "cons_len": 234,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 255
+  },
+  {
+    "dir": "redesign-existing-projects",
+    "backing": "realdir",
+    "len": 225,
+    "cons_len": 225,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 81
+  },
+  {
+    "dir": "requesting-code-review",
+    "backing": "repo",
+    "len": 107,
+    "cons_len": 107,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 129
+  },
+  {
+    "dir": "research",
+    "backing": "repo",
+    "len": 238,
+    "cons_len": 238,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 122
+  },
+  {
+    "dir": "retro",
+    "backing": "realdir",
+    "len": 44,
+    "cons_len": 44,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 49
+  },
+  {
+    "dir": "runtime-config-source-of-truth",
+    "backing": "repo",
+    "len": 425,
+    "cons_len": 425,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 241
+  },
+  {
+    "dir": "saas-tenant-membership",
+    "backing": "repo",
+    "len": 153,
+    "cons_len": 153,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 74
+  },
+  {
+    "dir": "safe-refactor",
+    "backing": "repo",
+    "len": 156,
+    "cons_len": 156,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 56
+  },
+  {
+    "dir": "saga-orchestration",
+    "backing": "realdir",
+    "len": 527,
+    "cons_len": 527,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 101
+  },
+  {
+    "dir": "scaffold-exercises",
+    "backing": "realdir",
+    "len": 204,
+    "cons_len": 204,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 124
+  },
+  {
+    "dir": "security-review",
+    "backing": "realdir",
+    "len": 245,
+    "cons_len": 245,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 46
+  },
+  {
+    "dir": "shipping-and-launch",
+    "backing": "repo",
+    "len": 271,
+    "cons_len": 271,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 48
+  },
+  {
+    "dir": "software-factory",
+    "backing": "realdir",
+    "len": 99,
+    "cons_len": 99,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 115
+  },
+  {
+    "dir": "source-driven-development",
+    "backing": "repo",
+    "len": 308,
+    "cons_len": 308,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 89
+  },
+  {
+    "dir": "spec-driven-development",
+    "backing": "repo",
+    "len": 431,
+    "cons_len": 431,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 51
+  },
+  {
+    "dir": "subagent-driven-development",
+    "backing": "repo",
+    "len": 85,
+    "cons_len": 85,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 112
+  },
+  {
+    "dir": "surgical-patch",
+    "backing": "repo",
+    "len": 162,
+    "cons_len": 162,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 85
+  },
+  {
+    "dir": "systematic-debugging",
+    "backing": "repo",
+    "len": 91,
+    "cons_len": 91,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 111
+  },
+  {
+    "dir": "teach",
+    "backing": "realdir",
+    "len": 61,
+    "cons_len": 61,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 66
+  },
+  {
+    "dir": "test-driven-development",
+    "backing": "repo",
+    "len": 79,
+    "cons_len": 79,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 102
+  },
+  {
+    "dir": "thcli-3d",
+    "backing": "realdir",
+    "len": 232,
+    "cons_len": 232,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 240
+  },
+  {
+    "dir": "thcli-agent",
+    "backing": "realdir",
+    "len": 342,
+    "cons_len": 342,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 353
+  },
+  {
+    "dir": "thcli-audio",
+    "backing": "realdir",
+    "len": 175,
+    "cons_len": 175,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 186
+  },
+  {
+    "dir": "thcli-auth",
+    "backing": "realdir",
+    "len": 133,
+    "cons_len": 133,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 143
+  },
+  {
+    "dir": "thcli-chat",
+    "backing": "realdir",
+    "len": 133,
+    "cons_len": 133,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 143
+  },
+  {
+    "dir": "thcli-doctor",
+    "backing": "realdir",
+    "len": 139,
+    "cons_len": 139,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 151
+  },
+  {
+    "dir": "thcli-endpoint",
+    "backing": "realdir",
+    "len": 138,
+    "cons_len": 138,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 152
+  },
+  {
+    "dir": "thcli-image",
+    "backing": "realdir",
+    "len": 217,
+    "cons_len": 217,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 228
+  },
+  {
+    "dir": "thcli-key",
+    "backing": "realdir",
+    "len": 139,
+    "cons_len": 139,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 148
+  },
+  {
+    "dir": "thcli-models",
+    "backing": "realdir",
+    "len": 147,
+    "cons_len": 147,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 159
+  },
+  {
+    "dir": "thcli-monitor",
+    "backing": "realdir",
+    "len": 161,
+    "cons_len": 161,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 174
+  },
+  {
+    "dir": "thcli-overview",
+    "backing": "realdir",
+    "len": 141,
+    "cons_len": 141,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 155
+  },
+  {
+    "dir": "thcli-plan",
+    "backing": "realdir",
+    "len": 168,
+    "cons_len": 168,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 178
+  },
+  {
+    "dir": "thcli-shared",
+    "backing": "realdir",
+    "len": 103,
+    "cons_len": 103,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 115
+  },
+  {
+    "dir": "thcli-tokenhub-docs",
+    "backing": "realdir",
+    "len": 529,
+    "cons_len": 529,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 548
+  },
+  {
+    "dir": "thcli-usage",
+    "backing": "realdir",
+    "len": 154,
+    "cons_len": 154,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 165
+  },
+  {
+    "dir": "thcli-video",
+    "backing": "realdir",
+    "len": 305,
+    "cons_len": 305,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 316
+  },
+  {
+    "dir": "to-questionnaire",
+    "backing": "realdir",
+    "len": 88,
+    "cons_len": 88,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 104
+  },
+  {
+    "dir": "to-spec",
+    "backing": "realdir",
+    "len": 149,
+    "cons_len": 149,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 156
+  },
+  {
+    "dir": "to-tickets",
+    "backing": "realdir",
+    "len": 247,
+    "cons_len": 247,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 257
+  },
+  {
+    "dir": "triage",
+    "backing": "realdir",
+    "len": 136,
+    "cons_len": 136,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 142
+  },
+  {
+    "dir": "using-agent-skills",
+    "backing": "repo",
+    "len": 238,
+    "cons_len": 238,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 53
+  },
+  {
+    "dir": "using-git-worktrees",
+    "backing": "repo",
+    "len": 196,
+    "cons_len": 196,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 215
+  },
+  {
+    "dir": "verification-before-completion",
+    "backing": "repo",
+    "len": 225,
+    "cons_len": 225,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 255
+  },
+  {
+    "dir": "wait-what",
+    "backing": "realdir",
+    "len": 50,
+    "cons_len": 50,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 14
+  },
+  {
+    "dir": "wayfinder",
+    "backing": "realdir",
+    "len": 197,
+    "cons_len": 197,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 206
+  },
+  {
+    "dir": "wizard",
+    "backing": "realdir",
+    "len": 313,
+    "cons_len": 313,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 97
+  },
+  {
+    "dir": "writing-beats",
+    "backing": "realdir",
+    "len": 111,
+    "cons_len": 111,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 124
+  },
+  {
+    "dir": "writing-for-agents",
+    "backing": "realdir",
+    "len": 103,
+    "cons_len": 103,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 47
+  },
+  {
+    "dir": "writing-fragments",
+    "backing": "realdir",
+    "len": 55,
+    "cons_len": 55,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 72
+  },
+  {
+    "dir": "writing-plans",
+    "backing": "repo",
+    "len": 84,
+    "cons_len": 84,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 97
+  },
+  {
+    "dir": "writing-shape",
+    "backing": "realdir",
+    "len": 77,
+    "cons_len": 77,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 90
+  },
+  {
+    "dir": "writing-skills",
+    "backing": "repo",
+    "len": 97,
+    "cons_len": 97,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 111
+  },
+  {
+    "dir": "xlsx",
+    "backing": "repo",
+    "len": 950,
+    "cons_len": 950,
+    "cons_save": 0,
+    "nav_removed": [],
+    "cons_lost_tokens": [],
+    "one_line": 78
+  }
+]

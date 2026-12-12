@@ -1,7 +1,7 @@
-# Skill 库治理盘点报告 · 2026-12-05
+# Skill 库治理盘点报告 · 2026-12-07
 
-- 真相源：`/Users/rui/.agents/skills`（skill 数 195，软链条目 99）
-- 描述预算全量合计：**59447 字符**（name+description）；压到一行估算 20447 字符（省 65.6%）。
+- 真相源：`/Users/rui/.agents/skills`（skill 数 181，软链条目 102）
+- 描述预算全量合计：**57294 字符**（name+description）；压到一行估算 19002 字符（省 66.8%）。
 - 本报告只盘点，**不执行任何禁用/删除**；处置待主人裁定。
 
 ## 清单 1 · 触发域重复分组
@@ -46,8 +46,7 @@
 - 依据：族内按钉钉产品线切分（aicard/aisearch/aitable/calendar/chat/contact/doc/drive/event/mail/minutes/misc/shared/tag/todo/wiki），描述内已互相声明边界（『不做 X 走 Y』），族内重叠低，不建议族内去重。真正的问题是整族 16 条的目录税 → 归入 list3 低频大包：若少用钉钉，按安装层整族禁用；若常用则保留全部。
 
 ### 🔴 腾讯云 TokenHub 家族（族内重叠评估）  （需主人拍板）
-- 成员(17)：thcli-3d, thcli-agent, thcli-audio, thcli-auth, thcli-chat, thcli-doctor, thcli-endpoint, thcli-image, thcli-key, thcli-models, thcli-monitor, thcli-overview, thcli-plan, thcli-shared, thcli-tokenhub-docs, thcli-usage, thcli-video
-- 重叠度(Jaccard)：thcli-3d/thcli-image=0.295；thcli-endpoint/thcli-key=0.294
+- 成员(0)：
 - 依据：族内按 TokenHub 资源域切分（3d/agent/audio/auth/chat/doctor/endpoint/image/key/models/monitor/overview/plan/shared/tokenhub-docs/usage/video），多为只读查询、边界清晰。唯一可见的族内重叠：thcli-agent（一键接入本地工具）与 thcli-tokenhub-docs（含把模型接入各类工具的配置模板）在『工具集成配置』上部分重合。整族 17 条目录税大 → 归入 list3：少用则整族禁用，族内最多考虑合并 agent/tokenhub-docs。
 
 ### 🟡 [次要] 写作/文档 域聚集  （自动提示·待复核）
@@ -67,10 +66,10 @@
 
 ## 清单 2 · 描述预算表
 
-- skill 数：195　全量合计：**59447 字符**
-- Codex 已禁用 81 条 → 有效 114 条，**有效预算 32123 字符**（这才是 Codex 实际装载的目录税）。
-- 压到一行估算合计：20447 字符　→ 可省 39000 字符（65.6%）
-- 参考：Codex 技能清单预算官方上限约 10000 字符；当前全量 59447 远超，靠 Codex path 禁用收敛。
+- skill 数：181　全量合计：**57294 字符**
+- Codex 已禁用 80 条 → 有效 101 条，**有效预算 30509 字符**（这才是 Codex 实际装载的目录税）。
+- 压到一行估算合计：19002 字符　→ 可省 38292 字符（66.8%）
+- 参考：Codex 技能清单预算官方上限约 10000 字符；当前全量 57294 远超，靠 Codex path 禁用收敛。
 
 最吃预算 Top 20（name+description 字符）：
 
@@ -88,7 +87,7 @@
 | `cold-email` | 894 | 163 | Write and run B2B cold outbound that gets replies, from cold |
 | `orca-cli` | 877 | 158 | Operate Orca-managed worktrees, folder contexts, terminals,  |
 | `chrome-extensions` | 875 | 86 | Build and publish Chrome Extensions using Manifest V3 best p |
-| `seo-audit` | 821 | 84 | When the user wants to audit, review, or diagnose SEO issues |
+| `modern-web-guidance` | 874 | 73 | Search tool for modern web development best practices. MANDA |
 | `competitor-profiling` | 796 | 101 | When the user wants to research, profile, or analyze competi |
 | `sales-enablement` | 746 | 130 | When the user wants to create sales collateral, pitch decks, |
 | `pptx` | 742 | 101 | Use this skill any time a .pptx or .potx file is involved in |
@@ -103,7 +102,6 @@
 
 | 家族 | 条数 | 合计预算字符 | 合计包体 |
 |---|--:|--:|--:|
-| `thcli-*` | 17 | 3554 | 199 KB |
 | `dingtalk-*` | 16 | 4543 | 3.9 MB |
 | `egm-*` | 8 | 2214 | 208 KB |
 | `better-*` | 7 | 1081 | 178 KB |
@@ -122,6 +120,7 @@
 | `dingtalk-misc` | 1.6 MB | 190 | 1175 |
 | `pptx` | 1.4 MB | 67 | 742 |
 | `xlsx` | 1.2 MB | 53 | 954 |
+| `claude-seo` | 912 KB | 174 | 628 |
 | `vercel-optimize` | 827 KB | 156 | 581 |
 | `dingtalk-aicard` | 759 KB | 42 | 369 |
 | `dingtalk-aitable` | 390 KB | 45 | 594 |

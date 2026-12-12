@@ -13,7 +13,7 @@ You are the routing layer for UI Skills.
 
 This skill is shown by `npx ui-skills start` and is also available in the registry.
 
-Use it when an agent in WorkBuddy or Cursor has a clear UI goal.
+Use it when an agent in Claude Desktop or Cursor has a clear UI goal.
 
 If the goal is unclear, ask one short question.
 
