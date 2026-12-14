@@ -57,6 +57,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 质量条 / Definition of Done 未写清 | `constraint-driven-development` |
 | 过度工程风险高的新功能 | `lean-build` / `ponytail` |
 | **1:1 / 100% / 完全对齐 / 指责偷工减料** | `full-delivery-no-shortcuts`（优先于 lean/ponytail） |
+| **风险级别 / 三权分立 / 硬门禁 / 熔断 / 禁止自己验收 / 资金·鉴权·上线** | `dev-governance-four-gates`（与 verification / full-delivery 叠加） |
 | 小 bug / 窄修复 | `surgical-patch` |
 | 原因不明的失败 / 间歇性 | `investigate-first` → 再 `systematic-debugging` |
 | 只验证、不扩 scope | `verification-before-completion` |
@@ -112,6 +113,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 营销文案 | `copywriting` | UI 产品文案用 `better-writing` |
 | 极简实现 | `lean-build` / `ponytail` | 窄修用 `surgical-patch`；**若用户要 1:1/100% 则改用 `full-delivery-no-shortcuts`** |
 | **完整交付 / 禁偷工减料** | `full-delivery-no-shortcuts` | 叠加 `verification-before-completion` |
+| **开发治理四门禁** | `dev-governance-four-gates` | 风险分级 / 三权 / 硬门禁 / 熔断；可与上两者叠加 |
 | 仅验收 | `verification-before-completion` | — |
 
 ## 会话与元流程
@@ -131,6 +133,7 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 薄切片实现 | `incremental-implementation` |
 | 高过度工程风险构建 | `lean-build` |
 | 1:1 / 100% / 禁偷工减料 | `full-delivery-no-shortcuts` |
+| 风险分级 / 三权分立 / 硬门禁 / 熔断 | `dev-governance-four-gates` |
 | 上下文（提示词 / 会话加载） | `context-engineering` |
 | 大输出沙箱（mksglu） | `context-mode` |
 | context-mode 工具（L3） | `ctx-doctor` / `ctx-index` / `ctx-search` / `ctx-stats` |
@@ -292,3 +295,6 @@ python3 ~/Documents/我的代码/skill/scripts/check-skill-coverage.py
 | EGM 邮件工作流族（同工具链自动注入） | `egm-bootstrap`, `egm-brainstorm`, `egm-draft`, `egm-drift-report`, `egm-lite`, `egm-resolve`, `egm-review`, `egm-review-loop` |
 | 写作素材/结构族 | `writing-beats`, `writing-fragments`, `writing-shape`, `writing-for-agents` |
 | 办公产出基座（12 bot 共享） | `pptx`, `xlsx`, `doc-coauthoring`, `algorithmic-art`, `pptagent` |
+| 性能瓶颈定位 / 优化方案对比 / 跨语言移植 / 移植后行为校验 | `fast-anything`, `fast-optimize`, `fast-port`, `fast-verify` |
+| 高质量生产级代码交付（形式化验证方法） | `100x-engineer` |
+| Rust 移植行为一致性核对 | `rust-anything` |

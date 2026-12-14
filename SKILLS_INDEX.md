@@ -108,6 +108,7 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `events` | coreyhaines31/marketingskills | When the user wants to plan, run, sponsor, speak at, or get pipeline from events — webinars, conferences, trade shows, meetups, dinners, wor… |
 | `evolve-skills` | codeskill | Evolve global Agent Skills from corrections, repeated failures, or reusable workflows. Use when the user corrects the agent, asks to improve… |
 | `full-delivery-no-shortcuts` | codeskill | Enforce 100% / 1:1 task completion with no stubs, placeholders, or “good enough” cuts. Use when user asks for full parity or corrects shortcuts. |
+| `dev-governance-four-gates` | codeskill | Four hard gates: risk tier before coding, no self-acceptance, hard CI + honest untested bill, fuse after two identical failures. |
 | `executing-plans` | global | Use when you have a written implementation plan to execute in a separate session with review checkpoints |
 | `explain-interface` | jakubkrehel | Helps you figure out how something was built on the web. |
 | `find-skills` | vercel-labs/skills | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or e |
@@ -196,6 +197,12 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `claude-seo` | coreyhaines31/marketingskills | When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "w… |
 | `security-review` | getsentry/skills | Security review of code changes (OWASP-oriented). Replaces the retired codex-exec wrapper from 2026-12-13 restore. |
 | `gstack` | garrytan/gstack | Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. 整族大包，SKILL.md 为路由器，子技能不单独出现于清单层。 |
+| `fast-anything` | EL4CTEO/fast-anything | Diagnose slow projects in any language (V3): profiling, catching bottlenecks, comparing optimizations before editing. 家族含 fast-optimize/port/verify。 |
+| `fast-optimize` | EL4CTEO/fast-anything | 同一语言内对标定热点做性能改进：算法/缓存/批处理/内存/并发。 |
+| `fast-port` | EL4CTEO/fast-anything | 跨语言移植评估与实施：选目标语言、对比原生扩展与同语言方案。 |
+| `fast-verify` | EL4CTEO/fast-anything | 验证/对比/应用/撤销性能试验：行为保持性检查与 session 复核。 |
+| `100x-engineer` | DeadInternetStudios/100x-engineer-skill | 提示词→形式化验证→生产级代码；规划/构建/打磨/验证/二审/报告六步。 |
+| `rust-anything` | erkamyaman/rust-anything | Rust 移植行为一致性校验：记录原程序行为→对移植重放→标差异。 |
 | `egm-bootstrap` | 本机既有（12-14 收编） | Bootstrap directory README.md files across a repository subtree. |
 | `egm-brainstorm` | 本机既有（12-14 收编） | >- |
 | `egm-draft` | 本机既有（12-14 收编） | >- |
