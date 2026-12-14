@@ -67,16 +67,16 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 | 代码库地图 / 架构关系 | `graphify` |
 | 架构方案评审 / 检查取舍与失败路径 | `gstack`（→ `plan-eng-review`） |
 | 模块分层 / 依赖规则 / 内部职责 | `architecture-patterns` |
-| API 请求响应与错误约定 | `api-design-principles` |
+| API 请求响应与错误约定 | `api-and-interface-design` |
 | 登录 / 角色权限 / 资源访问设计 | `auth-implementation-patterns` |
 | 跨服务事务 / 重试补偿编排 | `saga-orchestration` |
 | 系统模块划分 / 技术选型比较 | `senior-architect` |
 | 实体关系 / 表结构 / 约束索引 | `database-schema-designer` |
 | 监控看板 / 告警与噪声梳理 | `observability-designer` |
-| 系统边界 / 外部关系 / 概念设计 | `architecture-designer` |
+| 系统边界 / 外部关系 / 概念设计 | `senior-architect` |
 | 现代 Web API / CSS 新特性 / 弹窗滚动表单性能 | `modern-web-guidance` |
 | Chrome 扩展 / manifest V3 / Web Store 发布 | `chrome-extensions` |
-| 安全评审 / OWASP / 代码安全检查 | `codex-security` → `security-review` |
+| 安全评审 / OWASP / 代码安全检查 | `security-review`（codex-security 已退役，2026-12-13） |
 | 浏览器兼容性 / Baseline 状态 | `baseline-status` |
 | 写 / lint 规范版 DESIGN.md（Google 开源规范） | `google-design-md` |
 | 前端界面设计与重构（数值细则见 frontend-design/references/gemini-rules.md） | `frontend-design` |
@@ -289,3 +289,6 @@ Agent **不得**凭记忆空跑流程；按下面顺序选 skill，并 **Read �
 python3 ~/Documents/我的代码/skill/scripts/check-skill-coverage.py
 ~/Documents/我的代码/rule/sync-global-agent-standards.sh
 ```
+| EGM 邮件工作流族（同工具链自动注入） | `egm-bootstrap`, `egm-brainstorm`, `egm-draft`, `egm-drift-report`, `egm-lite`, `egm-resolve`, `egm-review`, `egm-review-loop` |
+| 写作素材/结构族 | `writing-beats`, `writing-fragments`, `writing-shape`, `writing-for-agents` |
+| 办公产出基座（12 bot 共享） | `pptx`, `xlsx`, `doc-coauthoring`, `algorithmic-art`, `pptagent` |

@@ -1,19 +1,19 @@
-# Skill 库治理盘点报告 · 2026-12-07
+# Skill 库治理盘点报告 · 2026-12-13
 
-- 真相源：`/Users/rui/.agents/skills`（skill 数 181，软链条目 102）
-- 描述预算全量合计：**57294 字符**（name+description）；压到一行估算 19002 字符（省 66.8%）。
+- 真相源：`/Users/rui/.agents/skills`（skill 数 171，软链条目 167）
+- 描述预算全量合计：**65226 字符**（name+description）；压到一行估算 18172 字符（省 72.1%）。
 - 本报告只盘点，**不执行任何禁用/删除**；处置待主人裁定。
 
 ## 清单 1 · 触发域重复分组
 
 ### 🔴 API 设计  （需主人拍板）
-- 成员(2)：api-and-interface-design, api-design-principles
+- 成员(1)：api-and-interface-design
 - 建议保留：api-and-interface-design
 - 建议禁用/合并候选：api-design-principles
 - 依据：两者都触发『设计 API / REST / GraphQL / 模块边界』。api-and-interface-design 是超集（额外覆盖 module boundary、前后端契约），触发句更精准；api-design-principles 措辞偏营销（delight developers）。建议保留超集，但二者内容质量需主人二选一确认。
 
 ### 🔴 架构设计  （需主人拍板）
-- 成员(3)：architecture-designer, senior-architect, architecture-patterns
+- 成员(0)：
 - 建议保留：architecture-designer, architecture-patterns
 - 建议禁用/合并候选：senior-architect
 - 依据：architecture-designer ≈ senior-architect 高度重叠（都：高层系统设计 + ADR + 图 + 权衡 + 扩展性）。architecture-patterns 是另一维度（Clean/Hexagonal/DDD 的实现模式），保留。二选一建议在 designer/architect 间由主人按内容质量定，倾向 designer（描述更完整、带评审与选型）。
@@ -50,51 +50,41 @@
 - 依据：族内按 TokenHub 资源域切分（3d/agent/audio/auth/chat/doctor/endpoint/image/key/models/monitor/overview/plan/shared/tokenhub-docs/usage/video），多为只读查询、边界清晰。唯一可见的族内重叠：thcli-agent（一键接入本地工具）与 thcli-tokenhub-docs（含把模型接入各类工具的配置模板）在『工具集成配置』上部分重合。整族 17 条目录税大 → 归入 list3：少用则整族禁用，族内最多考虑合并 agent/tokenhub-docs。
 
 ### 🟡 [次要] 写作/文档 域聚集  （自动提示·待复核）
-- 成员(4)：copy-editing, copywriting, writing-for-agents, writing-skills
-- 重叠度(Jaccard)：copy-editing/copywriting=0.327；writing-for-agents/writing-skills=0.316
+- 成员(2)：copy-editing, copywriting
+- 重叠度(Jaccard)：copy-editing/copywriting=0.327
 - 依据：按描述关键词聚到『写作/文档』域、且正文描述确有重叠（Jaccard≥0.28）的候选对；只列参与重叠的成员，属自动提示，未逐一读正文核实，主人复核后再定去留。
-
-### 🟡 [次要] 计划与规格 域聚集  （自动提示·待复核）
-- 成员(2)：grill-me, grill-with-docs
-- 重叠度(Jaccard)：grill-me/grill-with-docs=0.421
-- 依据：按描述关键词聚到『计划与规格』域、且正文描述确有重叠（Jaccard≥0.28）的候选对；只列参与重叠的成员，属自动提示，未逐一读正文核实，主人复核后再定去留。
-
-### 🟡 [次要] Git 工作流 域聚集  （自动提示·待复核）
-- 成员(2)：open-code-review, open-code-review-delegate
-- 重叠度(Jaccard)：open-code-review/open-code-review-delegate=0.413
-- 依据：按描述关键词聚到『Git 工作流』域、且正文描述确有重叠（Jaccard≥0.28）的候选对；只列参与重叠的成员，属自动提示，未逐一读正文核实，主人复核后再定去留。
 
 ## 清单 2 · 描述预算表
 
-- skill 数：181　全量合计：**57294 字符**
-- Codex 已禁用 80 条 → 有效 101 条，**有效预算 30509 字符**（这才是 Codex 实际装载的目录税）。
-- 压到一行估算合计：19002 字符　→ 可省 38292 字符（66.8%）
-- 参考：Codex 技能清单预算官方上限约 10000 字符；当前全量 57294 远超，靠 Codex path 禁用收敛。
+- skill 数：171　全量合计：**65226 字符**
+- Codex 已禁用 0 条 → 有效 171 条，**有效预算 65226 字符**（这才是 Codex 实际装载的目录税）。
+- 压到一行估算合计：18172 字符　→ 可省 47054 字符（72.1%）
+- 参考：Codex 技能清单预算官方上限约 10000 字符；当前全量 65226 远超，靠 Codex path 禁用收敛。
 
 最吃预算 Top 20（name+description 字符）：
 
 | Skill | budget | 压一行 | 描述前 60 字 |
 |---|--:|--:|---|
-| `dingtalk-misc` | 1175 | 40 | 独立脑图的带内容创建与主题读写使用 dws mind；空白脑图走 wiki，听记内置思维导图走 minutes。 钉钉独 |
+| `attribution` | 1028 | 190 | When the user wants to figure out which marketing actually d |
+| `ads` | 1023 | 145 | When the user wants help with paid advertising campaigns on  |
+| `ai-seo` | 1010 | 122 | When the user wants to optimize content for AI search engine |
+| `dingtalk-misc` | 1008 | 38 | 钉钉独立白板（白板文件）的创建、绘图、保存和修改；文档内嵌白板仅在已有承载文档 nodeId 和 partId 时提供图 |
 | `orchestration` | 1004 | 80 | Run work in separate Orca worker agents and get their result |
+| `ad-creative` | 1001 | 173 | When the user wants to generate, iterate, or scale ad creati |
 | `copywriting` | 1000 | 185 | When the user wants to write, rewrite, or improve marketing  |
 | `offers` | 975 | 206 | When the user wants to design, construct, or improve an offe |
 | `customer-research` | 970 | 90 | When the user wants to conduct, analyze, or synthesize custo |
 | `marketing-plan` | 963 | 123 | When the user needs a comprehensive marketing plan for a cli |
+| `context-mode` | 957 | 117 | Use context-mode tools (ctx_execute, ctx_execute_file) inste |
 | `xlsx` | 954 | 78 | Use this skill any time a spreadsheet file is the primary in |
+| `directory-submissions` | 926 | 174 | When the user wants to submit their product to startup, SaaS |
 | `constraint-driven-development` | 909 | 124 | Establishes a project's quality bar as a written contract an |
+| `analytics` | 902 | 93 | When the user wants to set up, improve, or audit analytics t |
 | `copy-editing` | 897 | 113 | When the user wants to edit, review, or improve existing mar |
 | `cold-email` | 894 | 163 | Write and run B2B cold outbound that gets replies, from cold |
 | `orca-cli` | 877 | 158 | Operate Orca-managed worktrees, folder contexts, terminals,  |
+| `events` | 876 | 191 | When the user wants to plan, run, sponsor, speak at, or get  |
 | `chrome-extensions` | 875 | 86 | Build and publish Chrome Extensions using Manifest V3 best p |
-| `modern-web-guidance` | 874 | 73 | Search tool for modern web development best practices. MANDA |
-| `competitor-profiling` | 796 | 101 | When the user wants to research, profile, or analyze competi |
-| `sales-enablement` | 746 | 130 | When the user wants to create sales collateral, pitch decks, |
-| `pptx` | 742 | 101 | Use this skill any time a .pptx or .potx file is involved in |
-| `site-architecture` | 687 | 145 | When the user wants to plan, map, or restructure their websi |
-| `product-marketing` | 663 | 98 | When the user wants to create or update their product market |
-| `cro` | 657 | 203 | When the user wants to optimize, improve, or increase conver |
-| `git-workflow-and-versioning` | 643 | 61 | Structures git workflow practices. Use when making any code  |
 
 ## 清单 3 · 低频 / 大包候选
 
@@ -102,14 +92,13 @@
 
 | 家族 | 条数 | 合计预算字符 | 合计包体 |
 |---|--:|--:|--:|
-| `dingtalk-*` | 16 | 4543 | 3.9 MB |
+| `dingtalk-*` | 16 | 4184 | 3.4 MB |
 | `egm-*` | 8 | 2214 | 208 KB |
 | `better-*` | 7 | 1081 | 178 KB |
-| `writing-*` | 6 | 615 | 222 KB |
 | `vercel-*` | 5 | 1770 | 1.1 MB |
 | `fixing-*` | 3 | 841 | 15 KB |
-| `ponytail-*` | 3 | 1259 | 8 KB |
-| `baseline-*` | 2 | 255 | 4 KB |
+| `writing-*` | 2 | 208 | 194 KB |
+| `baseline-*` | 1 | 160 | 3 KB |
 
 整族多为同一工具链自动注入（如 thcli/dingtalk/egm），族内已按产品/资源切分；治理点在『整族是否留用』而非族内去重。大包（gstack 嵌套 72 子技能、modern-web-guidance 等）宜隔离不删除。
 
@@ -117,10 +106,10 @@
 
 | Skill | 包体 | 文件数 | budget |
 |---|--:|--:|--:|
-| `dingtalk-misc` | 1.6 MB | 190 | 1175 |
-| `pptx` | 1.4 MB | 67 | 742 |
+| `dingtalk-misc` | 1.5 MB | 183 | 1008 |
+| `pptx` | 1.4 MB | 68 | 742 |
 | `xlsx` | 1.2 MB | 53 | 954 |
 | `claude-seo` | 912 KB | 174 | 628 |
 | `vercel-optimize` | 827 KB | 156 | 581 |
-| `dingtalk-aicard` | 759 KB | 42 | 369 |
-| `dingtalk-aitable` | 390 KB | 45 | 594 |
+| `dingtalk-aicard` | 419 KB | 32 | 305 |
+| `dingtalk-aitable` | 353 KB | 45 | 594 |

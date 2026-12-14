@@ -1,15 +1,15 @@
 {
   "meta": {
-    "date": "2026-12-07",
+    "date": "2026-12-13",
     "root": "/Users/rui/.agents/skills",
-    "skill_count": 181,
-    "symlink_count": 102,
-    "budget_total_chars": 57294,
-    "budget_oneline_chars": 19002,
-    "budget_save_pct": 66.8,
-    "codex_disabled_count": 80,
-    "effective_count": 101,
-    "effective_budget_chars": 30509
+    "skill_count": 171,
+    "symlink_count": 167,
+    "budget_total_chars": 65226,
+    "budget_oneline_chars": 18172,
+    "budget_save_pct": 72.1,
+    "codex_disabled_count": 0,
+    "effective_count": 171,
+    "effective_budget_chars": 65226
   },
   "list1_groups": [
     {
@@ -17,10 +17,9 @@
       "title": "API 设计",
       "kind": "curated",
       "members": [
-        "api-and-interface-design",
-        "api-design-principles"
+        "api-and-interface-design"
       ],
-      "count": 2,
+      "count": 1,
       "overlap_pairs": [],
       "suggested_keep": [
         "api-and-interface-design"
@@ -35,12 +34,8 @@
       "id": "arch",
       "title": "架构设计",
       "kind": "curated",
-      "members": [
-        "architecture-designer",
-        "senior-architect",
-        "architecture-patterns"
-      ],
-      "count": 3,
+      "members": [],
+      "count": 0,
       "overlap_pairs": [],
       "suggested_keep": [
         "architecture-designer",
@@ -191,11 +186,9 @@
       "kind": "auto",
       "members": [
         "copy-editing",
-        "copywriting",
-        "writing-for-agents",
-        "writing-skills"
+        "copywriting"
       ],
-      "count": 4,
+      "count": 2,
       "overlap_pairs": [
         {
           "pair": [
@@ -203,89 +196,60 @@
             "copywriting"
           ],
           "jaccard": 0.327
-        },
-        {
-          "pair": [
-            "writing-for-agents",
-            "writing-skills"
-          ],
-          "jaccard": 0.316
         }
       ],
       "suggested_keep": [],
       "disable_candidates": [],
       "risk": "review",
       "rationale": "按描述关键词聚到『写作/文档』域、且正文描述确有重叠（Jaccard≥0.28）的候选对；只列参与重叠的成员，属自动提示，未逐一读正文核实，主人复核后再定去留。"
-    },
-    {
-      "id": "auto:计划与规格",
-      "title": "[次要] 计划与规格 域聚集",
-      "kind": "auto",
-      "members": [
-        "grill-me",
-        "grill-with-docs"
-      ],
-      "count": 2,
-      "overlap_pairs": [
-        {
-          "pair": [
-            "grill-me",
-            "grill-with-docs"
-          ],
-          "jaccard": 0.421
-        }
-      ],
-      "suggested_keep": [],
-      "disable_candidates": [],
-      "risk": "review",
-      "rationale": "按描述关键词聚到『计划与规格』域、且正文描述确有重叠（Jaccard≥0.28）的候选对；只列参与重叠的成员，属自动提示，未逐一读正文核实，主人复核后再定去留。"
-    },
-    {
-      "id": "auto:Git 工作流",
-      "title": "[次要] Git 工作流 域聚集",
-      "kind": "auto",
-      "members": [
-        "open-code-review",
-        "open-code-review-delegate"
-      ],
-      "count": 2,
-      "overlap_pairs": [
-        {
-          "pair": [
-            "open-code-review",
-            "open-code-review-delegate"
-          ],
-          "jaccard": 0.413
-        }
-      ],
-      "suggested_keep": [],
-      "disable_candidates": [],
-      "risk": "review",
-      "rationale": "按描述关键词聚到『Git 工作流』域、且正文描述确有重叠（Jaccard≥0.28）的候选对；只列参与重叠的成员，属自动提示，未逐一读正文核实，主人复核后再定去留。"
     }
   ],
   "list2_budget": {
-    "skill_count": 181,
-    "codex_disabled_count": 80,
-    "effective_count": 101,
-    "total_budget_chars": 57294,
-    "estimated_oneline_chars": 19002,
-    "effective_budget_chars": 30509,
-    "effective_oneline_chars": 10673,
-    "save_if_one_line": 38292,
-    "save_pct": 66.8,
+    "skill_count": 171,
+    "codex_disabled_count": 0,
+    "effective_count": 171,
+    "total_budget_chars": 65226,
+    "estimated_oneline_chars": 18172,
+    "effective_budget_chars": 65226,
+    "effective_oneline_chars": 18172,
+    "save_if_one_line": 47054,
+    "save_pct": 72.1,
     "rows": [
       {
+        "dir": "attribution",
+        "budget": 1028,
+        "oneline": 190,
+        "desc": "When the user wants to figure out which marketing actually drives conversions an"
+      },
+      {
+        "dir": "ads",
+        "budget": 1023,
+        "oneline": 145,
+        "desc": "When the user wants help with paid advertising campaigns on Google Ads, Meta (Fa"
+      },
+      {
+        "dir": "ai-seo",
+        "budget": 1010,
+        "oneline": 122,
+        "desc": "When the user wants to optimize content for AI search engines, get cited by LLMs"
+      },
+      {
         "dir": "dingtalk-misc",
-        "budget": 1175,
-        "oneline": 40,
-        "desc": "独立脑图的带内容创建与主题读写使用 dws mind；空白脑图走 wiki，听记内置思维导图走 minutes。 钉钉独立白板（白板文件）的创建、绘图、保存和修"
+        "budget": 1008,
+        "oneline": 38,
+        "desc": "钉钉独立白板（白板文件）的创建、绘图、保存和修改；文档内嵌白板仅在已有承载文档 nodeId 和 partId 时提供图形内容读写（dws whiteboard"
       },
       {
         "dir": "orchestration",
         "budget": 1004,
         "oneline": 80,
         "desc": "Run work in separate Orca worker agents and get their results back. Use when the"
+      },
+      {
+        "dir": "ad-creative",
+        "budget": 1001,
+        "oneline": 173,
+        "desc": "When the user wants to generate, iterate, or scale ad creative — headlines, desc"
       },
       {
         "dir": "copywriting",
@@ -312,16 +276,34 @@
         "desc": "When the user needs a comprehensive marketing plan for a client, a company they "
       },
       {
+        "dir": "context-mode",
+        "budget": 957,
+        "oneline": 117,
+        "desc": "Use context-mode tools (ctx_execute, ctx_execute_file) instead of Bash/cat when "
+      },
+      {
         "dir": "xlsx",
         "budget": 954,
         "oneline": 78,
         "desc": "Use this skill any time a spreadsheet file is the primary input or output. This "
       },
       {
+        "dir": "directory-submissions",
+        "budget": 926,
+        "oneline": 174,
+        "desc": "When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no"
+      },
+      {
         "dir": "constraint-driven-development",
         "budget": 909,
         "oneline": 124,
         "desc": "Establishes a project's quality bar as a written contract and stops agents quiet"
+      },
+      {
+        "dir": "analytics",
+        "budget": 902,
+        "oneline": 93,
+        "desc": "When the user wants to set up, improve, or audit analytics tracking and measurem"
       },
       {
         "dir": "copy-editing",
@@ -342,6 +324,12 @@
         "desc": "Operate Orca-managed worktrees, folder contexts, terminals, repos, automations, "
       },
       {
+        "dir": "events",
+        "budget": 876,
+        "oneline": 191,
+        "desc": "When the user wants to plan, run, sponsor, speak at, or get pipeline from events"
+      },
+      {
         "dir": "chrome-extensions",
         "budget": 875,
         "oneline": 86,
@@ -360,6 +348,12 @@
         "desc": "When the user wants to research, profile, or analyze competitors from their URLs"
       },
       {
+        "dir": "ab-testing",
+        "budget": 795,
+        "oneline": 129,
+        "desc": "When the user wants to plan, design, or implement an A/B test or experiment, or "
+      },
+      {
         "dir": "sales-enablement",
         "budget": 746,
         "oneline": 130,
@@ -372,10 +366,22 @@
         "desc": "Use this skill any time a .pptx or .potx file is involved in any way — as input,"
       },
       {
+        "dir": "emails",
+        "budget": 703,
+        "oneline": 131,
+        "desc": "When the user wants to create or optimize an email sequence, drip campaign, auto"
+      },
+      {
         "dir": "site-architecture",
         "budget": 687,
         "oneline": 145,
         "desc": "When the user wants to plan, map, or restructure their website's page hierarchy,"
+      },
+      {
+        "dir": "content-strategy",
+        "budget": 675,
+        "oneline": 130,
+        "desc": "When the user wants to plan a content strategy, decide what content to create, o"
       },
       {
         "dir": "product-marketing",
@@ -390,10 +396,28 @@
         "desc": "When the user wants to optimize, improve, or increase conversions on any marketi"
       },
       {
+        "dir": "churn-prevention",
+        "budget": 652,
+        "oneline": 158,
+        "desc": "When the user wants to reduce churn, build cancellation flows, set up save offer"
+      },
+      {
+        "dir": "community-marketing",
+        "budget": 648,
+        "oneline": 99,
+        "desc": "Build and leverage online communities to drive product growth and brand loyalty."
+      },
+      {
         "dir": "git-workflow-and-versioning",
         "budget": 643,
         "oneline": 61,
         "desc": "Structures git workflow practices. Use when making any code change. Use when com"
+      },
+      {
+        "dir": "free-tools",
+        "budget": 638,
+        "oneline": 142,
+        "desc": "When the user wants to plan, evaluate, or build a free tool for marketing purpos"
       },
       {
         "dir": "claude-seo",
@@ -432,16 +456,10 @@
         "desc": "Drives the GUI of a local app window in the background through `orca computer`, "
       },
       {
-        "dir": "saga-orchestration",
-        "budget": 545,
-        "oneline": 101,
-        "desc": "Implement saga patterns for distributed transactions and cross-aggregate workflo"
-      },
-      {
-        "dir": "architecture-designer",
-        "budget": 530,
-        "oneline": 138,
-        "desc": "Use when designing new high-level system architecture, reviewing existing design"
+        "dir": "cavecrew",
+        "budget": 560,
+        "oneline": 65,
+        "desc": "Decision guide for delegating to caveman-style subagents. Tells the main thread "
       },
       {
         "dir": "design-review",
@@ -462,16 +480,10 @@
         "desc": "Extracts what the user actually wants instead of what they think they should wan"
       },
       {
-        "dir": "ponytail-review",
-        "budget": 471,
-        "oneline": 67,
-        "desc": "Code review focused exclusively on over-engineering. Finds what to delete: reinv"
-      },
-      {
-        "dir": "open-code-review",
+        "dir": "aso",
         "budget": 464,
-        "oneline": 156,
-        "desc": "Review workspace changes, PRs, commits, or branch comparisons with OCR's native "
+        "oneline": 80,
+        "desc": "When the user wants to audit or optimize an App Store or Google Play listing. Al"
       },
       {
         "dir": "google-design-md",
@@ -492,16 +504,16 @@
         "desc": "Creates specs before coding. Use when starting a new project, feature, or signif"
       },
       {
-        "dir": "open-code-review-delegate",
-        "budget": 453,
-        "oneline": 115,
-        "desc": "Review workspace changes, PRs, commits, or branch comparisons with the host agen"
-      },
-      {
         "dir": "doc-coauthoring",
         "budget": 443,
         "oneline": 88,
         "desc": "Guide users through a structured workflow for co-authoring documentation. Use wh"
+      },
+      {
+        "dir": "co-marketing",
+        "budget": 442,
+        "oneline": 125,
+        "desc": "When the user wants to find co-marketing partners, plan joint campaigns, or brai"
       },
       {
         "dir": "code-simplification",
@@ -522,16 +534,10 @@
         "desc": "Migrate encrypted third-party credentials (model platform API keys, OAuth tokens"
       },
       {
-        "dir": "ponytail-audit",
-        "budget": 414,
-        "oneline": 52,
-        "desc": "Whole-repo audit for over-engineering. Like ponytail-review, but scans the entir"
-      },
-      {
-        "dir": "architecture-patterns",
-        "budget": 397,
-        "oneline": 147,
-        "desc": "Implement proven backend architecture patterns including Clean Architecture, Hex"
+        "dir": "caveman",
+        "budget": 411,
+        "oneline": 43,
+        "desc": "Ultra-compressed communication mode. Cuts output tokens 65% (measured) by speaki"
       },
       {
         "dir": "local-shell-tooling-portability",
@@ -570,28 +576,22 @@
         "desc": "Triage production errors by layer before touching code: client stale JS, runtime"
       },
       {
-        "dir": "ponytail",
-        "budget": 374,
-        "oneline": 127,
-        "desc": "Lazy senior dev mode: the smallest change that fully solves the task, and a repl"
-      },
-      {
         "dir": "improve-ui",
         "budget": 372,
         "oneline": 172,
         "desc": "Audit an existing product surface against its own design evidence, identify veri"
       },
       {
-        "dir": "dingtalk-aicard",
-        "budget": 369,
-        "oneline": 102,
-        "desc": "Create, edit, and validate DingTalk AI Card (A2UI) JSON files with native DWS co"
-      },
-      {
         "dir": "incremental-implementation",
         "budget": 369,
         "oneline": 84,
         "desc": "Delivers changes incrementally in thin, verifiable slices. Use when implementing"
+      },
+      {
+        "dir": "deprecation-and-migration",
+        "budget": 359,
+        "oneline": 59,
+        "desc": "Manages deprecation and migration. Use when removing old systems, APIs, or featu"
       },
       {
         "dir": "vercel-react-best-practices",
@@ -612,10 +612,22 @@
         "desc": "Audit and fix HTML metadata including page titles, meta descriptions, canonical "
       },
       {
+        "dir": "context-mode-ops",
+        "budget": 354,
+        "oneline": 108,
+        "desc": "Manage context-mode GitHub issues, PRs, releases, and marketing with parallel su"
+      },
+      {
         "dir": "debugging-and-error-recovery",
         "budget": 351,
         "oneline": 67,
         "desc": "Guides systematic root-cause debugging. Use when tests fail, builds break, somet"
+      },
+      {
+        "dir": "caveman-compress",
+        "budget": 349,
+        "oneline": 128,
+        "desc": "Compress natural language memory files (CLAUDE.md, todos, preferences) into cave"
       },
       {
         "dir": "fast-anything",
@@ -654,16 +666,34 @@
         "desc": "Grounds every implementation decision in official documentation. Use when you wa"
       },
       {
-        "dir": "performance-optimization",
-        "budget": 319,
-        "oneline": 107,
-        "desc": "Optimizes application performance across frontend, backend, queries, and databas"
+        "dir": "frontend-ui-engineering",
+        "budget": 329,
+        "oneline": 89,
+        "desc": "Builds production-quality, accessible, responsive user-facing UIs. Use when buil"
       },
       {
-        "dir": "wizard",
-        "budget": 319,
-        "oneline": 97,
-        "desc": "Generate an interactive bash wizard that walks a human through steps only they c"
+        "dir": "find-skills",
+        "budget": 314,
+        "oneline": 203,
+        "desc": "Helps users discover and install agent skills when they ask questions like \"how "
+      },
+      {
+        "dir": "documentation-and-adrs",
+        "budget": 312,
+        "oneline": 58,
+        "desc": "Records decisions and documentation. Use when you need to document an architectu"
+      },
+      {
+        "dir": "agent-kb",
+        "budget": 311,
+        "oneline": 70,
+        "desc": "个人知识库 agent_KB（/Users/rui/Documents/我的代码/agent_KB）的对话时检索与沉淀入口。 当用户提出实质性问题时使用——决策"
+      },
+      {
+        "dir": "dingtalk-aicard",
+        "budget": 305,
+        "oneline": 85,
+        "desc": "Create, edit, and validate DingTalk AI Card (A2UI) JSON files offline. Use for c"
       },
       {
         "dir": "egm-brainstorm",
@@ -688,6 +718,12 @@
         "budget": 290,
         "oneline": 48,
         "desc": "Prepares production launches. Use when preparing to deploy to production, or whe"
+      },
+      {
+        "dir": "ctx-stats",
+        "budget": 289,
+        "oneline": 70,
+        "desc": "Show how much context window context-mode saved this session. Displays token con"
       },
       {
         "dir": "codebase-design",
@@ -720,16 +756,16 @@
         "desc": "Runs drift detection on all design documents to check for document and code cons"
       },
       {
-        "dir": "agent-kb",
-        "budget": 270,
-        "oneline": 70,
-        "desc": "个人知识库 agent_KB（/Users/rui/Documents/我的代码/agent_KB）的对话时检索与沉淀入口。 当用户提出实质性问题时使用——决策"
-      },
-      {
         "dir": "git-guardrails-claude-code",
         "budget": 269,
         "oneline": 148,
         "desc": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, cl"
+      },
+      {
+        "dir": "ctx-insight",
+        "budget": 267,
+        "oneline": 75,
+        "desc": "Open the context-mode Insight dashboard in your default browser. Insight is the "
       },
       {
         "dir": "planning-and-task-breakdown",
@@ -750,34 +786,10 @@
         "desc": "Conducts multi-axis code review. Use before merging any change. Use when reviewi"
       },
       {
-        "dir": "dingtalk-event",
-        "budget": 260,
-        "oneline": 62,
-        "desc": "钉钉个人 IM、OA 审批、VoIP 通话邀请、待办、日历、互动卡片、好友与听记事件长连接监听。Use when 用户说监听消息/@我/某人/某群/全部消息、已"
-      },
-      {
-        "dir": "security-review",
-        "budget": 260,
-        "oneline": 46,
-        "desc": "Security review via Codex exec. Use when: OWASP Top 10:2025 audit, dependency vu"
-      },
-      {
-        "dir": "auth-implementation-patterns",
-        "budget": 259,
-        "oneline": 178,
-        "desc": "Master authentication and authorization patterns including JWT, OAuth2, session "
-      },
-      {
         "dir": "vercel-cli-with-tokens",
         "budget": 258,
         "oneline": 92,
         "desc": "Deploy and manage projects on Vercel using token-based authentication. Use when "
-      },
-      {
-        "dir": "to-tickets",
-        "budget": 257,
-        "oneline": 210,
-        "desc": "Break a plan, spec, or the current conversation into a set of tracer-bullet tick"
       },
       {
         "dir": "using-agent-skills",
@@ -798,34 +810,10 @@
         "desc": "Use when about to claim work is complete, fixed, or passing, before committing o"
       },
       {
-        "dir": "setup-pre-commit",
-        "budget": 254,
-        "oneline": 120,
-        "desc": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and te"
-      },
-      {
-        "dir": "redesign-existing-projects",
-        "budget": 251,
-        "oneline": 81,
-        "desc": "Upgrades existing websites and apps to premium quality. Audits current design, i"
-      },
-      {
         "dir": "fixing-motion-performance",
         "budget": 248,
         "oneline": 158,
         "desc": "Audit and fix animation performance issues including layout thrashing, composito"
-      },
-      {
-        "dir": "senior-architect",
-        "budget": 248,
-        "oneline": 155,
-        "desc": "System architecture decisions with a written rationale: monolith vs microservice"
-      },
-      {
-        "dir": "observability-designer",
-        "budget": 247,
-        "oneline": 121,
-        "desc": "Use when adding metrics, logs and traces to a service, fixing noisy alerts or de"
       },
       {
         "dir": "research",
@@ -838,18 +826,6 @@
         "budget": 243,
         "oneline": 41,
         "desc": "The Elephant resolution skill. Ingests flat deficiency reports from concurrent G"
-      },
-      {
-        "dir": "dingtalk-minutes",
-        "budget": 241,
-        "oneline": 25,
-        "desc": "钉钉 AI 听记。Use when 查询或修改听记摘要、完整逐字稿、关键词、标签、纪要模板及默认模板、行动项、录音、上传、听记内置思维导图、发言人洞察、ASR "
-      },
-      {
-        "dir": "api-design-principles",
-        "budget": 240,
-        "oneline": 143,
-        "desc": "Master REST and GraphQL API design principles to build intuitive, scalable, and "
       },
       {
         "dir": "fixing-accessibility",
@@ -894,10 +870,10 @@
         "desc": "You MUST use this before any creative work - creating features, building compone"
       },
       {
-        "dir": "scaffold-exercises",
-        "budget": 222,
-        "oneline": 124,
-        "desc": "Create exercise directory structures with sections, problems, solutions, and exp"
+        "dir": "full-output-enforcement",
+        "budget": 226,
+        "oneline": 65,
+        "desc": "Overrides default LLM truncation behavior. Enforces complete code generation, ba"
       },
       {
         "dir": "frontend-design",
@@ -906,10 +882,22 @@
         "desc": "Guidance for distinctive, intentional visual design when building new UI or resh"
       },
       {
+        "dir": "context-engineering",
+        "budget": 217,
+        "oneline": 49,
+        "desc": "Optimizes agent context setup. Use when starting a new session, when agent outpu"
+      },
+      {
         "dir": "using-git-worktrees",
         "budget": 215,
         "oneline": 215,
         "desc": "Use when starting feature work that needs isolation from current workspace or be"
+      },
+      {
+        "dir": "ctx-index",
+        "budget": 210,
+        "oneline": 177,
+        "desc": "Index a local file or directory into context-mode's persistent FTS5 knowledge ba"
       },
       {
         "dir": "deploy-to-vercel",
@@ -918,16 +906,10 @@
         "desc": "Deploy applications and websites to Vercel. Use when the user requests deploymen"
       },
       {
-        "dir": "setup-ts-deep-modules",
-        "budget": 206,
-        "oneline": 192,
-        "desc": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module,"
-      },
-      {
-        "dir": "wayfinder",
-        "budget": 206,
-        "oneline": 206,
-        "desc": "Plan a huge chunk of work (more than one agent session can hold) as a shared map"
+        "dir": "caveman-help",
+        "budget": 207,
+        "oneline": 77,
+        "desc": "Quick-reference card for all caveman modes, skills, and commands. One-shot displ"
       },
       {
         "dir": "web-design-guidelines",
@@ -936,10 +918,10 @@
         "desc": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"revie"
       },
       {
-        "dir": "setup-matt-pocock-skills",
-        "budget": 204,
-        "oneline": 145,
-        "desc": "Configure this repo for the engineering skills: set up its issue tracker, triage"
+        "dir": "dingtalk-event",
+        "budget": 201,
+        "oneline": 56,
+        "desc": "钉钉个人 IM、OA 审批、VoIP 通话邀请、待办、互动卡片与好友事件长连接监听。Use when 用户说监听消息/@我/某人/某群/全部消息、已读/撤回/r"
       },
       {
         "dir": "dingtalk-tag",
@@ -954,28 +936,22 @@
         "desc": "钉钉知识库与空间管理。Use when 用户明确说 知识库/wiki/创建、查找或列出知识库/命名的团队知识空间/个人知识库/知识库成员/库内节点创建、列表、搜"
       },
       {
+        "dir": "ctx-purge",
+        "budget": 188,
+        "oneline": 47,
+        "desc": "Purge the context-mode knowledge base. Permanently deletes all indexed content a"
+      },
+      {
         "dir": "lean-build",
         "budget": 188,
         "oneline": 57,
         "desc": "Build feature work with high overbuilding risk. Use for new behavior, product sl"
       },
       {
-        "dir": "prototype",
-        "budget": 188,
-        "oneline": 65,
-        "desc": "Build a throwaway prototype to answer a design question. Use when the user wants"
-      },
-      {
         "dir": "dingtalk-calendar",
         "budget": 187,
         "oneline": 26,
         "desc": "钉钉日历与会议室。Use when 用户说 约会议/查日程/订会议室/查闲忙/加参会人/改期/取消会议/今天的日程/本周日程/共同空闲。不做视频会议发起/邀请入"
-      },
-      {
-        "dir": "migrate-to-shoehorn",
-        "budget": 187,
-        "oneline": 94,
-        "desc": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use "
       },
       {
         "dir": "investigate-first",
@@ -1002,6 +978,12 @@
         "desc": "钉钉(DingTalk) MultiSkill 的轻量共享入口。Use when 用户泛称 DWS/钉钉操作但未明确产品、请求跨产品编排、需要 URL 类型预检"
       },
       {
+        "dir": "ctx-search",
+        "budget": 176,
+        "oneline": 142,
+        "desc": "Search context-mode's persistent FTS5 knowledge base for previously indexed loca"
+      },
+      {
         "dir": "surgical-patch",
         "budget": 176,
         "oneline": 85,
@@ -1020,10 +1002,16 @@
         "desc": "Writes and reviews interface copy, from labels and errors to empty states and co"
       },
       {
-        "dir": "database-schema-designer",
+        "dir": "dingtalk-minutes",
+        "budget": 172,
+        "oneline": 25,
+        "desc": "钉钉 AI 听记。Use when 查询或修改听记摘要、完整逐字稿、关键词、标签、行动项、录音、上传、思维导图、发言人洞察、ASR 热词/识别词配置或分享权限。"
+      },
+      {
+        "dir": "ctx-upgrade",
         "budget": 171,
-        "oneline": 113,
-        "desc": "Use when asked for an ERD, table relationships, normalization or a schema migrat"
+        "oneline": 66,
+        "desc": "Update context-mode from GitHub and fix hooks/settings. Pulls latest, builds, in"
       },
       {
         "dir": "diagnosing-bugs",
@@ -1074,46 +1062,22 @@
         "desc": "Reviews a screen, flow or whole interface across accessibility, layout, writing,"
       },
       {
-        "dir": "grilling",
-        "budget": 160,
-        "oneline": 68,
-        "desc": "Grill the user relentlessly about a plan, decision, or idea. Use when the user w"
-      },
-      {
         "dir": "dingtalk-chat",
         "budget": 159,
         "oneline": 21,
         "desc": "钉钉群聊与消息。Use when 收发/搜索消息、建群、群治理、Bot/Webhook、文件、AI/A2UI 卡片流式，或仅限 IM 的消息谓词筛选。跨源主题/"
       },
       {
-        "dir": "to-spec",
-        "budget": 156,
-        "oneline": 156,
-        "desc": "Turn the current conversation into a spec and publish it to the project issue tr"
-      },
-      {
-        "dir": "improve-codebase-architecture",
+        "dir": "ctx-doctor",
         "budget": 154,
-        "oneline": 154,
-        "desc": "Scan a codebase for deepening opportunities, present them as a visual HTML repor"
-      },
-      {
-        "dir": "tdd",
-        "budget": 152,
-        "oneline": 27,
-        "desc": "Test-driven development. Use when the user wants to build features or fix bugs t"
+        "oneline": 39,
+        "desc": "Run context-mode diagnostics. Checks runtimes, hooks, FTS5, plugin registration,"
       },
       {
         "dir": "better-colors",
         "budget": 143,
         "oneline": 143,
         "desc": "Builds and checks color systems by generating palettes, naming semantic tokens, "
-      },
-      {
-        "dir": "triage",
-        "budget": 142,
-        "oneline": 142,
-        "desc": "Move issues and external PRs through a state machine of triage roles, categorise"
       },
       {
         "dir": "chief-of-staff",
@@ -1164,28 +1128,16 @@
         "desc": "AI搜问：人员语义搜索、跨源主题检索与行为回溯。Use when 语义找人，或目标未知时按主题或行为发现内容。原生最近列表走所属产品；完整手机号精确反查走 di"
       },
       {
-        "dir": "writing-beats",
-        "budget": 124,
-        "oneline": 30,
-        "desc": "Writing, exploit; assemble raw material into a journey of beats, grounding each "
+        "dir": "component-canvas",
+        "budget": 127,
+        "oneline": 127,
+        "desc": "Build a full-screen, interactive canvas to explore existing UI components and th"
       },
       {
         "dir": "preview-first-sync",
         "budget": 122,
         "oneline": 39,
         "desc": "实现「预览先展示、异步入库」三层缓存模式。用于 AI 生成内容需即时 UI 反馈、Radar/Insight 类批量生成、或用户要求 preview-first"
-      },
-      {
-        "dir": "grill-with-docs",
-        "budget": 121,
-        "oneline": 121,
-        "desc": "A relentless interview to sharpen a plan or design, which also creates docs (ADR"
-      },
-      {
-        "dir": "writing-for-agents",
-        "budget": 121,
-        "oneline": 47,
-        "desc": "Writing documents for agents. Use when creating or editing skills, or modifying "
       },
       {
         "dir": "dingtalk-doc",
@@ -1206,10 +1158,10 @@
         "desc": "在 Next.js SaaS 项目中脚手架新 feature。用于新增 app 页面、Server Action、DB query、shared/domain "
       },
       {
-        "dir": "software-factory",
+        "dir": "break",
         "budget": 115,
         "oneline": 115,
-        "desc": "Shared language for designing a software factory: the tasks it runs and the serv"
+        "desc": "Renders a component you choose under every scenario that can reach it on a tempo"
       },
       {
         "dir": "ui-skills-root",
@@ -1248,22 +1200,10 @@
         "desc": "Use when creating new skills, editing existing skills, or verifying skills work "
       },
       {
-        "dir": "codex-security",
-        "budget": 108,
-        "oneline": 60,
-        "desc": "OWASP Top 10 security review using Codex exec. Supports review loop with context"
-      },
-      {
         "dir": "framer-motion-patterns",
         "budget": 104,
         "oneline": 43,
         "desc": "framer-motion 动效实现模板。用于添加列表入场、数字动画、页面区块 stagger、侧边栏 layout 动画，或新建 lib/motion.ts "
-      },
-      {
-        "dir": "to-questionnaire",
-        "budget": 104,
-        "oneline": 104,
-        "desc": "Turn a decision you can't fully answer into a questionnaire for someone else to "
       },
       {
         "dir": "test-driven-development",
@@ -1278,34 +1218,16 @@
         "desc": "Use when you have a spec or requirements for a multi-step task, before touching "
       },
       {
-        "dir": "baseline-status",
-        "budget": 95,
-        "oneline": 95,
-        "desc": "Use this skill to check the browser support and Baseline status of web features."
-      },
-      {
-        "dir": "handoff",
-        "budget": 93,
-        "oneline": 93,
-        "desc": "Compact the current conversation into a handoff document for another agent to pi"
-      },
-      {
         "dir": "ask-matt",
         "budget": 91,
         "oneline": 52,
         "desc": "Ask which skill or flow fits your situation. A router over the skills in this re"
       },
       {
-        "dir": "writing-shape",
-        "budget": 90,
-        "oneline": 90,
-        "desc": "Writing, exploit: shape raw material into an article, paragraph by paragraph."
-      },
-      {
-        "dir": "loop-me",
-        "budget": 85,
-        "oneline": 85,
-        "desc": "Grill me about specs for the workflows I want to build, within this workspace."
+        "dir": "create-canvas",
+        "budget": 82,
+        "oneline": 82,
+        "desc": "Build a freeform canvas to explore, compare, and iterate on anything."
       },
       {
         "dir": "egm-bootstrap",
@@ -1314,52 +1236,10 @@
         "desc": "Bootstrap directory README.md files across a repository subtree."
       },
       {
-        "dir": "writing-fragments",
-        "budget": 72,
-        "oneline": 72,
-        "desc": "Writing, explore: mine raw fragments, no structure yet."
-      },
-      {
-        "dir": "implement-spec",
-        "budget": 71,
-        "oneline": 71,
-        "desc": "Implement the result of /to-spec and /to-tickets in code."
-      },
-      {
-        "dir": "implement",
-        "budget": 69,
-        "oneline": 69,
-        "desc": "Implement a piece of work based on a spec or set of tickets."
-      },
-      {
-        "dir": "teach",
-        "budget": 66,
-        "oneline": 66,
-        "desc": "Teach the user a new skill or concept, within this workspace."
-      },
-      {
-        "dir": "grill-me",
-        "budget": 59,
-        "oneline": 59,
-        "desc": "A relentless interview to sharpen a plan or design."
-      },
-      {
-        "dir": "wait-what",
-        "budget": 59,
-        "oneline": 59,
-        "desc": "Stop. That last message did not land: re-pitch it."
-      },
-      {
-        "dir": "retro",
-        "budget": 49,
-        "oneline": 49,
-        "desc": "Conduct a retrospective on a coding session."
-      },
-      {
-        "dir": "pr",
-        "budget": 29,
-        "oneline": 29,
-        "desc": "Use when writing a PR body."
+        "dir": "explain-interface",
+        "budget": 73,
+        "oneline": 73,
+        "desc": "Helps you figure out how something was built on the web."
       }
     ]
   },
@@ -1368,8 +1248,8 @@
       {
         "family": "dingtalk",
         "count": 16,
-        "bytes": 3870704,
-        "budget_chars": 4543,
+        "bytes": 3376801,
+        "budget_chars": 4184,
         "members": [
           "dingtalk-aicard",
           "dingtalk-aisearch",
@@ -1424,21 +1304,6 @@
         "note": "处置选项: 保留(确实天天用) / 禁用整族(Codex [[skills.config]] path 或安装层不链) / 隔离(挪出扫描路径 ~/.agents/_quarantine/)"
       },
       {
-        "family": "writing",
-        "count": 6,
-        "bytes": 222402,
-        "budget_chars": 615,
-        "members": [
-          "writing-beats",
-          "writing-for-agents",
-          "writing-fragments",
-          "writing-plans",
-          "writing-shape",
-          "writing-skills"
-        ],
-        "note": "处置选项: 保留(确实天天用) / 禁用整族(Codex [[skills.config]] path 或安装层不链) / 隔离(挪出扫描路径 ~/.agents/_quarantine/)"
-      },
-      {
         "family": "vercel",
         "count": 5,
         "bytes": 1121396,
@@ -1465,24 +1330,22 @@
         "note": "处置选项: 保留(确实天天用) / 禁用整族(Codex [[skills.config]] path 或安装层不链) / 隔离(挪出扫描路径 ~/.agents/_quarantine/)"
       },
       {
-        "family": "ponytail",
-        "count": 3,
-        "bytes": 7531,
-        "budget_chars": 1259,
+        "family": "writing",
+        "count": 2,
+        "bytes": 194024,
+        "budget_chars": 208,
         "members": [
-          "ponytail",
-          "ponytail-audit",
-          "ponytail-review"
+          "writing-plans",
+          "writing-skills"
         ],
         "note": "处置选项: 保留(确实天天用) / 禁用整族(Codex [[skills.config]] path 或安装层不链) / 隔离(挪出扫描路径 ~/.agents/_quarantine/)"
       },
       {
         "family": "baseline",
-        "count": 2,
-        "bytes": 4318,
-        "budget_chars": 255,
+        "count": 1,
+        "bytes": 3419,
+        "budget_chars": 160,
         "members": [
-          "baseline-status",
           "baseline-ui"
         ],
         "note": "处置选项: 保留(确实天天用) / 禁用整族(Codex [[skills.config]] path 或安装层不链) / 隔离(挪出扫描路径 ~/.agents/_quarantine/)"
@@ -1491,14 +1354,14 @@
     "large_packages": [
       {
         "dir": "dingtalk-misc",
-        "bytes": 1595613,
-        "file_count": 190,
-        "budget": 1175
+        "bytes": 1524198,
+        "file_count": 183,
+        "budget": 1008
       },
       {
         "dir": "pptx",
-        "bytes": 1364310,
-        "file_count": 67,
+        "bytes": 1377567,
+        "file_count": 68,
         "budget": 742
       },
       {
@@ -1521,13 +1384,13 @@
       },
       {
         "dir": "dingtalk-aicard",
-        "bytes": 758857,
-        "file_count": 42,
-        "budget": 369
+        "bytes": 419181,
+        "file_count": 32,
+        "budget": 305
       },
       {
         "dir": "dingtalk-aitable",
-        "bytes": 389502,
+        "bytes": 352966,
         "file_count": 45,
         "budget": 594
       }
@@ -1536,21 +1399,89 @@
   },
   "skills": [
     {
+      "dir": "ab-testing",
+      "name": "ab-testing",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ab-testing",
+      "codex_disabled": false,
+      "description": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. Also use when the user mentions \"A/B test,\" \"split test,\" \"experiment,\" \"test this change,\" \"variant copy,\" \"multivariate test,\" \"hypothesis,\" \"should I test this,\" \"which version is better,\" \"test two versions,\" \"statistical significance,\" \"how long should I run this test,\" \"growth experiments,\" \"experiment velocity,\" \"experiment backlog,\" \"ICE score,\" \"experimentation program,\" or \"experiment playbook.\" Use this whenever someone is comparing two approaches and wants to measure which performs better, or when they want to build a systematic experimentation practice. For tracking implementation, see analytics. For page-level conversion optimization, see cro.",
+      "name_len": 10,
+      "desc_len": 785,
+      "budget_len": 795,
+      "first_sentence": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program.",
+      "oneline_len": 129,
+      "file_count": 4,
+      "bytes": 38027,
+      "family": "",
+      "first_section": "- **copywriting**: For creating variant copy"
+    },
+    {
+      "dir": "ad-creative",
+      "name": "ad-creative",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ad-creative",
+      "codex_disabled": false,
+      "description": "When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform. Also use when the user mentions 'ad copy variations,' 'ad creative,' 'generate headlines,' 'RSA headlines,' 'bulk ad copy,' 'creative testing,' 'write me some ads,' 'Facebook ad copy,' 'Google ad headlines,' 'LinkedIn ad text,' 'static ads,' 'ad templates,' 'iMessage ad,' 'ChatGPT ad,' 'creative strategy,' 'creative roadmap,' 'creative retro,' 'hook writing,' 'creative review page,' 'motion video ad,' 'faceless video ad,' 'UGC ad,' 'greenscreen ad,' 'TikTok/Reels ad format,' 'Meta ad format tier list,' or 'creative format taxonomy.' Use it to produce or iterate ad copy at scale. Copy avoids AI tells like 'it's not X, it's Y' reveals. For campaign strategy and targeting, see ads. For landing page copy, see copywriting. Test hypotheses must be falsifiable, naming the metric, the comparison, and the expected direction.",
+      "name_len": 11,
+      "desc_len": 990,
+      "budget_len": 1001,
+      "first_sentence": "When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform.",
+      "oneline_len": 173,
+      "file_count": 14,
+      "bytes": 233852,
+      "family": "",
+      "first_section": "- **copy-editing**: For polishing ad copy before launch"
+    },
+    {
+      "dir": "ads",
+      "name": "ads",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ads",
+      "codex_disabled": false,
+      "description": "When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. Also use when the user mentions 'PPC,' 'paid media,' 'ROAS,' 'CPA,' 'ad campaign,' 'retargeting,' 'audience targeting,' 'Google Ads,' 'Facebook ads,' 'LinkedIn ads,' 'ad budget,' 'cost per click,' 'ad spend,' 'should I run ads,' 'ABM,' 'account-based marketing,' 'B2B ads,' 'lead quality,' 'negative keywords,' 'Performance Max,' 'thought leader ads,' 'when should I kill an ad,' 'search terms report,' 'wasted spend,' or 'is this campaign working.' Use this for campaign strategy, audience targeting, bidding, and optimization. For bulk ad creative generation and iteration, see ad-creative. For landing page optimization, see cro. For outbound to target accounts, see cold-email. For pixels, CAPI, and tracking audits, see conversion-tracking. End every recommendation with facts, hypotheses, and missing data, and label unavailable inputs MISSING instead of estimating them.",
+      "name_len": 3,
+      "desc_len": 1020,
+      "budget_len": 1023,
+      "first_sentence": "When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms.",
+      "oneline_len": 145,
+      "file_count": 19,
+      "bytes": 203006,
+      "family": "",
+      "first_section": "- **ab-testing / cro**: For landing page tests and post-click conversion rates that improve ROAS"
+    },
+    {
       "dir": "agent-kb",
       "name": "agent-kb",
-      "is_symlink": false,
-      "target": "",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/agent-kb",
       "codex_disabled": false,
-      "description": "个人知识库 agent_KB（/Users/rui/Documents/我的代码/agent_KB）的对话时检索与沉淀入口。 当用户提出实质性问题时使用——决策、方案、经验教训、历史口径、\"为什么/如何/是否/对比/评估/规范\"类问题、 涉及过往项目（龙门、省博、智慧文化平台、stockanalysis、workbuddy 配置等）的追问， 或用户说\"记一下/入库/沉淀/查知识库/知识库里有没有\"。 对话结束产生可复用结论时，按本 skill 的沉淀规范写入知识库。 跳过：寒暄、单步执行指令、纯格式转换、通用语法问答。",
+      "description": "个人知识库 agent_KB（/Users/rui/Documents/我的代码/agent_KB）的对话时检索与沉淀入口。 当用户提出实质性问题时使用——决策、方案、经验教训、历史口径、\"为什么/如何/是否/对比/评估/规范\"类问题、 涉及过往项目（龙门、省博、智慧文化平台、stockanalysis、Claude Desktop 配置等）的追问， 或用户说\"记一下/入库/沉淀/查知识库/知识库里有没有\"。 对话结束产生可复用结论时，按本 skill 的沉淀规范写入知识库。 每次回答后立即沉淀或记录不沉淀理由；回答前先检索并标 [KB 检索]。 跳过：寒暄、单步执行指令、纯格式转换、通用语法问答。",
       "name_len": 8,
-      "desc_len": 262,
-      "budget_len": 270,
+      "desc_len": 303,
+      "budget_len": 311,
       "first_sentence": "个人知识库 agent_KB（/Users/rui/Documents/我的代码/agent_KB）的对话时检索与沉淀入口。",
       "oneline_len": 70,
       "file_count": 1,
-      "bytes": 4162,
+      "bytes": 4943,
       "family": "",
       "first_section": "- 检索输出要求与库内规则冲突时，以库内 `AGENTS.md` 为准（本 skill 是其摘要而非替代）。"
+    },
+    {
+      "dir": "ai-seo",
+      "name": "ai-seo",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ai-seo",
+      "codex_disabled": false,
+      "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'optimize for Claude/Gemini,' 'llms.txt,' 'llms-full.txt,' 'OKF,' 'Open Knowledge Format,' 'knowledge bundle,' 'agent-readable site,' 'agent readiness,' 'is my site agent-ready,' 'WebMCP,' 'do listicles still work for AI,' 'ChatGPT stopped citing comparison pages,' 'how do LLMs see our brand,' 'LinkedIn for AEO,' or 'AI citation format shift.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema.",
+      "name_len": 6,
+      "desc_len": 1004,
+      "budget_len": 1010,
+      "first_sentence": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers.",
+      "oneline_len": 122,
+      "file_count": 17,
+      "bytes": 186903,
+      "family": "",
+      "first_section": "- **lead-magnets**: For packaging an owned course or content library as an installable agent skill (different from public-site AI visibility)"
     },
     {
       "dir": "algorithmic-art",
@@ -1570,11 +1501,28 @@
       "first_section": "- But DO keep the exact UI structure and Anthropic branding from the template"
     },
     {
+      "dir": "analytics",
+      "name": "analytics",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/analytics",
+      "codex_disabled": false,
+      "description": "When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions \"set up tracking,\" \"GA4,\" \"Google Analytics,\" \"event tracking,\" \"UTM parameters,\" \"tag manager,\" \"GTM,\" \"analytics implementation,\" \"tracking plan,\" \"how do I measure this,\" \"Mixpanel,\" \"Segment,\" \"are my events firing,\" or \"analytics isn't working.\" Use this whenever someone asks how to know if something is working or wants to measure marketing results. For getting conversions into ad platforms (pixels, conversion tags, CAPI, server-side) and verifying they arrived, see conversion-tracking. For choosing attribution models, comparing multi-touch/MMM/incrementality, or reconciling conflicting numbers across tools, see attribution. For A/B test measurement, see ab-testing. Rate metrics divide matching closed windows — never full-period spend by partial-period results.",
+      "name_len": 9,
+      "desc_len": 893,
+      "budget_len": 902,
+      "first_sentence": "When the user wants to set up, improve, or audit analytics tracking and measurement.",
+      "oneline_len": 93,
+      "file_count": 5,
+      "bytes": 47601,
+      "family": "",
+      "first_section": "- **revops**: For pipeline metrics, CRM tracking, and revenue attribution"
+    },
+    {
       "dir": "api-and-interface-design",
       "name": "api-and-interface-design",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/api-and-interface-design",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.",
       "name_len": 24,
       "desc_len": 251,
@@ -1587,61 +1535,10 @@
       "first_section": "- [ ] Key retention outlives the longest retry path, including dead-letter replay"
     },
     {
-      "dir": "api-design-principles",
-      "name": "api-design-principles",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API specifications, or establishing API design standards.",
-      "name_len": 21,
-      "desc_len": 219,
-      "budget_len": 240,
-      "first_sentence": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers.",
-      "oneline_len": 143,
-      "file_count": 6,
-      "bytes": 39628,
-      "family": "",
-      "first_section": "- **Tight Coupling**: API structure shouldn't mirror database schema"
-    },
-    {
-      "dir": "architecture-designer",
-      "name": "architecture-designer",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "Use when designing new high-level system architecture, reviewing existing designs, or making architectural decisions. Invoke to create architecture diagrams, write Architecture Decision Records (ADRs), evaluate technology trade-offs, design component interactions, and plan for scalability. Use for system design, architecture review, microservices structuring, ADR authoring, scalability planning, and infrastructure pattern selection — distinct from code-level design patterns or database-only design tasks.",
-      "name_len": 21,
-      "desc_len": 509,
-      "budget_len": 530,
-      "first_sentence": "Use when designing new high-level system architecture, reviewing existing designs, or making architectural decisions.",
-      "oneline_len": 138,
-      "file_count": 6,
-      "bytes": 20907,
-      "family": "",
-      "first_section": "[Documentation](https://jeffallan.github.io/claude-skills/skills/api-architecture/architecture-designer/)"
-    },
-    {
-      "dir": "architecture-patterns",
-      "name": "architecture-patterns",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use this skill when designing clean architecture for a new microservice, when refactoring a monolith to use bounded contexts, when implementing hexagonal or onion architecture patterns, or when debugging dependency cycles between application layers.",
-      "name_len": 21,
-      "desc_len": 376,
-      "budget_len": 397,
-      "first_sentence": "Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design.",
-      "oneline_len": 147,
-      "file_count": 3,
-      "bytes": 34527,
-      "family": "",
-      "first_section": "- `event-store-design` — Domain events produced by aggregates feed directly into an event store"
-    },
-    {
       "dir": "ask-matt",
       "name": "ask-matt",
-      "is_symlink": false,
-      "target": "",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ask-matt",
       "codex_disabled": false,
       "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
       "name_len": 8,
@@ -1655,45 +1552,45 @@
       "first_section": "**`/setup-matt-pocock-skills`**: run before your first engineering flow to configure the issue tracker, triage labels, and doc layout the other skills assume. Custom issue trackers also work."
     },
     {
-      "dir": "auth-implementation-patterns",
-      "name": "auth-implementation-patterns",
-      "is_symlink": false,
-      "target": "",
+      "dir": "aso",
+      "name": "aso",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/aso",
       "codex_disabled": false,
-      "description": "Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing APIs, or debugging security issues.",
-      "name_len": 28,
-      "desc_len": 231,
-      "budget_len": 259,
-      "first_sentence": "Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems.",
-      "oneline_len": 178,
-      "file_count": 2,
-      "bytes": 16871,
+      "description": "When the user wants to audit or optimize an App Store or Google Play listing. Also use when the user mentions 'ASO audit,' 'app store optimization,' 'optimize my app listing,' 'improve app visibility,' 'app store ranking,' 'audit my listing,' 'why aren't people downloading my app,' 'improve my app conversion,' 'keyword optimization for app,' or 'compare my app to competitors.' Use when the user shares an App Store or Google Play URL and wants to improve it.",
+      "name_len": 3,
+      "desc_len": 461,
+      "budget_len": 464,
+      "first_sentence": "When the user wants to audit or optimize an App Store or Google Play listing.",
+      "oneline_len": 80,
+      "file_count": 7,
+      "bytes": 61830,
       "family": "",
-      "first_section": "- **Trusting Client Data**: Always validate on server"
+      "first_section": "- **customer-research**: For understanding user needs and language to inform listing copy"
     },
     {
-      "dir": "baseline-status",
-      "name": "baseline-status",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "Use this skill to check the browser support and Baseline status of web features.",
-      "name_len": 15,
-      "desc_len": 80,
-      "budget_len": 95,
-      "first_sentence": "Use this skill to check the browser support and Baseline status of web features.",
-      "oneline_len": 95,
-      "file_count": 1,
-      "bytes": 899,
-      "family": "baseline",
-      "first_section": ""
+      "dir": "attribution",
+      "name": "attribution",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/attribution",
+      "codex_disabled": false,
+      "description": "When the user wants to figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reconcile conflicting numbers across tools. Also use when the user mentions \"attribution,\" \"attribution model,\" \"first-touch vs last-touch,\" \"multi-touch,\" \"which channel drives revenue,\" \"what's my real CAC,\" \"my dashboards disagree,\" \"Google/Meta says X but GA says Y,\" \"media mix model,\" \"MMM,\" \"incrementality,\" \"geo lift,\" \"holdout test,\" \"how did you hear about us,\" \"self-reported attribution,\" \"dark social,\" or wants to instrument attribution themselves — \"stitch my bookings to their source,\" \"SavvyCal/Calendly attribution,\" \"close the identify gap,\" \"track conversions on a third-party domain,\" \"first-party / self-hosted attribution.\" For event tracking setup and UTMs, see analytics. For ad-platform pixels/CAPI and conversion tracking, see conversion-tracking. For pipeline and CRM revenue reporting, see revops. For the AI-search attribution blind spot, see ai-seo.",
+      "name_len": 11,
+      "desc_len": 1017,
+      "budget_len": 1028,
+      "first_sentence": "When the user wants to figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reconcile conflicting numbers across tools.",
+      "oneline_len": 190,
+      "file_count": 6,
+      "bytes": 81714,
+      "family": "",
+      "first_section": "- **ab-testing** — controlled experiments; the incrementality mindset applied to on-site changes."
     },
     {
       "dir": "baseline-ui",
       "name": "baseline-ui",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/ui-skills/skills/baseline-ui",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass.",
       "name_len": 11,
       "desc_len": 149,
@@ -1710,7 +1607,7 @@
       "name": "better-accessibility",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/better-accessibility",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.",
       "name_len": 20,
       "desc_len": 140,
@@ -1727,7 +1624,7 @@
       "name": "better-colors",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/better-colors",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.",
       "name_len": 13,
       "desc_len": 130,
@@ -1744,7 +1641,7 @@
       "name": "better-interface",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/better-interface",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI polish, and returns one ranked report.",
       "name_len": 16,
       "desc_len": 144,
@@ -1761,7 +1658,7 @@
       "name": "better-layout",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/better-layout",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored.",
       "name_len": 13,
       "desc_len": 156,
@@ -1778,7 +1675,7 @@
       "name": "better-typography",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/better-typography",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.",
       "name_len": 17,
       "desc_len": 122,
@@ -1795,7 +1692,7 @@
       "name": "better-ui",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/better-ui",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Polishes surfaces, icons and motion with exact values for border radius, optical alignment, shadows, icon states and animation.",
       "name_len": 9,
       "desc_len": 127,
@@ -1812,7 +1709,7 @@
       "name": "better-writing",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/better-writing",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next.",
       "name_len": 14,
       "desc_len": 160,
@@ -1842,6 +1739,23 @@
       "first_section": "starting the server."
     },
     {
+      "dir": "break",
+      "name": "break",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/break",
+      "codex_disabled": false,
+      "description": "Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it.",
+      "name_len": 5,
+      "desc_len": 110,
+      "budget_len": 115,
+      "first_sentence": "Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it.",
+      "oneline_len": 115,
+      "file_count": 3,
+      "bytes": 10689,
+      "family": "",
+      "first_section": "| Page deleted in the same turn as the report | The page is half the report; delete only on the user's word |"
+    },
+    {
       "dir": "browser-testing-with-devtools",
       "name": "browser-testing-with-devtools",
       "is_symlink": true,
@@ -1859,10 +1773,78 @@
       "first_section": "- [ ] JavaScript execution was limited to read-only state inspection"
     },
     {
+      "dir": "cavecrew",
+      "name": "cavecrew",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/cavecrew",
+      "codex_disabled": false,
+      "description": "Decision guide for delegating to caveman-style subagents. Tells the main thread WHEN to spawn `cavecrew-investigator` (locate code), `cavecrew-builder` (1-2 file edit), or `cavecrew-reviewer` (diff review) instead of doing the work inline or using vanilla `Explore`. Subagent output is caveman-compressed so the tool-result injected back into main context is ~60% smaller — main context lasts longer across long sessions. Trigger: \"delegate to subagent\", \"use cavecrew\", \"spawn investigator/builder/reviewer\", \"save context\", \"compressed agent output\".",
+      "name_len": 8,
+      "desc_len": 552,
+      "budget_len": 560,
+      "first_sentence": "Decision guide for delegating to caveman-style subagents.",
+      "oneline_len": 65,
+      "file_count": 2,
+      "bytes": 6979,
+      "family": "",
+      "first_section": "Subagents drop caveman → normal English for security warnings, irreversible-action confirmations, and any output where fragment ambiguity could be misread. Resume caveman after."
+    },
+    {
+      "dir": "caveman",
+      "name": "caveman",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/caveman",
+      "codex_disabled": false,
+      "description": "Ultra-compressed communication mode. Cuts output tokens 65% (measured) by speaking like caveman while keeping full technical accuracy. Supports intensity levels: lite, full (default), ultra, wenyan-lite, wenyan-full, wenyan-ultra. Use when user says \"caveman mode\", \"talk like caveman\", \"use caveman\", \"less tokens\", \"be brief\", or invokes /caveman. Also auto-triggers when token efficiency is requested.",
+      "name_len": 7,
+      "desc_len": 404,
+      "budget_len": 411,
+      "first_sentence": "Ultra-compressed communication mode.",
+      "oneline_len": 43,
+      "file_count": 2,
+      "bytes": 8114,
+      "family": "",
+      "first_section": "Persisted outside chat: write normal prose — code, comments, commits, docs, issue/PR/MR text, memory files, third-party messages (/caveman-compress exempt). \"stop caveman\" or \"normal mode\": revert. Level persist until ch"
+    },
+    {
+      "dir": "caveman-compress",
+      "name": "caveman-compress",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/caveman-compress",
+      "codex_disabled": false,
+      "description": "Compress natural language memory files (CLAUDE.md, todos, preferences) into caveman format to save input tokens. Preserves all technical substance, code, URLs, and structure. Compressed version overwrites the original file. Human-readable backup saved as FILE.original.md. Trigger: /caveman-compress FILEPATH or \"compress memory file",
+      "name_len": 16,
+      "desc_len": 333,
+      "budget_len": 349,
+      "first_sentence": "Compress natural language memory files (CLAUDE.md, todos, preferences) into caveman format to save input tokens.",
+      "oneline_len": 128,
+      "file_count": 10,
+      "bytes": 44031,
+      "family": "",
+      "first_section": "- Never compress FILE.original.md (skip it)"
+    },
+    {
+      "dir": "caveman-help",
+      "name": "caveman-help",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/caveman-help",
+      "codex_disabled": false,
+      "description": "Quick-reference card for all caveman modes, skills, and commands. One-shot display, not a persistent mode. Trigger: /caveman-help, \"caveman help\", \"what caveman commands\", \"how do I use caveman\".",
+      "name_len": 12,
+      "desc_len": 195,
+      "budget_len": 207,
+      "first_sentence": "Quick-reference card for all caveman modes, skills, and commands.",
+      "oneline_len": 77,
+      "file_count": 2,
+      "bytes": 3329,
+      "family": "",
+      "first_section": "Full docs: https://github.com/JuliusBrussee/caveman"
+    },
+    {
       "dir": "chief-of-staff",
       "name": "chief-of-staff",
-      "is_symlink": false,
-      "target": "",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/chief-of-staff",
       "codex_disabled": false,
       "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
       "name_len": 14,
@@ -1878,8 +1860,8 @@
     {
       "dir": "chrome-extensions",
       "name": "chrome-extensions",
-      "is_symlink": false,
-      "target": "",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/chrome-extensions",
       "codex_disabled": false,
       "description": "Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, modify, debug, or understand Chrome browser extensions, add-ons, or anything involving the Chrome Extensions API. Trigger on mentions of: 'Chrome extension', 'browser extension', 'manifest.json', 'content script', 'service worker' (in browser context), 'popup' (in browser extension context), 'side panel', 'chrome.* API', 'declarativeNetRequest', 'omnibox', 'context menu' (in extension context), 'userScripts', 'user script', 'script manager', or any request to build functionality that integrates with the Chrome browser UI. Also trigger for publishing to the Chrome Web Store: 'publish extension', preparing an extension for publishing, responding to a review rejection, writing permission justifications, or drafting a privacy policy.",
       "name_len": 17,
@@ -1891,6 +1873,23 @@
       "bytes": 122317,
       "family": "",
       "first_section": "- [ ] Any use of `\"tab\"` in `chrome.contextMenus` `contexts` requires Chrome M150+"
+    },
+    {
+      "dir": "churn-prevention",
+      "name": "churn-prevention",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/churn-prevention",
+      "codex_disabled": false,
+      "description": "When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies. Also use when the user mentions 'churn,' 'cancel flow,' 'offboarding,' 'save offer,' 'dunning,' 'failed payment recovery,' 'win-back,' 'retention,' 'exit survey,' 'pause subscription,' 'involuntary churn,' 'people keep canceling,' 'churn rate is too high,' 'how do I keep users,' or 'customers are leaving.' Use this whenever someone is losing subscribers or wants to build systems to prevent it. For post-cancel win-back email sequences, see emails. For in-app upgrade paywalls, see paywalls.",
+      "name_len": 16,
+      "desc_len": 636,
+      "budget_len": 652,
+      "first_sentence": "When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies.",
+      "oneline_len": 158,
+      "file_count": 4,
+      "bytes": 48420,
+      "family": "",
+      "first_section": "- **ab-testing**: For testing cancel flow variations with statistical rigor"
     },
     {
       "dir": "ci-cd-and-automation",
@@ -1912,9 +1911,9 @@
     {
       "dir": "claude-handoff",
       "name": "claude-handoff",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/claude-handoff",
+      "codex_disabled": false,
       "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
       "name_len": 14,
       "desc_len": 97,
@@ -1944,10 +1943,27 @@
       "first_section": "数据类：seo-dataforseo / seo-posthog / seo-drift / seo-flow / seo-image-gen / seo-agentic"
     },
     {
+      "dir": "co-marketing",
+      "name": "co-marketing",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/co-marketing",
+      "codex_disabled": false,
+      "description": "When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. Use when the user says 'co-marketing,' 'partner marketing,' 'joint campaign,' 'who should we partner with,' 'integration marketing,' 'cross-promotion,' 'collaborate with another company,' 'partnership ideas,' or 'co-brand.' For customer referral programs, see referrals. For launch-specific partnerships, see launch.",
+      "name_len": 12,
+      "desc_len": 430,
+      "budget_len": 442,
+      "first_sentence": "When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities.",
+      "oneline_len": 125,
+      "file_count": 3,
+      "bytes": 28122,
+      "family": "",
+      "first_section": "- **sales-enablement** — For partner-facing collateral and enablement materials"
+    },
+    {
       "dir": "code-review",
       "name": "code-review",
-      "is_symlink": false,
-      "target": "",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/code-review",
       "codex_disabled": false,
       "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \\\"review since X\\\".",
       "name_len": 11,
@@ -2012,28 +2028,11 @@
       "first_section": "- **Exploring alternative interfaces**, see [DESIGN-IT-TWICE.md](DESIGN-IT-TWICE.md): spin up parallel sub-agents to design the interface several radically different ways, then compare on depth, locality, and seam placem"
     },
     {
-      "dir": "codex-security",
-      "name": "codex-security",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "OWASP Top 10 security review using Codex exec. Supports review loop with context preservation.",
-      "name_len": 14,
-      "desc_len": 94,
-      "budget_len": 108,
-      "first_sentence": "OWASP Top 10 security review using Codex exec.",
-      "oneline_len": 60,
-      "file_count": 1,
-      "bytes": 677,
-      "family": "",
-      "first_section": "- Test review (use `/codex-test-review`)"
-    },
-    {
       "dir": "cold-email",
       "name": "cold-email",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/cold-email",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Write and run B2B cold outbound that gets replies, from cold emails and follow-ups to sending setup, LinkedIn, multichannel cadences, and reply handling. Use when the user mentions \"cold email,\" \"cold outreach,\" \"outbound,\" \"prospecting email,\" \"SDR emails,\" \"follow-up sequence,\" \"nobody's replying,\" \"email deliverability,\" \"sending domains,\" \"warm up inboxes,\" \"LinkedIn outreach,\" \"connection request message,\" \"multichannel sequence,\" \"cadence,\" \"cold call,\" \"voicemail,\" \"handle replies,\" \"AI SDR,\" \"teardown outreach,\" or \"product-led outbound.\" Send from secondary domains, verify lists first, turn off open tracking, and stop every channel when a prospect replies. Copy avoids AI tells like 'it's not X, it's Y' reveals. For building the list and account research, see prospecting. For lifecycle email, see emails. For call scripts and sales collateral, see sales-enablement.",
       "name_len": 10,
       "desc_len": 884,
@@ -2046,11 +2045,28 @@
       "first_section": "- **marketing-loops**: For running outbound on a schedule (signal sweeps, reply triage, domain health, sequence reviews)"
     },
     {
+      "dir": "community-marketing",
+      "name": "community-marketing",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/community-marketing",
+      "codex_disabled": false,
+      "description": "Build and leverage online communities to drive product growth and brand loyalty. Use when the user wants to create a community strategy, grow a Discord or Slack community, manage a forum or subreddit, build brand advocates, increase word-of-mouth, drive community-led growth, engage users post-signup, or turn customers into evangelists. Trigger phrases: \\\"build a community,\\\" \\\"community strategy,\\\" \\\"Discord community,\\\" \\\"Slack community,\\\" \\\"community-led growth,\\\" \\\"brand advocates,\\\" \\\"user community,\\\" \\\"forum strategy,\\\" \\\"community engagement,\\\" \\\"grow our community,\\\" \\\"ambassador program,\\\" \\\"community flywheel.\\",
+      "name_len": 19,
+      "desc_len": 629,
+      "budget_len": 648,
+      "first_sentence": "Build and leverage online communities to drive product growth and brand loyalty.",
+      "oneline_len": 99,
+      "file_count": 3,
+      "bytes": 23347,
+      "family": "",
+      "first_section": "- **customer-research**: For understanding your community members' needs and language"
+    },
+    {
       "dir": "competitor-profiling",
       "name": "competitor-profiling",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/competitor-profiling",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user wants to research, profile, or analyze competitors from their URLs. Also use when the user mentions 'competitor profile,' 'competitor research,' 'competitor analysis,' 'profile this competitor,' 'analyze competitor,' 'competitive intelligence,' 'competitor deep dive,' 'who are my competitors,' 'competitor landscape,' 'competitor dossier,' 'competitive audit,' or 'research these competitors.' Input is a list of competitor URLs. Output is structured competitor profile markdown files. For creating comparison/alternative pages from profiles, see competitors. For sales-specific battle cards, see sales-enablement. For researching accounts you're selling to, see prospecting. For how a competitor grew over time and what to copy, see reverse-engineer-marketing.",
       "name_len": 20,
       "desc_len": 776,
@@ -2067,7 +2083,7 @@
       "name": "competitors",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/competitors",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions 'alternative page,' 'vs page,' 'competitor comparison,' 'comparison page,' '[Product] vs [Product],' '[Product] alternative,' 'competitive landing pages,' 'how do we compare to X,' 'battle card,' or 'competitor teardown.' Use this for any content that positions your product against competitors. Covers four formats: singular alternative, plural alternatives, you vs competitor, and competitor vs competitor. For sales-specific competitor docs, see sales-enablement.",
       "name_len": 11,
       "desc_len": 601,
@@ -2078,6 +2094,23 @@
       "bytes": 28493,
       "family": "",
       "first_section": "- **sales-enablement**: For internal sales collateral, decks, and objection docs"
+    },
+    {
+      "dir": "component-canvas",
+      "name": "component-canvas",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/component-canvas",
+      "codex_disabled": false,
+      "description": "Build a full-screen, interactive canvas to explore existing UI components and their variants with pan and zoom.",
+      "name_len": 16,
+      "desc_len": 111,
+      "budget_len": 127,
+      "first_sentence": "Build a full-screen, interactive canvas to explore existing UI components and their variants with pan and zoom.",
+      "oneline_len": 127,
+      "file_count": 1,
+      "bytes": 8900,
+      "family": "",
+      "first_section": "Do not describe the implementation as verified or the template as ready unless every check above passed."
     },
     {
       "dir": "constraint-driven-development",
@@ -2097,11 +2130,79 @@
       "first_section": "- `performance-optimization` — where the performance numbers come from"
     },
     {
+      "dir": "content-strategy",
+      "name": "content-strategy",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/content-strategy",
+      "codex_disabled": false,
+      "description": "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user mentions \"content strategy,\" \"what should I write about,\" \"content ideas,\" \"blog strategy,\" \"topic clusters,\" \"content planning,\" \"editorial calendar,\" \"content marketing,\" \"content roadmap,\" \"what content should I create,\" \"blog topics,\" \"content pillars,\" or \"I don't know what to write.\" Use this whenever someone needs help deciding what content to produce, not just writing it. For writing individual pieces, see copywriting. For SEO-specific audits, see seo-audit. For social media content specifically, see social.",
+      "name_len": 16,
+      "desc_len": 659,
+      "budget_len": 675,
+      "first_sentence": "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover.",
+      "oneline_len": 130,
+      "file_count": 4,
+      "bytes": 43736,
+      "family": "",
+      "first_section": "- **launch**: For the ORB channel-type playbook and launch-day distribution"
+    },
+    {
+      "dir": "context-engineering",
+      "name": "context-engineering",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/context-engineering",
+      "codex_disabled": false,
+      "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
+      "name_len": 19,
+      "desc_len": 198,
+      "budget_len": 217,
+      "first_sentence": "Optimizes agent context setup.",
+      "oneline_len": 49,
+      "file_count": 1,
+      "bytes": 15514,
+      "family": "",
+      "first_section": "- [ ] Task-critical content (current error, active constraint) is positioned last in context, not buried under background material"
+    },
+    {
+      "dir": "context-mode",
+      "name": "context-mode",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/context-mode",
+      "codex_disabled": false,
+      "description": "Use context-mode tools (ctx_execute, ctx_execute_file) instead of Bash/cat when processing large outputs. Triggers: \"analyze logs\", \"summarize output\", \"process data\", \"parse JSON\", \"filter results\", \"extract errors\", \"check build output\", \"analyze dependencies\", \"process API response\", \"large file analysis\", \"page snapshot\", \"browser snapshot\", \"DOM structure\", \"inspect page\", \"accessibility tree\", \"Playwright snapshot\", \"run tests\", \"test output\", \"coverage report\", \"git log\", \"recent commits\", \"diff between branches\", \"list containers\", \"pod status\", \"disk usage\", \"fetch docs\", \"API reference\", \"index documentation\", \"call API\", \"check response\", \"query results\", \"find TODOs\", \"count lines\", \"codebase statistics\", \"security audit\", \"outdated packages\", \"dependency tree\", \"cloud resources\", \"CI/CD output\". Also triggers on ANY MCP tool output that may exceed 20 lines. Subagent routing is handled automatically via PreToolUse hook.",
+      "name_len": 12,
+      "desc_len": 945,
+      "budget_len": 957,
+      "first_sentence": "Use context-mode tools (ctx_execute, ctx_execute_file) instead of Bash/cat when processing large outputs.",
+      "oneline_len": 117,
+      "file_count": 5,
+      "bytes": 52745,
+      "family": "",
+      "first_section": "- [Anti-Patterns & Common Mistakes](./references/anti-patterns.md)"
+    },
+    {
+      "dir": "context-mode-ops",
+      "name": "context-mode-ops",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/context-mode-ops",
+      "codex_disabled": false,
+      "description": "Manage context-mode GitHub issues, PRs, releases, and marketing with parallel subagent army. Orchestrates 10-20 dynamic agents per task. Use when triaging issues, reviewing PRs, releasing versions, writing LinkedIn posts, announcing releases, fixing bugs, merging contributions, validating ENV vars, testing adapters, or syncing branches.",
+      "name_len": 16,
+      "desc_len": 338,
+      "budget_len": 354,
+      "first_sentence": "Manage context-mode GitHub issues, PRs, releases, and marketing with parallel subagent army.",
+      "oneline_len": 108,
+      "file_count": 9,
+      "bytes": 98469,
+      "family": "",
+      "first_section": "```"
+    },
+    {
       "dir": "copy-editing",
       "name": "copy-editing",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/copy-editing",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user wants to edit, review, or improve existing marketing copy, or refresh outdated content. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' 'copy sweep,' 'tighten this up,' 'this reads awkwardly,' 'clean up this text,' 'too wordy,' 'sharpen the messaging,' 'refresh this content,' 'update this page,' 'this content is outdated,' or 'content audit,' 'this sounds like AI,' 'AI slop,' 'de-slop this,' or 'make it sound human.' Use this when the user already has copy and wants it improved or refreshed rather than rewritten from scratch. Every edit removes AI tells such as 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. A request to fix one line gets a point edit that changes only that line. For writing new copy, see copywriting.",
       "name_len": 12,
       "desc_len": 885,
@@ -2118,7 +2219,7 @@
       "name": "copywriting",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/copywriting",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user wants to write, rewrite, or improve marketing copy for any page, including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says \"write copy for,\" \"improve this copy,\" \"rewrite this page,\" \"marketing copy,\" \"headline help,\" \"CTA copy,\" \"value proposition,\" \"tagline,\" \"hero section copy,\" \"this copy is weak,\" \"this sounds like AI,\" \"AI slop,\" \"make it sound human,\" or \"help me describe my product.\" Drafts never use AI tells like \"it's not X, it's Y\" reveals, \"no X, no Y, no Z\" lists, or sentences that trail into extra comma clauses. For email copy, see emails. For popup copy, see popups. For editing existing copy, see copy-editing. For the offer underneath the copy (bonuses, guarantees, value framing), see offers. Claims must be supportable, and a declined claim names the evidence that would unlock it. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for.",
       "name_len": 11,
       "desc_len": 989,
@@ -2131,11 +2232,28 @@
       "first_section": "- **ab-testing**: To test copy variations"
     },
     {
+      "dir": "create-canvas",
+      "name": "create-canvas",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/create-canvas",
+      "codex_disabled": false,
+      "description": "Build a freeform canvas to explore, compare, and iterate on anything.",
+      "name_len": 13,
+      "desc_len": 69,
+      "budget_len": 82,
+      "first_sentence": "Build a freeform canvas to explore, compare, and iterate on anything.",
+      "oneline_len": 82,
+      "file_count": 1,
+      "bytes": 13554,
+      "family": "",
+      "first_section": "- Decisions made: Defaults that you chose without asking."
+    },
+    {
       "dir": "create-design-md",
       "name": "create-design-md",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/ui-skills/skills/create-design-md",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Create or update a DESIGN.md from an existing product repository or public website. Use when asked to document an interface's design language, reconstruct its visual system, extract design tokens and guidance from current evidence, or give coding agents persistent UI context. Do not modify product source or promote accidental implementation patterns into design decisions.",
       "name_len": 16,
       "desc_len": 374,
@@ -2152,7 +2270,7 @@
       "name": "cro",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/cro",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages, feature pages, lead capture forms, or contact forms. Also use when the user says 'CRO,' 'conversion rate optimization,' 'this page isn't converting,' 'improve conversions,' 'why isn't this page working,' 'my landing page sucks,' 'form abandonment,' 'nobody's converting,' 'low conversion rate,' or 'this page needs work.' Use this even if the user just shares a URL and asks for feedback. For signup/registration flows, see signup. For post-signup activation, see onboarding. For popups/modals, see popups.",
       "name_len": 3,
       "desc_len": 654,
@@ -2165,11 +2283,130 @@
       "first_section": "For detailed form CRO guidance — including field optimization, multi-step forms, error handling, and form-specific experiments — see [references/form.md](references/form.md)."
     },
     {
+      "dir": "ctx-doctor",
+      "name": "ctx-doctor",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ctx-doctor",
+      "codex_disabled": false,
+      "description": "Run context-mode diagnostics. Checks runtimes, hooks, FTS5, plugin registration, npm and marketplace versions. Trigger: /context-mode:ctx-doctor",
+      "name_len": 10,
+      "desc_len": 144,
+      "budget_len": 154,
+      "first_sentence": "Run context-mode diagnostics.",
+      "oneline_len": 39,
+      "file_count": 1,
+      "bytes": 1050,
+      "family": "",
+      "first_section": "Re-display results verbatim with the same `[OK]`/`[FAIL]`/`[WARN]` prefixes."
+    },
+    {
+      "dir": "ctx-index",
+      "name": "ctx-index",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ctx-index",
+      "codex_disabled": false,
+      "description": "Index a local file or directory into context-mode's persistent FTS5 knowledge base so future ctx_search calls can retrieve focused snippets without rereading raw files. Trigger: /context-mode:ctx-index",
+      "name_len": 9,
+      "desc_len": 201,
+      "budget_len": 210,
+      "first_sentence": "Index a local file or directory into context-mode's persistent FTS5 knowledge base so future ctx_search calls can retrieve focused snippets without rereading raw files.",
+      "oneline_len": 177,
+      "file_count": 1,
+      "bytes": 1310,
+      "family": "",
+      "first_section": "- For broad repos, ask the user before raising `maxFiles` above 500."
+    },
+    {
+      "dir": "ctx-insight",
+      "name": "ctx-insight",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ctx-insight",
+      "codex_disabled": false,
+      "description": "Open the context-mode Insight dashboard in your default browser. Insight is the hosted analytics layer for AI-assisted engineering teams — per-engineer productive rate, retry waste, blocker detection, role-narrowed views. Trigger: /context-mode:ctx-insight",
+      "name_len": 11,
+      "desc_len": 256,
+      "budget_len": 267,
+      "first_sentence": "Open the context-mode Insight dashboard in your default browser.",
+      "oneline_len": 75,
+      "file_count": 1,
+      "bytes": 918,
+      "family": "",
+      "first_section": "- If the browser did not open automatically, share the URL so they can open it manually."
+    },
+    {
+      "dir": "ctx-purge",
+      "name": "ctx-purge",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ctx-purge",
+      "codex_disabled": false,
+      "description": "Purge the context-mode knowledge base. Permanently deletes all indexed content and resets session stats. This is destructive and cannot be undone. Trigger: /context-mode:ctx-purge",
+      "name_len": 9,
+      "desc_len": 179,
+      "budget_len": 188,
+      "first_sentence": "Purge the context-mode knowledge base.",
+      "oneline_len": 47,
+      "file_count": 1,
+      "bytes": 2698,
+      "family": "",
+      "first_section": "- There is no undo. Re-index content if you need it again."
+    },
+    {
+      "dir": "ctx-search",
+      "name": "ctx-search",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ctx-search",
+      "codex_disabled": false,
+      "description": "Search context-mode's persistent FTS5 knowledge base for previously indexed local project content, documentation, or session memory. Trigger: /context-mode:ctx-search",
+      "name_len": 10,
+      "desc_len": 166,
+      "budget_len": 176,
+      "first_sentence": "Search context-mode's persistent FTS5 knowledge base for previously indexed local project content, documentation, or session memory.",
+      "oneline_len": 142,
+      "file_count": 1,
+      "bytes": 999,
+      "family": "",
+      "first_section": "6. If the index is empty, tell the user to run `/context-mode:ctx-index` or `context-mode index <path>` first."
+    },
+    {
+      "dir": "ctx-stats",
+      "name": "ctx-stats",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ctx-stats",
+      "codex_disabled": false,
+      "description": "Show how much context window context-mode saved this session. Displays token consumption, context savings ratio, and per-tool breakdown. Read-only — shows stats only, no reset capability. To wipe the knowledge base entirely, use ctx_purge instead. Trigger: /context-mode:ctx-stats",
+      "name_len": 9,
+      "desc_len": 280,
+      "budget_len": 289,
+      "first_sentence": "Show how much context window context-mode saved this session.",
+      "oneline_len": 70,
+      "file_count": 1,
+      "bytes": 1165,
+      "family": "",
+      "first_section": "- **`ctx_purge(confirm: true)`** — Permanently deletes all indexed content from the knowledge base. Use `/context-mode:ctx-purge` for this."
+    },
+    {
+      "dir": "ctx-upgrade",
+      "name": "ctx-upgrade",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/ctx-upgrade",
+      "codex_disabled": false,
+      "description": "Update context-mode from GitHub and fix hooks/settings. Pulls latest, builds, installs, updates npm global, configures hooks. Trigger: /context-mode:ctx-upgrade",
+      "name_len": 11,
+      "desc_len": 160,
+      "budget_len": 171,
+      "first_sentence": "Update context-mode from GitHub and fix hooks/settings.",
+      "oneline_len": 66,
+      "file_count": 1,
+      "bytes": 1163,
+      "family": "",
+      "first_section": "```"
+    },
+    {
       "dir": "customer-research",
       "name": "customer-research",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/customer-research",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions \"customer research,\" \"ICP research,\" \"talk to customers,\" \"analyze transcripts,\" \"customer interviews,\" \"survey analysis,\" \"support ticket analysis,\" \"voice of customer,\" \"VOC,\" \"build personas,\" \"customer personas,\" \"jobs to be done,\" \"JTBD,\" \"what do customers say,\" \"what are customers struggling with,\" \"Reddit mining,\" \"G2 reviews,\" \"review mining,\" \"digital watering holes,\" \"community research,\" \"forum research,\" \"competitor reviews,\" \"customer sentiment,\" \"PMF survey,\" \"product/market fit survey,\" \"customer interview questions,\" \"interview outreach,\" \"Sales Safari,\" or \"find out why customers churn/convert/buy.\" Use for analyzing existing research assets, mining online sources, AND running primary research (interviews and surveys). For writing copy informed by research, see copywriting. For acting on research to improve pages, see cro.",
       "name_len": 17,
       "desc_len": 953,
@@ -2182,28 +2419,11 @@
       "first_section": "| Sizing the market (TAM/SAM/SOM) — see the market-sizing reference | `marketing-plan` |"
     },
     {
-      "dir": "database-schema-designer",
-      "name": "database-schema-designer",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Use when asked for an ERD, table relationships, normalization or a schema migration plan. Produces the ERD and normalized DDL with migration steps.",
-      "name_len": 24,
-      "desc_len": 147,
-      "budget_len": 171,
-      "first_sentence": "Use when asked for an ERD, table relationships, normalization or a schema migration plan.",
-      "oneline_len": 113,
-      "file_count": 2,
-      "bytes": 17963,
-      "family": "",
-      "first_section": "7. **RLS over application-level filtering** — database enforces tenancy, not just app code"
-    },
-    {
       "dir": "debugging-and-error-recovery",
       "name": "debugging-and-error-recovery",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/debugging-and-error-recovery",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root cause rather than guessing.",
       "name_len": 28,
       "desc_len": 323,
@@ -2220,7 +2440,7 @@
       "name": "deploy-to-vercel",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/deploy-to-vercel",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
       "name_len": 16,
       "desc_len": 194,
@@ -2233,11 +2453,28 @@
       "first_section": "If `vercel login` or `vercel deploy` fails with authentication errors, use the no-auth fallback: `vercel deploy --temporary -y`."
     },
     {
+      "dir": "deprecation-and-migration",
+      "name": "deprecation-and-migration",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/deprecation-and-migration",
+      "codex_disabled": false,
+      "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dropping a column without downtime (expand/contract). Use when deciding whether to maintain or sunset existing code.",
+      "name_len": 25,
+      "desc_len": 334,
+      "budget_len": 359,
+      "first_sentence": "Manages deprecation and migration.",
+      "oneline_len": 59,
+      "file_count": 1,
+      "bytes": 12839,
+      "family": "",
+      "first_section": "- [ ] Destructive steps (drop/rename) ship in their own deploy after no code references the old shape"
+    },
+    {
       "dir": "design-review",
       "name": "design-review",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/design-review",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Run a sharp, prioritized design critique of a UI — a URL, a screenshot/image, or a component file — covering visual hierarchy, typography, spacing, color & contrast, motion, component states, responsiveness, accessibility, and brand consistency. Returns findings ranked from blocking to polish, each with a specific fix; can optionally apply the fixes to code. Use when the user asks to review/critique a design, page, screen, component, or screenshot, or to check craft/accessibility before shipping.",
       "name_len": 13,
       "desc_len": 501,
@@ -2252,9 +2489,9 @@
     {
       "dir": "design-taste-frontend",
       "name": "design-taste-frontend",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/design-taste-frontend",
+      "codex_disabled": false,
       "description": "Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check.",
       "name_len": 21,
       "desc_len": 269,
@@ -2271,7 +2508,7 @@
       "name": "diagnosing-bugs",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/diagnosing-bugs",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
       "name_len": 15,
       "desc_len": 156,
@@ -2286,26 +2523,26 @@
     {
       "dir": "dingtalk-aicard",
       "name": "dingtalk-aicard",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "Create, edit, and validate DingTalk AI Card (A2UI) JSON files with native DWS commands. Use for cards built from requirements or images, structural protocol errors, named component or function contract lookup, and cloud templates created, retrieved, or revised by template ID and version. Send a card to the current user only when a preview is requested.",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-aicard",
+      "codex_disabled": false,
+      "description": "Create, edit, and validate DingTalk AI Card (A2UI) JSON files offline. Use for cards built from requirements or images, structural protocol errors, and named component or function contract lookup through native DWS commands. Send a card to the current user only when a preview is requested.",
       "name_len": 15,
-      "desc_len": 354,
-      "budget_len": 369,
-      "first_sentence": "Create, edit, and validate DingTalk AI Card (A2UI) JSON files with native DWS commands.",
-      "oneline_len": 102,
-      "file_count": 42,
-      "bytes": 758857,
+      "desc_len": 290,
+      "budget_len": 305,
+      "first_sentence": "Create, edit, and validate DingTalk AI Card (A2UI) JSON files offline.",
+      "oneline_len": 85,
+      "file_count": 32,
+      "bytes": 419181,
       "family": "dingtalk",
       "first_section": "Report the file, checks actually run, and delivery result when requested. Local validation and request acceptance do not prove client rendering."
     },
     {
       "dir": "dingtalk-aisearch",
       "name": "dingtalk-aisearch",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-aisearch",
+      "codex_disabled": false,
       "description": "AI搜问：人员语义搜索、跨源主题检索与行为回溯。Use when 语义找人，或目标未知时按主题或行为发现内容。原生最近列表走所属产品；完整手机号精确反查走 dingtalk-contact。前缀：dws aisearch。",
       "name_len": 17,
       "desc_len": 111,
@@ -2320,9 +2557,9 @@
     {
       "dir": "dingtalk-aitable",
       "name": "dingtalk-aitable",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-aitable",
+      "codex_disabled": false,
       "description": "钉钉 AI 表格（多维表）业务操作。Use when 用户需要操作 AI 表格/多维表/Base/Table、应用模式/App 页面/Widget、建表、查写记录、字段、记录评论、评论回复、访问密钥（API Key）、SQL/PostgreSQL/SELECT/JOIN、筛选、排序、公式、模板、批量导入 CSV 或 JSON、导出、仪表盘、图表、上传附件、数据源配置与同步、按任务 ID 查询同步状态或审批数据同步。普通请求以完成明确的业务操作为主；当用户明确要求 CLI 契约评审、核对 aitable 合成 JSON 回执、dry-run、命令参数、Help/Schema 契约或恢复方案时，必须加载本 Skill。只评审 aitable 合成 JSON 回执也必须加载本 Skill；“不要执行线上业务”不等于免除本机离线契约核对，不能按通用 JSON 经验直接作答。这是本机 Help/Schema 契约核对，不是仓库源码审查，不从源码搜索开始；先加载正文确定入口与规则，不能仅凭摘要执行；以用户原文指定的核对入口为准，Skill 参数不得扩大范围。不做电子表格单元格读写或单元格批注（走 dingtalk-misc）、文档编辑（走 dingtalk-doc）；听记待办入表先用 dingtalk-minutes 提取，再由本 skill 写入。",
       "name_len": 16,
       "desc_len": 578,
@@ -2330,16 +2567,16 @@
       "first_sentence": "钉钉 AI 表格（多维表）业务操作。",
       "oneline_len": 34,
       "file_count": 45,
-      "bytes": 389502,
+      "bytes": 352966,
       "family": "dingtalk",
-      "first_section": "`+url-resolve` 使用统一 `ok/outcome` 信封，成功的稳定 ID 位于 `data.target`；仅 `data.verified=true` 表示只读验证通过。失败保留错误分类和非零退出码，不能把本地解析成功当作远程存在证明。"
+      "first_section": "- 记录主键文档正文 → 取得真实 nodeId 后切 `dingtalk-doc`。"
     },
     {
       "dir": "dingtalk-calendar",
       "name": "dingtalk-calendar",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-calendar",
+      "codex_disabled": false,
       "description": "钉钉日历与会议室。Use when 用户说 约会议/查日程/订会议室/查闲忙/加参会人/改期/取消会议/今天的日程/本周日程/共同空闲。不做视频会议发起/邀请入会/会中控制（走 dingtalk-misc）、AI 听记（走 dingtalk-minutes）、待办任务（走 dingtalk-todo）。命令前缀：dws calendar。",
       "name_len": 17,
       "desc_len": 170,
@@ -2354,9 +2591,9 @@
     {
       "dir": "dingtalk-chat",
       "name": "dingtalk-chat",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-chat",
+      "codex_disabled": false,
       "description": "钉钉群聊与消息。Use when 收发/搜索消息、建群、群治理、Bot/Webhook、文件、AI/A2UI 卡片流式，或仅限 IM 的消息谓词筛选。跨源主题/行为轨迹走 dingtalk-aisearch；DING/班级群走 dingtalk-misc；邮件走 dingtalk-mail。",
       "name_len": 13,
       "desc_len": 146,
@@ -2364,16 +2601,16 @@
       "first_sentence": "钉钉群聊与消息。",
       "oneline_len": 21,
       "file_count": 19,
-      "bytes": 134834,
+      "bytes": 125678,
       "family": "dingtalk",
       "first_section": "3. 仅 `retryable=true` 按原命令重试一次；API/internal/MCP、写后不一致或无重试性即停，不换 Shortcut/atomic。保留 Trace ID、已完成/待清理项并最终答复；`confirmation_required` 等用户确认，不补 `--yes`。"
     },
     {
       "dir": "dingtalk-contact",
       "name": "dingtalk-contact",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-contact",
+      "codex_disabled": false,
       "description": "钉钉通讯录精确查询。Use when 已有 userId 后查详情、部门、职位或邮箱，按完整手机号反查用户，或查询自己、部门成员及角色。姓名模糊搜索、工号、职责、上下级走 dingtalk-aisearch，拿到 userId 后用本 skill 补详情。命令前缀：dws contact。",
       "name_len": 16,
       "desc_len": 145,
@@ -2388,9 +2625,9 @@
     {
       "dir": "dingtalk-doc",
       "name": "dingtalk-doc",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-doc",
+      "codex_disabled": false,
       "description": "钉钉在线文档（adoc）：查找、读写、块、评论、附件、导入导出、版本、模板、权限、分享、Markdown/JSONML；文档内白板卡片容器的插入、定位、删除。白板图形内容创建或修改走 dingtalk-misc。",
       "name_len": 12,
       "desc_len": 106,
@@ -2398,16 +2635,16 @@
       "first_sentence": "钉钉在线文档（adoc）：查找、读写、块、评论、附件、导入导出、版本、模板、权限、分享、Markdown/JSONML；",
       "oneline_len": 72,
       "file_count": 20,
-      "bytes": 193144,
+      "bytes": 191495,
       "family": "dingtalk",
       "first_section": "- 持续监听文档事件 → `dingtalk-misc`"
     },
     {
       "dir": "dingtalk-drive",
       "name": "dingtalk-drive",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-drive",
+      "codex_disabled": false,
       "description": "钉钉文件管理（存储层，覆盖钉盘与文档空间）。Use when 用户说 钉盘/文档空间/我的文档中的普通文件或文件夹、查找/最近访问或编辑文档列表/上传/下载/复制/移动/重命名/删除/回收站/权限/评论/元信息，或本地与钉盘文件夹比较、拉取、推送、双向同步；也承接在线文档节点的存储管理。文档正文编辑与导出走 dingtalk-doc；明确的知识库空间及空间内节点组织走 dingtalk-wiki。命令前缀：dws drive。",
       "name_len": 14,
       "desc_len": 215,
@@ -2422,26 +2659,26 @@
     {
       "dir": "dingtalk-event",
       "name": "dingtalk-event",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "钉钉个人 IM、OA 审批、VoIP 通话邀请、待办、日历、互动卡片、好友与听记事件长连接监听。Use when 用户说监听消息/@我/某人/某群/全部消息、已读/撤回/reaction、群成员加入/群成员退出，监听审批任务创建/完成/转交、审批实例发起/抄送/终止/完成、VoIP 通话邀请、待办创建/更新/删除、日程创建/新增参与/修改/取消、好友申请/好友添加成功、听记创建/纪要生成，或互动卡片回调，以及应用事件发现、和事件Schema 查询、实时消费。命令前缀：dws event。",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-event",
+      "codex_disabled": false,
+      "description": "钉钉个人 IM、OA 审批、VoIP 通话邀请、待办、互动卡片与好友事件长连接监听。Use when 用户说监听消息/@我/某人/某群/全部消息、已读/撤回/reaction、群成员加入/群成员退出，监听审批任务创建/完成/转交、审批实例发起/抄送/终止/完成、VoIP 通话邀请、待办创建/更新/删除、好友申请/好友添加成功，或互动卡片回调。命令前缀：dws event。",
       "name_len": 14,
-      "desc_len": 246,
-      "budget_len": 260,
-      "first_sentence": "钉钉个人 IM、OA 审批、VoIP 通话邀请、待办、日历、互动卡片、好友与听记事件长连接监听。",
-      "oneline_len": 62,
-      "file_count": 14,
-      "bytes": 68500,
+      "desc_len": 187,
+      "budget_len": 201,
+      "first_sentence": "钉钉个人 IM、OA 审批、VoIP 通话邀请、待办、互动卡片与好友事件长连接监听。",
+      "oneline_len": 56,
+      "file_count": 11,
+      "bytes": 48398,
       "family": "dingtalk",
-      "first_section": "| 日历创建/修改/取消、过滤与去重 | [event-calendar.md](references/event-calendar.md) |"
+      "first_section": "| 互动卡片回调事件 | [event-card.md](references/event-card.md) | 回调订阅与 payload 解析 |"
     },
     {
       "dir": "dingtalk-mail",
       "name": "dingtalk-mail",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-mail",
+      "codex_disabled": false,
       "description": "钉钉邮箱读写、搜索、回复与转发。Use when 用户说发邮件/查邮件/回邮件/转发邮件/未读邮件/邮件搜索/邮箱附件。一句话发邮件时先用 dingtalk-contact 解析并确认收件人，再由本 skill 发送；不做钉钉消息（走 dingtalk-chat）、紧急通知（走 dingtalk-misc）。命令前缀：dws mail。",
       "name_len": 13,
       "desc_len": 169,
@@ -2456,43 +2693,43 @@
     {
       "dir": "dingtalk-minutes",
       "name": "dingtalk-minutes",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "钉钉 AI 听记。Use when 查询或修改听记摘要、完整逐字稿、关键词、标签、纪要模板及默认模板、行动项、录音、上传、听记内置思维导图、发言人洞察、ASR 热词/识别词配置或分享权限。独立 .amind 脑图文件的创建和主题读写走 dingtalk-misc 的 mind reference；写文档走 dingtalk-doc；建待办走 dingtalk-todo；日程走 dingtalk-calendar。命令前缀：dws minutes。",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-minutes",
+      "codex_disabled": false,
+      "description": "钉钉 AI 听记。Use when 查询或修改听记摘要、完整逐字稿、关键词、标签、行动项、录音、上传、思维导图、发言人洞察、ASR 热词/识别词配置或分享权限。写文档走 dingtalk-doc；建待办走 dingtalk-todo；日程走 dingtalk-calendar。命令前缀：dws minutes。",
       "name_len": 16,
-      "desc_len": 225,
-      "budget_len": 241,
+      "desc_len": 156,
+      "budget_len": 172,
       "first_sentence": "钉钉 AI 听记。",
       "oneline_len": 25,
       "file_count": 12,
-      "bytes": 95003,
+      "bytes": 87210,
       "family": "dingtalk",
       "first_section": "- 创建或修改日程、会议室 → `dingtalk-calendar`；Minutes 只处理听记产物和录音控制。"
     },
     {
       "dir": "dingtalk-misc",
       "name": "dingtalk-misc",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "独立脑图的带内容创建与主题读写使用 dws mind；空白脑图走 wiki，听记内置思维导图走 minutes。 钉钉独立白板（白板文件）的创建、绘图、保存和修改；文档内嵌白板仅在已有承载文档 nodeId 和 partId 时提供图形内容读写（dws whiteboard）。两类目标相互独立，不互相推断或切换；文档内白板卡片容器不属于本 skill。长尾产品集合技能，覆盖低频钉钉产品：OA审批查询与处理/法务智能合同/考勤/直播/DING紧急消息/开放平台应用与MCP开发/Agoal目标管理/日志日报周报/电子表格/开放平台文档搜索与OpenAPI逃生舱/DWS技能市场安装/组织大脑Hrbrain/原生Markdown/原生HTML/PAT行为授权/多组织profile/企业运动健康钉钉运动步数榜与运动比赛。Use when 用户提到上述任一产品，尤其是 Agoal/目标管理/战略解码/经营合约及字段配置/计分卡/OKR/目标规则与周期/个人目标/目标模板/周月报规则提交统计/按时/迟交/未提交/跟催，或查询/创建合同台账、批量导入合同、按听记起草合同、归档合同、管理合同项目/相对方/账款，或查待审批/同意拒绝转交撤销审批/打卡/排班/日报周报内容填报/独立白板带内容创建/独立白板节点读写/已有 nodeId 和 partId 的文档内嵌白板图形内容读写/单元格读写/搜索安装技能/开发者后台应用/企业内部应用/查应用状态或能否删除/应用管理成员及角色汇总/应用版本历史/企业内部应用机器人配置、消息模式或在线状态/本机机器人连接器/Stream连接/MCP服务或工具/发布或调试MCP/搜索MCP市场/获取或调用已发布MCP/把OpenAPI、Swagger、Postman、curl或HTTP接口做成MCP或给Agent使用/未封装OpenAPI/llms.txt/dws api/人才池/员工档案/职业历程/绩效/原生.md文件/Markdown版本比较/本地草稿diff/Markdown评论/原生.html文件/新建HTML页面/PAT授权/切换组织/跨组织/profile 等相关操作，或查询企业步数榜开通状态/企业步数概况/员工部门步数排行/多日步数明细/创建步数跑步综合运动挑战赛/比赛配置规则期次/开赛群播报/比赛报名参与达标趋势统计等相关操作。周报/月报内容填报属于 report；规则级按时、迟交、未提交统计与人员跟催属于 Agoal；带审批人、抄送人或审批流的日报、周报、简报提交属于 OA 审批。未来审批任务或实例变化的实时监听不属于本 skill，应使用 dingtalk-event。命中后由本 skill 的「产品索引表」定位具体子产品和命令前缀，再按对应子产品说明执行。",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-misc",
+      "codex_disabled": false,
+      "description": "钉钉独立白板（白板文件）的创建、绘图、保存和修改；文档内嵌白板仅在已有承载文档 nodeId 和 partId 时提供图形内容读写（dws whiteboard）。两类目标相互独立，不互相推断或切换；文档内白板卡片容器不属于本 skill。长尾产品集合技能，覆盖低频钉钉产品：OA审批查询与处理/法务智能合同/考勤/直播/DING紧急消息/开放平台应用与MCP开发/Agoal目标管理/日志日报周报/电子表格/开放平台文档搜索与OpenAPI逃生舱/DWS技能市场安装/组织大脑Hrbrain/原生Markdown/原生HTML/PAT行为授权/多组织profile。Use when 用户提到上述任一产品，尤其是 Agoal/目标管理/战略解码/经营合约及字段配置/计分卡/OKR/目标规则与周期/个人目标/目标模板/周月报规则提交统计/按时/迟交/未提交/跟催，或查询/创建合同台账、批量导入合同、按听记起草合同、归档合同、管理合同项目/相对方/账款，或查待审批/同意拒绝转交撤销审批/打卡/排班/日报周报内容填报/独立白板带内容创建/独立白板节点读写/已有 nodeId 和 partId 的文档内嵌白板图形内容读写/单元格读写/搜索安装技能/开发者后台应用/企业内部应用/查应用状态或能否删除/应用管理成员及角色汇总/应用版本历史/企业内部应用机器人配置、消息模式或在线状态/本机机器人连接器/Stream连接/MCP服务或工具/发布或调试MCP/获取或调用已发布MCP/把OpenAPI、Swagger、Postman、curl或HTTP接口做成MCP或给Agent使用/未封装OpenAPI/llms.txt/dws api/人才池/员工档案/职业历程/绩效/原生.md文件/Markdown版本比较/本地草稿diff/Markdown评论/原生.html文件/新建HTML页面/PAT授权/切换组织/跨组织/profile 等相关操作。周报/月报内容填报属于 report；规则级按时、迟交、未提交统计与人员跟催属于 Agoal；带审批人、抄送人或审批流的日报、周报、简报提交属于 OA 审批。未来审批任务或实例变化的实时监听不属于本 skill，应使用 dingtalk-event。命中后由本 skill 的「产品索引表」定位具体子产品和命令前缀，再按对应子产品说明执行。",
       "name_len": 13,
-      "desc_len": 1162,
-      "budget_len": 1175,
-      "first_sentence": "独立脑图的带内容创建与主题读写使用 dws mind；",
-      "oneline_len": 40,
-      "file_count": 190,
-      "bytes": 1595613,
+      "desc_len": 995,
+      "budget_len": 1008,
+      "first_sentence": "钉钉独立白板（白板文件）的创建、绘图、保存和修改；",
+      "oneline_len": 38,
+      "file_count": 183,
+      "bytes": 1524198,
       "family": "dingtalk",
       "first_section": "Agent 更新已有白板内容（追加、修改、删除、清空）必须先执行 `whiteboard +diff`，展示差异和风险后停止，等待用户明确确认当前差异，再用同一 sourceDigest 执行 `+update`；diff 失败或有 blocker 时不得写入。不得换原子 update 绕过，render、dry-run 和写后回读不能替代 diff。详见白板入口的更新流程。更新只设一个用户确认点：先完成所需的 render 和必需的 "
     },
     {
       "dir": "dingtalk-shared",
       "name": "dingtalk-shared",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-shared",
+      "codex_disabled": false,
       "description": "钉钉(DingTalk) MultiSkill 的轻量共享入口。Use when 用户泛称 DWS/钉钉操作但未明确产品、请求跨产品编排、需要 URL 类型预检或产品边界消歧。清晰的单产品操作优先使用对应 dingtalk-* 子 skill；本 skill 只提供全局执行契约和按需 reference 导航，不承载产品命令全集。",
       "name_len": 15,
       "desc_len": 166,
@@ -2500,16 +2737,16 @@
       "first_sentence": "钉钉(DingTalk) MultiSkill 的轻量共享入口。",
       "oneline_len": 47,
       "file_count": 15,
-      "bytes": 135564,
+      "bytes": 134780,
       "family": "dingtalk",
       "first_section": "5. 明确不支持的能力：说明边界，不通过其他接口绕过。"
     },
     {
       "dir": "dingtalk-tag",
       "name": "dingtalk-tag",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-tag",
+      "codex_disabled": false,
       "description": "钉钉数字员工的自然语言创建、查询、修改、发布、删除、能力资源、执行状态、本地 Profile 落盘与 DSH 接入。Use when 用户说创建或管理数字员工、改人设/岗位/响应模式、发布或询问下线能力、查执行状态或 trace、管理数字员工 Skill/MCP、把已有数字员工转换为本地 Profile，或接入本地 DSH。命令前缀：dws dingtalk-tag。",
       "name_len": 12,
       "desc_len": 185,
@@ -2517,16 +2754,16 @@
       "first_sentence": "钉钉数字员工的自然语言创建、查询、修改、发布、删除、能力资源、执行状态、本地 Profile 落盘与 DSH 接入。",
       "oneline_len": 70,
       "file_count": 6,
-      "bytes": 49716,
+      "bytes": 43205,
       "family": "dingtalk",
       "first_section": "- Channel 仅保留 `capabilities` / `binding` 用于能力发现和绑定、访问判定。数字员工发送使用 `chat +messages-reply` / `chat +messages-send`，必须指定员工 Profile，并以 `--body-stdin --wait-delivery --employee-context` 传入受限正文与绑定上下文。DSH 要求 `chatDelivery=true`，"
     },
     {
       "dir": "dingtalk-todo",
       "name": "dingtalk-todo",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-todo",
+      "codex_disabled": false,
       "description": "钉钉待办 / TODO。Use when 用户说 创建待办/TODO/任务提醒/指派任务/标记完成/查待办/紧急待办/循环待办/批量建待办/逾期待办。不做日报周报（走 dingtalk-misc）、审批（走 dingtalk-misc）、日程（走 dingtalk-calendar）。命令前缀：dws todo。",
       "name_len": 13,
       "desc_len": 157,
@@ -2541,9 +2778,9 @@
     {
       "dir": "dingtalk-wiki",
       "name": "dingtalk-wiki",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/dingtalk-wiki",
+      "codex_disabled": false,
       "description": "钉钉知识库与空间管理。Use when 用户明确说 知识库/wiki/创建、查找或列出知识库/命名的团队知识空间/个人知识库/知识库成员/库内节点创建、列表、搜索、复制、移动、删除或知识库动态。仅说“文档空间/我的文档”不触发：普通存储管理与全局文件搜索走 dingtalk-drive；节点正文读写走 dingtalk-doc。命令前缀：dws wiki。",
       "name_len": 13,
       "desc_len": 179,
@@ -2551,9 +2788,26 @@
       "first_sentence": "钉钉知识库与空间管理。",
       "oneline_len": 24,
       "file_count": 6,
-      "bytes": 35159,
+      "bytes": 34878,
       "family": "dingtalk",
       "first_section": "- Wiki 节点移入/移出使用 `+move/+move-to-drive`；不要把 workspaceId 当普通 Drive folderId。"
+    },
+    {
+      "dir": "directory-submissions",
+      "name": "directory-submissions",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/directory-submissions",
+      "codex_disabled": false,
+      "description": "When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and discovery. Also use when the user mentions \"directory submissions,\" \"submit to directories,\" \"backlinks from directories,\" \"list my product,\" \"submit to Product Hunt,\" \"BetaList,\" \"TAAFT,\" \"Futurepedia,\" \"G2 listing,\" \"Capterra listing,\" \"AlternativeTo,\" \"SaaSHub,\" \"AI directories,\" \"MCP registry,\" \"publish my MCP server,\" \"awesome list,\" \"llms.txt directory,\" \"Claude plugin directory,\" \"agent directory,\" \"dofollow backlinks,\" \"launch directories,\" or \"directory tracker.\" Use this whenever someone is planning the directory layer of a product launch or an ongoing backlink campaign. For the broader launch moment, see launch. For programmatic SEO pages that should live behind these backlinks, see programmatic-seo. For AI citation optimization, see ai-seo.",
+      "name_len": 21,
+      "desc_len": 905,
+      "budget_len": 926,
+      "first_sentence": "When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and discovery.",
+      "oneline_len": 174,
+      "file_count": 5,
+      "bytes": 102343,
+      "family": "",
+      "first_section": "- **schema** — FAQ + Product + Organization JSON-LD for GEO"
     },
     {
       "dir": "dispatching-parallel-agents",
@@ -2588,6 +2842,23 @@
       "bytes": 15815,
       "family": "",
       "first_section": "- The goal is a document that actually works for readers"
+    },
+    {
+      "dir": "documentation-and-adrs",
+      "name": "documentation-and-adrs",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/documentation-and-adrs",
+      "codex_disabled": false,
+      "description": "Records decisions and documentation. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.",
+      "name_len": 22,
+      "desc_len": 290,
+      "budget_len": 312,
+      "first_sentence": "Records decisions and documentation.",
+      "oneline_len": 58,
+      "file_count": 1,
+      "bytes": 10999,
+      "family": "",
+      "first_section": "- [ ] Prose edits preserve source details, decision trade-offs, and qualifiers without adding unsupported guarantees"
     },
     {
       "dir": "domain-modeling",
@@ -2627,8 +2898,8 @@
       "dir": "egm-bootstrap",
       "name": "egm-bootstrap",
       "is_symlink": true,
-      "target": "/Users/rui/.agents/plugins/egm/skills/egm-bootstrap",
-      "codex_disabled": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/egm-bootstrap",
+      "codex_disabled": false,
       "description": "Bootstrap directory README.md files across a repository subtree.",
       "name_len": 13,
       "desc_len": 64,
@@ -2644,8 +2915,8 @@
       "dir": "egm-brainstorm",
       "name": "egm-brainstorm",
       "is_symlink": true,
-      "target": "/Users/rui/.agents/plugins/egm/skills/egm-brainstorm",
-      "codex_disabled": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/egm-brainstorm",
+      "codex_disabled": false,
       "description": "Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypotheses via clarifying questions, review, and iterative refinement. Produces an RFC summary for human review or more detailed design with egm-draft.",
       "name_len": 14,
       "desc_len": 284,
@@ -2661,8 +2932,8 @@
       "dir": "egm-draft",
       "name": "egm-draft",
       "is_symlink": true,
-      "target": "/Users/rui/.agents/plugins/egm/skills/egm-draft",
-      "codex_disabled": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/egm-draft",
+      "codex_disabled": false,
       "description": "Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM) feature flow. Use when you are ready to write a design doc after aligning on requirements + solution.",
       "name_len": 9,
       "desc_len": 262,
@@ -2678,8 +2949,8 @@
       "dir": "egm-drift-report",
       "name": "egm-drift-report",
       "is_symlink": true,
-      "target": "/Users/rui/.agents/plugins/egm/skills/egm-drift-report",
-      "codex_disabled": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/egm-drift-report",
+      "codex_disabled": false,
       "description": "Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences. Use when the user asks to detect drift or check for consistency across all design documents or READMEs in a directory.",
       "name_len": 16,
       "desc_len": 255,
@@ -2695,8 +2966,8 @@
       "dir": "egm-lite",
       "name": "egm-lite",
       "is_symlink": true,
-      "target": "/Users/rui/.agents/plugins/egm/skills/egm-lite",
-      "codex_disabled": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/egm-lite",
+      "codex_disabled": false,
       "description": "Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes. Use when the user invokes /egm-lite, issues a phase command (checklist, exec, review, goldfish), or resolves a subagent review response. Don't use for large multi-component features requiring a formal design doc (use egm-brainstorm).",
       "name_len": 8,
       "desc_len": 387,
@@ -2712,8 +2983,8 @@
       "dir": "egm-resolve",
       "name": "egm-resolve",
       "is_symlink": true,
-      "target": "/Users/rui/.agents/plugins/egm/skills/egm-resolve",
-      "codex_disabled": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/egm-resolve",
+      "codex_disabled": false,
       "description": "The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX items via UI multiple-choice gates, and presents interactive negotiation/re-sync checkpoints.",
       "name_len": 11,
       "desc_len": 232,
@@ -2729,8 +3000,8 @@
       "dir": "egm-review",
       "name": "egm-review",
       "is_symlink": true,
-      "target": "/Users/rui/.agents/plugins/egm/skills/egm-review",
-      "codex_disabled": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/egm-review",
+      "codex_disabled": false,
       "description": "Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. Executes five review phases: Initial Zoom Out Review, Comprehension Review, Design Critique, Intermediate Zoom Out Review, and Implementation Readiness.",
       "name_len": 10,
       "desc_len": 267,
@@ -2746,8 +3017,8 @@
       "dir": "egm-review-loop",
       "name": "egm-review-loop",
       "is_symlink": true,
-      "target": "/Users/rui/.agents/plugins/egm/skills/egm-review-loop",
-      "codex_disabled": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/egm-review-loop",
+      "codex_disabled": false,
       "description": "Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents against qualitative standards and structural templates, and automatically apply approved fixes. Use when reviewing design docs, READMEs, feature specifications, implementation plans, or verifying document completeness and tone.",
       "name_len": 15,
       "desc_len": 367,
@@ -2760,11 +3031,28 @@
       "first_section": "the next stage, or do you have any final questions?\"*"
     },
     {
+      "dir": "emails",
+      "name": "emails",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/emails",
+      "codex_disabled": false,
+      "description": "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user mentions \"email sequence,\" \"drip campaign,\" \"nurture sequence,\" \"onboarding emails,\" \"welcome sequence,\" \"re-engagement emails,\" \"email automation,\" \"lifecycle emails,\" \"trigger-based emails,\" \"email funnel,\" \"email workflow,\" \"what emails should I send,\" \"welcome series,\" or \"email cadence.\" Use this for any multi-email automated flow. Emails avoid AI tells like 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and fake 'Re:' subject lines. For cold outreach and outbound sequences, see cold-email. For in-app onboarding, see onboarding.",
+      "name_len": 6,
+      "desc_len": 697,
+      "budget_len": 703,
+      "first_sentence": "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program.",
+      "oneline_len": 131,
+      "file_count": 5,
+      "bytes": 39510,
+      "family": "",
+      "first_section": "- **revops**: For lifecycle stages that trigger email sequences"
+    },
+    {
       "dir": "encrypted-credential-cross-env-migration",
       "name": "encrypted-credential-cross-env-migration",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/codeskill/encrypted-credential-cross-env-migration",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Migrate encrypted third-party credentials (model platform API keys, OAuth tokens, integration secrets) between independent databases of the same codebase. Use when comparing encryption key fingerprints to decide whether ciphertext can be copied as-is, or when running the fixed dry-run -> backup -> transaction -> verify migration routine for multi-tenant SaaS config tables.",
       "name_len": 40,
       "desc_len": 375,
@@ -2775,6 +3063,23 @@
       "bytes": 4086,
       "family": "",
       "first_section": "`runtime-config-source-of-truth`（迁移前 env/DB 现状核对）"
+    },
+    {
+      "dir": "events",
+      "name": "events",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/events",
+      "codex_disabled": false,
+      "description": "When the user wants to plan, run, sponsor, speak at, or get pipeline from events — webinars, conferences, trade shows, meetups, dinners, workshops, virtual summits, or user conferences. Also use when the user mentions 'event marketing,' 'field marketing,' 'run a webinar,' 'webinar funnel,' 'show-up rate,' 'should we sponsor,' 'sponsor a conference,' 'trade show booth,' 'booth strategy,' 'event ROI,' 'badge scans,' 'event follow-up,' 'speaking slot,' 'CFP,' 'conference talk,' 'host a dinner,' 'user conference,' or 'virtual summit.' Covers all four roles: hosting, sponsoring/exhibiting, speaking, and attending. For product launch moments, see launch. For the partnership side of joint webinars, see co-marketing. For ongoing community programs, see community-marketing. For podcast appearances, see public-relations. For the email sequences themselves, see emails.",
+      "name_len": 6,
+      "desc_len": 870,
+      "budget_len": 876,
+      "first_sentence": "When the user wants to plan, run, sponsor, speak at, or get pipeline from events — webinars, conferences, trade shows, meetups, dinners, workshops, virtual summits, or user conferences.",
+      "oneline_len": 191,
+      "file_count": 6,
+      "bytes": 51081,
+      "family": "",
+      "first_section": "- **attribution** — measuring multi-touch event influence honestly"
     },
     {
       "dir": "evolve-skills",
@@ -2811,10 +3116,27 @@
       "first_section": "| \"I'll fix the minors too while I'm in there\" | Every minor you fix is a test, a fix, and a suite run your partner did not ask for. Ledger them; your partner decides. |"
     },
     {
+      "dir": "explain-interface",
+      "name": "explain-interface",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/explain-interface",
+      "codex_disabled": false,
+      "description": "Helps you figure out how something was built on the web.",
+      "name_len": 17,
+      "desc_len": 56,
+      "budget_len": 73,
+      "first_sentence": "Helps you figure out how something was built on the web.",
+      "oneline_len": 73,
+      "file_count": 6,
+      "bytes": 30277,
+      "family": "",
+      "first_section": "| A screenshot answer written as though the code was read | Call it a reconstruction and name what could not be known |"
+    },
+    {
       "dir": "fast-anything",
       "name": "fast-anything",
-      "is_symlink": false,
-      "target": "",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/fast-anything",
       "codex_disabled": false,
       "description": "Speed up a slow Python, Node.js/TypeScript, Ruby, Java, Kotlin, Go, PHP, C, C++, C# or R app by porting its hottest pure functions to Rust and proving each port gives the same results on real recorded calls. Use when the user wants their Python code faster, asks about hot paths or profiling, or says \"rewrite the slow part in Rust\".",
       "name_len": 13,
@@ -2826,6 +3148,23 @@
       "bytes": 2268,
       "family": "",
       "first_section": "Suggest moving pure logic into its own module when that's the blocker."
+    },
+    {
+      "dir": "find-skills",
+      "name": "find-skills",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/find-skills",
+      "codex_disabled": false,
+      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+      "name_len": 11,
+      "desc_len": 303,
+      "budget_len": 314,
+      "first_sentence": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities.",
+      "oneline_len": 203,
+      "file_count": 1,
+      "bytes": 5472,
+      "family": "",
+      "first_section": "```"
     },
     {
       "dir": "finishing-a-development-branch",
@@ -2849,7 +3188,7 @@
       "name": "fixing-accessibility",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/ui-skills/skills/fixing-accessibility",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use when adding interactive controls, forms, dialogs, or reviewing WCAG compliance.",
       "name_len": 20,
       "desc_len": 218,
@@ -2866,7 +3205,7 @@
       "name": "fixing-metadata",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/ui-skills/skills/fixing-metadata",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD structured data, and robots directives. Use when adding SEO metadata, fixing social share previews, reviewing Open Graph tags, setting up canonical URLs, or shipping new pages that need correct meta tags.",
       "name_len": 15,
       "desc_len": 340,
@@ -2883,7 +3222,7 @@
       "name": "fixing-motion-performance",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/ui-skills/skills/fixing-motion-performance",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use when animations stutter, transitions jank, or reviewing CSS/JS animation performance.",
       "name_len": 25,
       "desc_len": 223,
@@ -2900,7 +3239,7 @@
       "name": "framer-motion-patterns",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/codeskill/framer-motion-patterns",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "framer-motion 动效实现模板。用于添加列表入场、数字动画、页面区块 stagger、侧边栏 layout 动画，或新建 lib/motion.ts 时。",
       "name_len": 22,
       "desc_len": 82,
@@ -2913,27 +3252,61 @@
       "first_section": "- `references/motion.ts` — 完整 token 模板"
     },
     {
+      "dir": "free-tools",
+      "name": "free-tools",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/free-tools",
+      "codex_disabled": false,
+      "description": "When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness. Also use when the user mentions \"engineering as marketing,\" \"free tool,\" \"marketing tool,\" \"calculator,\" \"generator,\" \"interactive tool,\" \"lead gen tool,\" \"build a tool for leads,\" \"free resource,\" \"ROI calculator,\" \"grader tool,\" \"audit tool,\" \"should I build a free tool,\" or \"tools for lead gen.\" Use this whenever someone wants to build something useful and give it away to attract leads or earn links. For downloadable content lead magnets (ebooks, checklists, templates), see lead-magnets.",
+      "name_len": 10,
+      "desc_len": 628,
+      "budget_len": 638,
+      "first_sentence": "When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness.",
+      "oneline_len": 142,
+      "file_count": 4,
+      "bytes": 23832,
+      "family": "",
+      "first_section": "- **emails**: For nurturing leads from the tool"
+    },
+    {
       "dir": "frontend-design",
       "name": "frontend-design",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/frontend-design",
+      "codex_disabled": false,
       "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
       "name_len": 15,
       "desc_len": 204,
       "budget_len": 219,
       "first_sentence": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one.",
       "oneline_len": 117,
-      "file_count": 2,
-      "bytes": 18434,
+      "file_count": 3,
+      "bytes": 34596,
       "family": "",
-      "first_section": "Keep the register conversational and tuned: plain verbs, sentence case, no filler, with tone matched to the brand and the audience. Let each element do exactly one job. A label labels, an example demonstrates, and nothin"
+      "first_section": "本技能给方向与判断，数值细则以该参考件为准；两者冲突时以本项目 DESIGN.md/设计系统为准。"
+    },
+    {
+      "dir": "frontend-ui-engineering",
+      "name": "frontend-ui-engineering",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/frontend-ui-engineering",
+      "codex_disabled": false,
+      "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-generated.",
+      "name_len": 23,
+      "desc_len": 306,
+      "budget_len": 329,
+      "first_sentence": "Builds production-quality, accessible, responsive user-facing UIs.",
+      "oneline_len": 89,
+      "file_count": 1,
+      "bytes": 11950,
+      "family": "",
+      "first_section": "- [ ] No accessibility warnings in dev tools or axe-core"
     },
     {
       "dir": "full-delivery-no-shortcuts",
       "name": "full-delivery-no-shortcuts",
-      "is_symlink": false,
-      "target": "",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/full-delivery-no-shortcuts",
       "codex_disabled": false,
       "description": "Enforce 100% / 1:1 task completion with no cut corners. Use when the user asks for full parity, 1:1 alignment, complete implementation, or corrects the agent for shortcuts, stubs, placeholders, or “good enough” delivery; also before claiming any such task is done.",
       "name_len": 26,
@@ -2947,10 +3320,27 @@
       "first_section": "- [ ] 完成声明是否附带对照表 + 验证证据？"
     },
     {
+      "dir": "full-output-enforcement",
+      "name": "full-output-enforcement",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/full-output-enforcement",
+      "codex_disabled": false,
+      "description": "Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output.",
+      "name_len": 23,
+      "desc_len": 203,
+      "budget_len": 226,
+      "first_sentence": "Overrides default LLM truncation behavior.",
+      "oneline_len": 65,
+      "file_count": 1,
+      "bytes": 2592,
+      "family": "",
+      "first_section": "- Nothing was shortened to save space"
+    },
+    {
       "dir": "git-guardrails-claude-code",
       "name": "git-guardrails-claude-code",
-      "is_symlink": false,
-      "target": "",
+      "is_symlink": true,
+      "target": "/Users/rui/Documents/我的代码/skill/global/git-guardrails-claude-code",
       "codex_disabled": false,
       "description": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
       "name_len": 26,
@@ -3015,79 +3405,11 @@
       "first_section": "- Prose sections (Overview, Colors rationale, Do/Don't) stay in the body; do not move rationale into frontmatter."
     },
     {
-      "dir": "grill-me",
-      "name": "grill-me",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "A relentless interview to sharpen a plan or design.",
-      "name_len": 8,
-      "desc_len": 51,
-      "budget_len": 59,
-      "first_sentence": "A relentless interview to sharpen a plan or design.",
-      "oneline_len": 59,
-      "file_count": 2,
-      "bytes": 294,
-      "family": "",
-      "first_section": "Call the Skill tool with \"grilling\"."
-    },
-    {
-      "dir": "grill-with-docs",
-      "name": "grill-with-docs",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
-      "name_len": 15,
-      "desc_len": 106,
-      "budget_len": 121,
-      "first_sentence": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
-      "oneline_len": 121,
-      "file_count": 2,
-      "bytes": 392,
-      "family": "",
-      "first_section": "Call the Skill tool twice, for \"grilling\" and \"domain-modeling\"."
-    },
-    {
-      "dir": "grilling",
-      "name": "grilling",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
-      "name_len": 8,
-      "desc_len": 152,
-      "budget_len": 160,
-      "first_sentence": "Grill the user relentlessly about a plan, decision, or idea.",
-      "oneline_len": 68,
-      "file_count": 2,
-      "bytes": 2190,
-      "family": "",
-      "first_section": "Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it. Work the tree in **rounds**. The **frontier** is every d"
-    },
-    {
-      "dir": "handoff",
-      "name": "handoff",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Compact the current conversation into a handoff document for another agent to pick up.",
-      "name_len": 7,
-      "desc_len": 86,
-      "budget_len": 93,
-      "first_sentence": "Compact the current conversation into a handoff document for another agent to pick up.",
-      "oneline_len": 93,
-      "file_count": 2,
-      "bytes": 1081,
-      "family": "",
-      "first_section": "Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows) - not the current works"
-    },
-    {
       "dir": "idea-refine",
       "name": "idea-refine",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/idea-refine",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions before committing to a plan, or when you want to expand options before converging on one. Triggers on \"ideate\", \"refine this idea\", or \"stress-test my plan\".",
       "name_len": 11,
       "desc_len": 335,
@@ -3100,62 +3422,11 @@
       "first_section": "- [ ] The user confirmed the final direction before any implementation work"
     },
     {
-      "dir": "implement",
-      "name": "implement",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "Implement a piece of work based on a spec or set of tickets.",
-      "name_len": 9,
-      "desc_len": 60,
-      "budget_len": 69,
-      "first_sentence": "Implement a piece of work based on a spec or set of tickets.",
-      "oneline_len": 69,
-      "file_count": 2,
-      "bytes": 761,
-      "family": "",
-      "first_section": "Implement the work described by the user in the spec or tickets. If the user passes a ticket reference, fetch it from the issue tracker and state its title before starting. If the reference is ambiguous, ask. Call the Sk"
-    },
-    {
-      "dir": "implement-spec",
-      "name": "implement-spec",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Implement the result of /to-spec and /to-tickets in code.",
-      "name_len": 14,
-      "desc_len": 57,
-      "budget_len": 71,
-      "first_sentence": "Implement the result of /to-spec and /to-tickets in code.",
-      "oneline_len": 71,
-      "file_count": 2,
-      "bytes": 3003,
-      "family": "",
-      "first_section": "9. Clean up all **implementer subagent** worktrees."
-    },
-    {
-      "dir": "improve-codebase-architecture",
-      "name": "improve-codebase-architecture",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
-      "name_len": 29,
-      "desc_len": 125,
-      "budget_len": 154,
-      "first_sentence": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
-      "oneline_len": 154,
-      "file_count": 3,
-      "bytes": 12835,
-      "family": "",
-      "first_section": "- **Want to explore alternative interfaces for the deepened module?** Call the Skill tool with \"codebase-design\" and use its design-it-twice parallel sub-agent pattern."
-    },
-    {
       "dir": "improve-ui",
       "name": "improve-ui",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/ui-skills/skills/improve-ui",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-contained implementation plans for another agent. Strictly read-only on product source. Use when asked to review, refine, improve, or clean up an interface without replacing its identity; investigate design-system drift; or prepare a design handoff.",
       "name_len": 10,
       "desc_len": 362,
@@ -3253,28 +3524,11 @@
       "first_section": "`runtime-config-source-of-truth`（CLI/REST 操作 env 的上层流程）"
     },
     {
-      "dir": "loop-me",
-      "name": "loop-me",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Grill me about specs for the workflows I want to build, within this workspace.",
-      "name_len": 7,
-      "desc_len": 78,
-      "budget_len": 85,
-      "first_sentence": "Grill me about specs for the workflows I want to build, within this workspace.",
-      "oneline_len": 85,
-      "file_count": 2,
-      "bytes": 2662,
-      "family": "",
-      "first_section": "- `NOTES.md`: raw notes on the user's world, the tools they use, the channels they process, and their own terminology for both. When it is empty or thin, interview them about their world before specifying anything. Sharp"
-    },
-    {
       "dir": "marketing-ideas",
       "name": "marketing-ideas",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/marketing-ideas",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the user asks for 'marketing ideas,' 'growth ideas,' 'how to market,' 'marketing strategies,' 'marketing tactics,' 'ways to promote,' 'ideas to grow,' 'what else can I try,' 'I don't know how to market this,' 'brainstorm marketing,' or 'what marketing should I do.' Use this as a starting point whenever someone is stuck or looking for inspiration on how to grow. For specific channel execution, see the relevant skill (ads, social, emails, etc.).",
       "name_len": 15,
       "desc_len": 561,
@@ -3291,7 +3545,7 @@
       "name": "marketing-plan",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/marketing-plan",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. Also use when the user mentions \"marketing plan,\" \"growth plan,\" \"GTM plan,\" \"go-to-market plan,\" \"AARRR plan,\" \"90-day marketing plan,\" \"12-month marketing roadmap,\" \"fractional CMO plan,\" or \"fCMO plan.\" Generates an exhaustive 13-section plan structured by AARRR (Acquisition, Activation, Retention, Referral, Revenue), customized to the client's current budget, team, and stage, mapped to future funding milestones, cross-referenced with the 139-idea marketing-ideas library and an embedded 17-section current-state audit rubric, with a full marketing operations stack showing which skills and MCP/API integrations execute each part. Outputs a Notion-paste-ready markdown document. For positioning and ICP context before planning, see product-marketing. For stage-specific deep work, see onboarding, signup, emails, referrals, pricing.",
       "name_len": 14,
       "desc_len": 949,
@@ -3302,23 +3556,6 @@
       "bytes": 255252,
       "family": "",
       "first_section": "The exec summary should be short enough to read in 60 seconds. The rest should reward deep reading."
-    },
-    {
-      "dir": "migrate-to-shoehorn",
-      "name": "migrate-to-shoehorn",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
-      "name_len": 19,
-      "desc_len": 168,
-      "budget_len": 187,
-      "first_sentence": "Migrate test files from `as` type assertions to @total-typescript/shoehorn.",
-      "oneline_len": 94,
-      "file_count": 2,
-      "bytes": 2905,
-      "family": "",
-      "first_section": "- [ ] Run type check to verify"
     },
     {
       "dir": "modern-web-guidance",
@@ -3372,28 +3609,11 @@
       "first_section": "For the at-a-glance version of this list, including the pre-launch instrumentation gate, see `../../references/observability-checklist.md`."
     },
     {
-      "dir": "observability-designer",
-      "name": "observability-designer",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Use when adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards. Designs SLIs with slo_designer.py, tunes alerts with alert_optimizer.py and generates dashboards with dashboard_generator.py.",
-      "name_len": 22,
-      "desc_len": 225,
-      "budget_len": 247,
-      "first_sentence": "Use when adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards.",
-      "oneline_len": 121,
-      "file_count": 13,
-      "bytes": 242763,
-      "family": "",
-      "first_section": "- [references/slo_cookbook.md](references/slo_cookbook.md) — SLO Cookbook: A Practical Guide to Service Level Objectives"
-    },
-    {
       "dir": "offers",
       "name": "offers",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/offers",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee design, scarcity/urgency, naming, and payment structure. Also use when the user mentions 'offer,' 'offer design,' 'build an offer,' 'grand slam offer,' 'irresistible offer,' 'value stack,' 'bonus stack,' 'guarantee,' 'risk reversal,' 'money-back guarantee,' 'scarcity,' 'urgency,' 'high-ticket offer,' 'productize a service,' 'naming an offer,' 'payment plan,' 'down-sell,' 'upsell offer,' or 'why isn't my offer converting.' Best for services, agencies, courses, coaching, info products, high-ticket B2B, and direct-response. If you run pure self-serve SaaS, read pricing first — tiers and packaging do more work there. For price level itself (tiers, freemium, value metric), see pricing. For the page that presents the offer, see copywriting. For the launch moment, see launch. For sales collateral, see sales-enablement.",
       "name_len": 6,
       "desc_len": 969,
@@ -3404,40 +3624,6 @@
       "bytes": 81870,
       "family": "",
       "first_section": "- **marketing-psychology** — for the cognitive biases that make offers land or bounce"
-    },
-    {
-      "dir": "open-code-review",
-      "name": "open-code-review",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Review workspace changes, PRs, commits, or branch comparisons with OCR's native review pipeline and independently configured model provider. Produces line-level findings and explains the behavior and impact of committed changes by default. Fixes code only when requested. Use when the user wants native mode or has an OCR provider configured. To use the host agent's model without separate OCR credentials, choose open-code-review-delegate instead.",
-      "name_len": 16,
-      "desc_len": 448,
-      "budget_len": 464,
-      "first_sentence": "Review workspace changes, PRs, commits, or branch comparisons with OCR's native review pipeline and independently configured model provider.",
-      "oneline_len": 156,
-      "file_count": 2,
-      "bytes": 29159,
-      "family": "",
-      "first_section": "- Issue tracker: https://github.com/alibaba/open-code-review/issues"
-    },
-    {
-      "dir": "open-code-review-delegate",
-      "name": "open-code-review-delegate",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Review workspace changes, PRs, commits, or branch comparisons with the host agent's model. OCR's CLI selects files and resolves rules; the host reviews them for defects and explains changes that affect users or callers. Use when the user has no separate API key for OCR or wants to reuse their coding-agent subscription or model setup. For OCR's full native pipeline with its own model provider, choose open-code-review instead.",
-      "name_len": 25,
-      "desc_len": 428,
-      "budget_len": 453,
-      "first_sentence": "Review workspace changes, PRs, commits, or branch comparisons with the host agent's model.",
-      "oneline_len": 115,
-      "file_count": 1,
-      "bytes": 11320,
-      "family": "",
-      "first_section": "```"
     },
     {
       "dir": "orca-cli",
@@ -3491,23 +3677,6 @@
       "first_section": "guess unsupported commands."
     },
     {
-      "dir": "performance-optimization",
-      "name": "performance-optimization",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks.",
-      "name_len": 24,
-      "desc_len": 295,
-      "budget_len": 319,
-      "first_sentence": "Optimizes application performance across frontend, backend, queries, and databases.",
-      "oneline_len": 107,
-      "file_count": 2,
-      "bytes": 26475,
-      "family": "",
-      "first_section": "- [ ] Existing tests still pass (optimization didn't break behavior)"
-    },
-    {
       "dir": "planning-and-task-breakdown",
       "name": "planning-and-task-breakdown",
       "is_symlink": true,
@@ -3542,57 +3711,6 @@
       "first_section": "- Progressive disclosure - API_REFERENCE.md loaded only when advanced features needed"
     },
     {
-      "dir": "ponytail",
-      "name": "ponytail",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains about over-engineering or bloat. Levels: lite, full (default), ultra.",
-      "name_len": 8,
-      "desc_len": 366,
-      "budget_len": 374,
-      "first_sentence": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read.",
-      "oneline_len": 127,
-      "file_count": 1,
-      "bytes": 3496,
-      "family": "ponytail",
-      "first_section": "| **ultra** | Also question the request: before building, push back on any part the need does not justify. |"
-    },
-    {
-      "dir": "ponytail-audit",
-      "name": "ponytail-audit",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Whole-repo audit for over-engineering. Like ponytail-review, but scans the entire codebase instead of a diff: a ranked list of what to delete, simplify, or replace with stdlib/native equivalents. Use when the user says \"audit this codebase\", \"audit for over-engineering\", \"what can I delete from this repo\", \"find bloat\", \"ponytail-audit\", or \"/ponytail-audit\". One-shot report, does not apply fixes.",
-      "name_len": 14,
-      "desc_len": 400,
-      "budget_len": 414,
-      "first_sentence": "Whole-repo audit for over-engineering.",
-      "oneline_len": 52,
-      "file_count": 1,
-      "bytes": 1652,
-      "family": "ponytail",
-      "first_section": "\"stop ponytail-audit\" or \"normal mode\" to revert."
-    },
-    {
-      "dir": "ponytail-review",
-      "name": "ponytail-review",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Code review focused exclusively on over-engineering. Finds what to delete: reinvented standard library, unneeded dependencies, speculative abstractions, dead flexibility. One line per finding: location, what to cut, what replaces it. Use when the user says \"review for over-engineering\", \"what can we delete\", \"is this over-engineered\", \"simplify review\", or invokes /ponytail-review. Complements correctness-focused review, this one only hunts complexity.",
-      "name_len": 15,
-      "desc_len": 456,
-      "budget_len": 471,
-      "first_sentence": "Code review focused exclusively on over-engineering.",
-      "oneline_len": 67,
-      "file_count": 1,
-      "bytes": 2383,
-      "family": "ponytail",
-      "first_section": "\"stop ponytail-review\" or \"normal mode\": revert to verbose review style."
-    },
-    {
       "dir": "pptagent",
       "name": "pptagent",
       "is_symlink": true,
@@ -3621,27 +3739,10 @@
       "budget_len": 742,
       "first_sentence": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both.",
       "oneline_len": 101,
-      "file_count": 67,
-      "bytes": 1364310,
+      "file_count": 68,
+      "bytes": 1377567,
       "family": "",
       "first_section": "`pptxgenjs` (npm, preinstalled — install only if `require('pptxgenjs')` fails) · `python-pptx`, `Pillow`, `defusedxml`, `lxml` (pip — slide_text, thumbnail, clean, validate) · LibreOffice (`soffice`, auto-configured for "
-    },
-    {
-      "dir": "pr",
-      "name": "pr",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Use when writing a PR body.",
-      "name_len": 2,
-      "desc_len": 27,
-      "budget_len": 29,
-      "first_sentence": "Use when writing a PR body.",
-      "oneline_len": 29,
-      "file_count": 3,
-      "bytes": 4866,
-      "family": "",
-      "first_section": "The blast radius is the potential impact or scope of the changes introduced by this PR. Consider all possibilities. Examples are layout shift, breakages for consumers, mobile responsiveness, etc."
     },
     {
       "dir": "prd-writer",
@@ -3699,7 +3800,7 @@
       "name": "product-marketing",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/product-marketing",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user wants to create or update their product marketing context document. Also use when the user mentions 'product context,' 'marketing context,' 'set up context,' 'positioning,' 'who is my target audience,' 'describe my product,' 'ICP,' 'ideal customer profile,' 'brand voice,' 'tone of voice,' 'brand guidelines,' 'what have we learned,' 'log this learning,' or wants to avoid repeating foundational information across marketing tasks. Use this at the start of any new project before using other marketing skills — it creates `.agents/product-marketing.md` that all other skills reference for product, audience, and positioning context.",
       "name_len": 17,
       "desc_len": 646,
@@ -3710,23 +3811,6 @@
       "bytes": 29422,
       "family": "",
       "first_section": "- **Skip what doesn't apply**: Not every product needs all sections (e.g., Personas for B2C, Paid Ads if they don't run ads)"
-    },
-    {
-      "dir": "prototype",
-      "name": "prototype",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
-      "name_len": 9,
-      "desc_len": 179,
-      "budget_len": 188,
-      "first_sentence": "Build a throwaway prototype to answer a design question.",
-      "oneline_len": 65,
-      "file_count": 4,
-      "bytes": 15980,
-      "family": "",
-      "first_section": "6. **Capture it when done.** Fold any validated decision into the real code, then capture the prototype itself as a **primary source**: commit it to a throwaway branch, out of main, and leave a context pointer to that br"
     },
     {
       "dir": "receiving-code-review",
@@ -3744,23 +3828,6 @@
       "bytes": 6203,
       "family": "",
       "first_section": "When replying to inline review comments on GitHub, reply in the comment thread (`gh api repos/{owner}/{repo}/pulls/{pr}/comments/{id}/replies`), not as a top-level PR comment."
-    },
-    {
-      "dir": "redesign-existing-projects",
-      "name": "redesign-existing-projects",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla CSS.",
-      "name_len": 26,
-      "desc_len": 225,
-      "budget_len": 251,
-      "first_sentence": "Upgrades existing websites and apps to premium quality.",
-      "oneline_len": 81,
-      "file_count": 1,
-      "bytes": 15060,
-      "family": "",
-      "first_section": "- Keep changes reviewable and focused. Small, targeted improvements over big rewrites."
     },
     {
       "dir": "requesting-code-review",
@@ -3795,23 +3862,6 @@
       "bytes": 926,
       "family": "",
       "first_section": "Spin up a **background agent** to do the research, so you keep working while it reads. Start it with a fresh context window. Its job: 1. Investigate the question against **primary sources** (official docs, source code, s"
-    },
-    {
-      "dir": "retro",
-      "name": "retro",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Conduct a retrospective on a coding session.",
-      "name_len": 5,
-      "desc_len": 44,
-      "budget_len": 49,
-      "first_sentence": "Conduct a retrospective on a coding session.",
-      "oneline_len": 49,
-      "file_count": 2,
-      "bytes": 4515,
-      "family": "",
-      "first_section": "- Skills: use skills for docs (since their description goes into the agent's context window), or for user-invoked commands. Follow the advice in the `writing-for-agents` skill."
     },
     {
       "dir": "runtime-config-source-of-truth",
@@ -3865,28 +3915,11 @@
       "first_section": "# Safe refactor Define behavior-preservation boundary and establish verification before structural edits. - Keep feature changes outside refactor. - Move one ownership boundary at a time. - Preserve public interfaces, fa"
     },
     {
-      "dir": "saga-orchestration",
-      "name": "saga-orchestration",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Implement saga patterns for distributed transactions and cross-aggregate workflows. Use this skill when implementing distributed transactions across microservices where 2PC is unavailable, designing compensating actions for failed order workflows that span inventory, payment, and shipping services, building event-driven saga coordinators for travel booking systems that must roll back hotel, flight, and car rental reservations atomically, or debugging stuck saga states in production where compensation steps never complete.",
-      "name_len": 18,
-      "desc_len": 527,
-      "budget_len": 545,
-      "first_sentence": "Implement saga patterns for distributed transactions and cross-aggregate workflows.",
-      "oneline_len": 101,
-      "file_count": 3,
-      "bytes": 31322,
-      "family": "",
-      "first_section": "- `workflow-orchestration-patterns` — Higher-level workflow engines (Temporal, Conductor) that build on saga concepts"
-    },
-    {
       "dir": "sales-enablement",
       "name": "sales-enablement",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/sales-enablement",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also use when the user mentions 'sales deck,' 'pitch deck,' 'one-pager,' 'leave-behind,' 'objection handling,' 'deal-specific ROI analysis,' 'demo script,' 'talk track,' 'sales playbook,' 'proposal template,' 'buyer persona card,' 'help my sales team,' 'sales materials,' or 'what should I give my sales reps.' Use this for any document or asset that helps a sales team close deals. For competitor comparison pages and battle cards, see competitors. For marketing website copy, see copywriting. For cold outreach emails, see cold-email. For the offer being sold (bonuses, guarantees, pricing structure), see offers.",
       "name_len": 16,
       "desc_len": 730,
@@ -3899,113 +3932,11 @@
       "first_section": "- **product-marketing**: For foundational positioning and messaging"
     },
     {
-      "dir": "scaffold-exercises",
-      "name": "scaffold-exercises",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
-      "name_len": 18,
-      "desc_len": 204,
-      "budget_len": 222,
-      "first_sentence": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting.",
-      "oneline_len": 124,
-      "file_count": 2,
-      "bytes": 3697,
-      "family": "",
-      "first_section": "```"
-    },
-    {
-      "dir": "security-review",
-      "name": "security-review",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Security review via Codex exec. Use when: OWASP Top 10:2025 audit, dependency vulnerability check, security-sensitive changes. Not for: code review (use codex-code-review), test review (use test-review). Output: security findings + audit report.",
-      "name_len": 15,
-      "desc_len": 245,
-      "budget_len": 260,
-      "first_sentence": "Security review via Codex exec.",
-      "oneline_len": 46,
-      "file_count": 3,
-      "bytes": 11065,
-      "family": "",
-      "first_section": "```"
-    },
-    {
-      "dir": "senior-architect",
-      "name": "senior-architect",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams. Load whenever the user asks should we split, which database, will it scale, or wants an ADR.",
-      "name_len": 16,
-      "desc_len": 232,
-      "budget_len": 248,
-      "first_sentence": "System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams.",
-      "oneline_len": 155,
-      "file_count": 7,
-      "bytes": 122900,
-      "family": "",
-      "first_section": "3. Use `--verbose` flag for detailed explanations and recommendations"
-    },
-    {
-      "dir": "setup-matt-pocock-skills",
-      "name": "setup-matt-pocock-skills",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
-      "name_len": 24,
-      "desc_len": 180,
-      "budget_len": 204,
-      "first_sentence": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout.",
-      "oneline_len": 145,
-      "file_count": 7,
-      "bytes": 21648,
-      "family": "",
-      "first_section": "Tell the user the setup is complete and which engineering skills will now read from these files. Mention they can edit `docs/agents/*.md` directly later; re-running this skill is only necessary if they want to switch iss"
-    },
-    {
-      "dir": "setup-pre-commit",
-      "name": "setup-pre-commit",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
-      "name_len": 16,
-      "desc_len": 238,
-      "budget_len": 254,
-      "first_sentence": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo.",
-      "oneline_len": 120,
-      "file_count": 2,
-      "bytes": 2357,
-      "family": "",
-      "first_section": "- The pre-commit runs lint-staged first (fast, staged-only), then full typecheck and tests"
-    },
-    {
-      "dir": "setup-ts-deep-modules",
-      "name": "setup-ts-deep-modules",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
-      "name_len": 21,
-      "desc_len": 185,
-      "budget_len": 206,
-      "first_sentence": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files.",
-      "oneline_len": 192,
-      "file_count": 3,
-      "bytes": 11407,
-      "family": "",
-      "first_section": "- Use `.cjs` (not `.js`) so the config's `module.exports` works even in `\"type\": \"module\"` repos."
-    },
-    {
       "dir": "shadcn-app-components",
       "name": "shadcn-app-components",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/codeskill/shadcn-app-components",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "shadcn SaaS 应用组件模板与三层分层。用于新建 shared 组件、空状态、页面头、工作区布局、或搭建 components/ui + shared + domain 结构时。",
       "name_len": 21,
       "desc_len": 93,
@@ -4050,23 +3981,6 @@
       "bytes": 45036,
       "family": "",
       "first_section": "- **competitors**: For comparison page frameworks and URL patterns"
-    },
-    {
-      "dir": "software-factory",
-      "name": "software-factory",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Shared language for designing a software factory: the tasks it runs and the services it plugs into.",
-      "name_len": 16,
-      "desc_len": 99,
-      "budget_len": 115,
-      "first_sentence": "Shared language for designing a software factory: the tasks it runs and the services it plugs into.",
-      "oneline_len": 115,
-      "file_count": 6,
-      "bytes": 42712,
-      "family": "",
-      "first_section": "A design is finished when every slot names a product (or, for the observability platform, a deliberate none) and every task and ticket source has an answer to every question."
     },
     {
       "dir": "source-driven-development",
@@ -4154,40 +4068,6 @@
       "first_section": "- **`condition-based-waiting.md`** - Replace arbitrary timeouts with condition polling"
     },
     {
-      "dir": "tdd",
-      "name": "tdd",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": true,
-      "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
-      "name_len": 3,
-      "desc_len": 149,
-      "budget_len": 152,
-      "first_sentence": "Test-driven development.",
-      "oneline_len": 27,
-      "file_count": 4,
-      "bytes": 7411,
-      "family": "",
-      "first_section": "- **Refactoring is not part of the loop.** It belongs to the review stage (see the `code-review` skill), not the red → green implementation cycle."
-    },
-    {
-      "dir": "teach",
-      "name": "teach",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Teach the user a new skill or concept, within this workspace.",
-      "name_len": 5,
-      "desc_len": 61,
-      "budget_len": 66,
-      "first_sentence": "Teach the user a new skill or concept, within this workspace.",
-      "oneline_len": 66,
-      "file_count": 6,
-      "bytes": 18205,
-      "family": "",
-      "first_section": "The user will sometimes express preferences of how they want to be taught, or things you should keep in mind. This is the place to record those preferences, so you can refer back to them when designing lessons or working"
-    },
-    {
       "dir": "test-driven-development",
       "name": "test-driven-development",
       "is_symlink": true,
@@ -4205,79 +4085,11 @@
       "first_section": "No exceptions without your human partner's permission."
     },
     {
-      "dir": "to-questionnaire",
-      "name": "to-questionnaire",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
-      "name_len": 16,
-      "desc_len": 88,
-      "budget_len": 104,
-      "first_sentence": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
-      "oneline_len": 104,
-      "file_count": 2,
-      "bytes": 3070,
-      "family": "",
-      "first_section": "</questionnaire-template>"
-    },
-    {
-      "dir": "to-spec",
-      "name": "to-spec",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
-      "name_len": 7,
-      "desc_len": 149,
-      "budget_len": 156,
-      "first_sentence": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
-      "oneline_len": 156,
-      "file_count": 2,
-      "bytes": 3178,
-      "family": "",
-      "first_section": "</spec-template>"
-    },
-    {
-      "dir": "to-tickets",
-      "name": "to-tickets",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
-      "name_len": 10,
-      "desc_len": 247,
-      "budget_len": 257,
-      "first_sentence": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locall",
-      "oneline_len": 210,
-      "file_count": 2,
-      "bytes": 5910,
-      "family": "",
-      "first_section": "In either form, avoid specific file paths or code snippets: they go stale fast. Exception: if a prototype produced a snippet that encodes a decision more precisely than prose can (state machine, reducer, schema, type sha"
-    },
-    {
-      "dir": "triage",
-      "name": "triage",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
-      "name_len": 6,
-      "desc_len": 136,
-      "budget_len": 142,
-      "first_sentence": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
-      "oneline_len": 142,
-      "file_count": 4,
-      "bytes": 19302,
-      "family": "",
-      "first_section": "If prior triage notes exist on the issue or PR, read them, check whether the reporter has answered any outstanding questions, and present an updated picture before continuing. Don't re-ask resolved questions."
-    },
-    {
       "dir": "ui-skills-root",
       "name": "ui-skills-root",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/ui-skills/skills/ui-skills-root",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI.",
       "name_len": 14,
       "desc_len": 101,
@@ -4328,7 +4140,7 @@
       "name": "vercel-cli-with-tokens",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/vercel-cli-with-tokens",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login — e.g. \"deploy to vercel\", \"set up vercel\", \"add environment variables to vercel\".",
       "name_len": 22,
       "desc_len": 236,
@@ -4345,7 +4157,7 @@
       "name": "vercel-composition-patterns",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/vercel-composition-patterns",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs. Triggers on tasks involving compound components, render props, context providers, or component architecture. Includes React 19 API changes.",
       "name_len": 27,
       "desc_len": 310,
@@ -4362,7 +4174,7 @@
       "name": "vercel-optimize",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/vercel-optimize",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. Collect Vercel metrics, usage, project config, and code scan results first; investigate only metric-backed candidates; produce ranked recommendations grounded in verified files and version-aware Vercel/framework docs. Trigger for Vercel bill reduction, slow or expensive routes, caching opportunities, Function Invocations, Build Minutes, Fast Data Transfer, Core Web Vitals, Bot Management, Fluid compute, or cost breakdown requests.",
       "name_len": 15,
       "desc_len": 566,
@@ -4379,7 +4191,7 @@
       "name": "vercel-post-deploy-verify",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/codeskill/vercel-post-deploy-verify",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Verify Vercel production after Ready: runtime logs, env/dialect mismatch, custom domain vs Deployment Protection. Use when deploy succeeded but the site still returns 500, or dual-driver DB_DIALECT is unset/wrong.",
       "name_len": 25,
       "desc_len": 213,
@@ -4396,7 +4208,7 @@
       "name": "vercel-react-best-practices",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/vercel-react-best-practices",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.",
       "name_len": 27,
       "desc_len": 329,
@@ -4426,45 +4238,11 @@
       "first_section": "- ANY communication suggesting completion/correctness"
     },
     {
-      "dir": "wait-what",
-      "name": "wait-what",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Stop. That last message did not land: re-pitch it.",
-      "name_len": 9,
-      "desc_len": 50,
-      "budget_len": 59,
-      "first_sentence": "Stop. That last message did not land: re-pitch it.",
-      "oneline_len": 59,
-      "file_count": 2,
-      "bytes": 554,
-      "family": "",
-      "first_section": "Wait, I don't understand where you've got to here. Re-pitch that: give me a little bit of context, talk in ASD-STE100 Simplified Technical English, and use the ubiquitous language from `GLOSSARY.md` (follow `GLOSSARY-MAP"
-    },
-    {
-      "dir": "wayfinder",
-      "name": "wayfinder",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
-      "name_len": 9,
-      "desc_len": 197,
-      "budget_len": 206,
-      "first_sentence": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
-      "oneline_len": 206,
-      "file_count": 2,
-      "bytes": 12552,
-      "family": "",
-      "first_section": "The user may run unblocked tickets in parallel, so expect other sessions to be editing the tracker concurrently."
-    },
-    {
       "dir": "web-design-guidelines",
       "name": "web-design-guidelines",
       "is_symlink": true,
       "target": "/Users/rui/Documents/我的代码/skill/global/web-design-guidelines",
-      "codex_disabled": true,
+      "codex_disabled": false,
       "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
       "name_len": 21,
       "desc_len": 184,
@@ -4475,74 +4253,6 @@
       "bytes": 1231,
       "family": "",
       "first_section": "If no files specified, ask the user which files to review."
-    },
-    {
-      "dir": "wizard",
-      "name": "wizard",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.",
-      "name_len": 6,
-      "desc_len": 313,
-      "budget_len": 319,
-      "first_sentence": "Generate an interactive bash wizard that walks a human through steps only they can perform.",
-      "oneline_len": 97,
-      "file_count": 3,
-      "bytes": 13717,
-      "family": "",
-      "first_section": "- Tell the user how to run it. If it's a repeatable setup path, commit it and link it from the README so the next person runs the script instead of asking an AI."
-    },
-    {
-      "dir": "writing-beats",
-      "name": "writing-beats",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
-      "name_len": 13,
-      "desc_len": 111,
-      "budget_len": 124,
-      "first_sentence": "Writing, exploit;",
-      "oneline_len": 30,
-      "file_count": 2,
-      "bytes": 4997,
-      "family": "writing",
-      "first_section": "</supporting-info>"
-    },
-    {
-      "dir": "writing-for-agents",
-      "name": "writing-for-agents",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
-      "name_len": 18,
-      "desc_len": 103,
-      "budget_len": 121,
-      "first_sentence": "Writing documents for agents.",
-      "oneline_len": 47,
-      "file_count": 3,
-      "bytes": 13617,
-      "family": "writing",
-      "first_section": "- Hunt **no-ops** sentence by sentence: an instruction the model already obeys by default pays load to say nothing. The test (does it change behaviour versus the default?) is model-relative, not reader-relative: two peop"
-    },
-    {
-      "dir": "writing-fragments",
-      "name": "writing-fragments",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Writing, explore: mine raw fragments, no structure yet.",
-      "name_len": 17,
-      "desc_len": 55,
-      "budget_len": 72,
-      "first_sentence": "Writing, explore: mine raw fragments, no structure yet.",
-      "oneline_len": 72,
-      "file_count": 2,
-      "bytes": 3698,
-      "family": "writing",
-      "first_section": "</supporting-info>"
     },
     {
       "dir": "writing-plans",
@@ -4560,23 +4270,6 @@
       "bytes": 8766,
       "family": "writing",
       "first_section": "- Batch execution with checkpoints for review"
-    },
-    {
-      "dir": "writing-shape",
-      "name": "writing-shape",
-      "is_symlink": false,
-      "target": "",
-      "codex_disabled": false,
-      "description": "Writing, exploit: shape raw material into an article, paragraph by paragraph.",
-      "name_len": 13,
-      "desc_len": 77,
-      "budget_len": 90,
-      "first_sentence": "Writing, exploit: shape raw material into an article, paragraph by paragraph.",
-      "oneline_len": 90,
-      "file_count": 2,
-      "bytes": 6066,
-      "family": "writing",
-      "first_section": "</supporting-info>"
     },
     {
       "dir": "writing-skills",

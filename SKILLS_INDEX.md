@@ -9,7 +9,7 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 - 用法：`python3 scripts/skill-audit.py` → 写 `audit/skill-audit.json` + `audit/skill-audit.md`；加 `--json-only` 打到 stdout
 - 本轮结论（2026-12-05，全文见 `audit/skill-audit.md`）：
   - **描述预算**全量 61,093 字符（远超 Codex 约 10,000 上限，靠 path 禁用收敛）；每份压到一行估算 20,833 字符（省 65.9%）。
-  - **高重叠·需主人拍板**：`api-and-interface-design`≈`api-design-principles`；`architecture-designer`≈`senior-architect`（`architecture-patterns` 独立保留）；`fixing-accessibility`≈`better-accessibility`；UI 审查簇（`impeccable` 3.6 MB 巨型、重叠最广，宜优先隔离）。
+  - **高重叠·需主人拍板**：`api-and-interface-design`≈`api-and-interface-design`；`senior-architect`≈`senior-architect`（`architecture-patterns` 独立保留）；`fixing-accessibility`≈`better-accessibility`；UI 审查簇（`impeccable` 3.6 MB 巨型、重叠最广，宜优先隔离）。
   - **实测互补·不裁**：`competitor-profiling` vs `competitors`（调研 → 生成对比页）。
   - **整族目录税**（归低频大包，按产品留用/禁用/隔离，不做族内去重）：`thcli-*` 17、`dingtalk-*` 16、`egm-*` 8；大包 `gstack` 71.6 MB/4059 文件、`modern-web-guidance` 16.5 MB 宜隔离不删。
   - **结构性事实**：`~/.agents/skills` 198 条中 99 条为软链（指向本仓 `global/`、`codeskill/` 与 `~/.agents/plugins/egm/`），「实体全在此」并不成立——repo `global/` 是运行时的一部分。
@@ -23,9 +23,14 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `ai-seo` | coreyhaines31/marketingskills | When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user … |
 | `analytics` | coreyhaines31/marketingskills | When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "set up tracking," "GA4… |
 | `api-and-interface-design` | global | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or Graph… |
+| `api-and-interface-design` | wshobson/agents | Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs. Use when designing new APIs, reviewing API specs… |
+| `senior-architect` | jeffallan/claude-skills | Use when designing new high-level system architecture, reviewing existing designs, or making architectural decisions; diagrams + ADRs. |
+| `architecture-patterns` | wshobson/agents | Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. |
 | `ask-matt` | global | Ask which skill or flow fits your situation. A router over the skills in this repo. disable-model-invocation: true |
 | `aso` | coreyhaines31/marketingskills | When the user wants to audit or optimize an App Store or Google Play listing. Also use when the user mentions 'ASO audit,' 'app store optimi… |
 | `attribution` | coreyhaines31/marketingskills | When the user wants to figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reco… |
+| `auth-implementation-patterns` | wshobson/agents | Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC for secure scalable access control. |
+| `baseline-status` | googlechrome/modern-web-guidance-src | Use this skill to check the browser support and Baseline status of web features. |
 | `baseline-ui` | ui-skills | Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or pol… |
 | `better-accessibility` | jakubkrehel | Helps your project comply with accessibility standards and best practices. |
 | `better-colors` | jakubkrehel | Helps you build a color system and answer anything about color in your project. You can generate palettes, use semantic tokens, convert betw… |
@@ -70,6 +75,7 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `ctx-stats` | mksglu/context-mode | Show how much context window context-mode saved this session. Displays token consumption, context savings ratio, and per-tool breakdown. Rea… |
 | `ctx-upgrade` | mksglu/context-mode | Update context-mode from GitHub and fix hooks/settings. Pulls latest, builds, installs, updates npm global, configures hooks. Trigger: /context-mode:c |
 | `customer-research` | coreyhaines31/marketingskills | When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions "customer research," "ICP research," "t… |
+| `database-schema-designer` | alirezarezvani/claude-skills | Use when asked for an ERD, table relationships, normalization or a schema migration plan. Produces ERD and normalized DDL with migration steps. |
 | `debugging-and-error-recovery` | global | Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match exp… |
 | `deploy-to-vercel` | global | Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy and give me the link… |
 | `deprecation-and-migration` | global | Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to ano… |
@@ -142,6 +148,7 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `migration` | global | Implement reversible compatibility-safe transitions. Use for schema, data, API, protocol, configuration, or dependency migrations requiring … |
 | `nextjs-saas-feature-scaffold` | codeskill | 在 Next.js SaaS 项目中脚手架新 feature。用于新增 app 页面、Server Action、DB query、shared/domain 组件的完整切片时。 |
 | `observability-and-instrumentation` | global | Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shippin… |
+| `observability-designer` | alirezarezvani/claude-skills | Use when adding metrics, logs and traces, fixing noisy alerts or designing dashboards. SLIs via slo_designer.py, alert tuning, dashboards. |
 | `offers` | coreyhaines31/marketingskills | When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guar… |
 | `onboarding` | coreyhaines31/marketingskills | When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user ment… |
 | `paywalls` | coreyhaines31/marketingskills | When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use when the user mentions… |
@@ -182,10 +189,31 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `runtime-config-source-of-truth` | codeskill | Resolve runtime configuration truth via online env pull -> DB rows -> code fallback chain, and align multi-environment differences with inst… |
 | `saas-tenant-membership` | codeskill | Rules for SaaS multi-tenant membership provisioning. Use when designing or implementing tenant open, owner/admin assignment, or adding users… |
 | `safe-refactor` | global | Restructure code while preserving behavior. Use for extraction, consolidation, ownership moves, or cleanup where verification must bracket s… |
+| `saga-orchestration` | wshobson/agents | Implement saga patterns for distributed transactions and cross-aggregate workflows (2PC unavailable scenarios, compensation design). |
 | `sales-enablement` | coreyhaines31/marketingskills | When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also use when the user me… |
 | `schema` | coreyhaines31/marketingskills | When the user wants to add, fix, or optimize schema markup and structured data on their site. Also use when the user mentions "schema markup… |
 | `security-and-hardening` | global | Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data… |
 | `claude-seo` | coreyhaines31/marketingskills | When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "w… |
+| `security-review` | getsentry/skills | Security review of code changes (OWASP-oriented). Replaces the retired codex-exec wrapper from 2026-12-13 restore. |
+| `gstack` | garrytan/gstack | Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. 整族大包，SKILL.md 为路由器，子技能不单独出现于清单层。 |
+| `egm-bootstrap` | 本机既有（12-14 收编） | Bootstrap directory README.md files across a repository subtree. |
+| `egm-brainstorm` | 本机既有（12-14 收编） | >- |
+| `egm-draft` | 本机既有（12-14 收编） | >- |
+| `egm-drift-report` | 本机既有（12-14 收编） | >- |
+| `egm-lite` | 本机既有（12-14 收编） | >- |
+| `egm-resolve` | 本机既有（12-14 收编） | >- |
+| `egm-review` | 本机既有（12-14 收编） | >- |
+| `egm-review-loop` | 本机既有（12-14 收编） | >- |
+| `writing-beats` | 本机既有（12-14 收编） | Writing, exploit; assemble raw material into a journey of beats, grounding each term befor |
+| `writing-fragments` | 本机既有（12-14 收编） | Writing, explore: mine raw fragments, no structure yet. |
+| `writing-shape` | 本机既有（12-14 收编） | Writing, exploit: shape raw material into an article, paragraph by paragraph. |
+| `writing-for-agents` | 本机既有（12-14 收编） | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md  |
+| `pptx` | 本机既有（12-14 收编） | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, o |
+| `xlsx` | 本机既有（12-14 收编） | Use this skill any time a spreadsheet file is the primary input or output. This means any  |
+| `doc-coauthoring` | 本机既有（12-14 收编） | Guide users through a structured workflow for co-authoring documentation. Use when user wa |
+| `algorithmic-art` | 本机既有（12-14 收编） | Creating algorithmic art using p5.js with seeded randomness and interactive parameter expl |
+| `pptagent` | 本机既有（12-14 收编） | Create and revise editable PowerPoint presentations from a brief using HTML slide sources, |
+| `senior-architect` | alirezarezvani/claude-skills | System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams. |
 | `shadcn-app-components` | codeskill | shadcn SaaS 应用组件模板与三层分层。用于新建 shared 组件、空状态、页面头、工作区布局、或搭建 components/ui + shared + domain 结构时。 |
 | `shipping-and-launch` | global | Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when… |
 | `signup` | coreyhaines31/marketingskills | When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions "signup c… |
