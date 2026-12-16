@@ -197,6 +197,8 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `claude-seo` | coreyhaines31/marketingskills | When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "w… |
 | `security-review` | getsentry/skills | Security review of code changes (OWASP-oriented). Replaces the retired codex-exec wrapper from 2026-12-13 restore. |
 | `gstack` | garrytan/gstack | Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. 整族大包，SKILL.md 为路由器，子技能不单独出现于清单层。 |
+| `wiki-agents-md` | microsoft/skills | 为缺 AGENTS.md 的仓库目录生成 agent 上下文文件（构建/测试/风格/结构/边界），Microsoft 官方 MIT。 |
+| `clone-website` | JCodesMore/ai-website-cloner-template | Rebuild existing web pages as working local code (content/assets/responsive/interactions, incl. Framer); references/ 含 framer-and-motion 与 inspection-guide。 |
 | `fast-anything` | EL4CTEO/fast-anything | Diagnose slow projects in any language (V3): profiling, catching bottlenecks, comparing optimizations before editing. 家族含 fast-optimize/port/verify。 |
 | `fast-optimize` | EL4CTEO/fast-anything | 同一语言内对标定热点做性能改进：算法/缓存/批处理/内存/并发。 |
 | `fast-port` | EL4CTEO/fast-anything | 跨语言移植评估与实施：选目标语言、对比原生扩展与同语言方案。 |

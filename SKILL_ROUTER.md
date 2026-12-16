@@ -298,3 +298,5 @@ python3 ~/Documents/我的代码/skill/scripts/check-skill-coverage.py
 | 性能瓶颈定位 / 优化方案对比 / 跨语言移植 / 移植后行为校验 | `fast-anything`, `fast-optimize`, `fast-port`, `fast-verify` |
 | 高质量生产级代码交付（形式化验证方法） | `100x-engineer` |
 | Rust 移植行为一致性核对 | `rust-anything` |
+| 克隆/复刻既有网页为本地可运行代码（含 Framer/动效站逆向） | `clone-website` |
+| 给项目/目录生成 AGENTS.md（agent 项目上下文文件） | `wiki-agents-md` |
