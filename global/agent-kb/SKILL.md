@@ -67,7 +67,12 @@ python3 "/Users/rui/Documents/我的代码/agent_KB/scripts/kb-retrieve.py" "<�
 
 ## 三、会话防漏收（≥10 轮会话收尾时）
 
-```bash
+```
+
+### 链题拆问（答案跨多页/流程+配置+实例类问题，2026-12-19 v2 实验定论）
+多跳类问题**不要一次问完**：把原问题拆成 2-3 个子查询（如「配置在哪改」/「操作步骤」/「实例口径」）分别跑 kb-retrieve，合并各子查询 top 页再作答；命中弱时按〇b 的口语说法重组子查询。内核不做查询分解（防自创机制红线），拆问是 agent 义务。
+
+bash
 python3 "/Users/rui/Documents/我的代码/agent_KB/scripts/kb-session-audit.py" --dump <会话id前8位>
 python3 "/Users/rui/Documents/我的代码/agent_KB/scripts/kb-session-audit.py" --days 14
 ```
