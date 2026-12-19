@@ -222,6 +222,7 @@ Runtime: `~/.agents/skills`（canonical；本表收录 202）。镜像：`global
 | `doc-coauthoring` | 本机既有（12-14 收编） | Guide users through a structured workflow for co-authoring documentation. Use when user wa |
 | `algorithmic-art` | 本机既有（12-14 收编） | Creating algorithmic art using p5.js with seeded randomness and interactive parameter expl |
 | `pptagent` | 本机既有（12-14 收编） | Create and revise editable PowerPoint presentations from a brief using HTML slide sources, |
+| `hf-dangxiao-ppt-template` | 本机蒸馏（12-19 新建） | 「海锋总党校中青班」联通模板生成售前/上会 PPT：复制模板原页改文本，chrome 锁定，validate 门禁＋PowerPoint 原生验收。 |
 | `senior-architect` | alirezarezvani/claude-skills | System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams. |
 | `shadcn-app-components` | codeskill | shadcn SaaS 应用组件模板与三层分层。用于新建 shared 组件、空状态、页面头、工作区布局、或搭建 components/ui + shared + domain 结构时。 |
 | `shipping-and-launch` | global | Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when… |

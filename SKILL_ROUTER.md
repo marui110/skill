@@ -295,6 +295,7 @@ python3 ~/Documents/我的代码/skill/scripts/check-skill-coverage.py
 | EGM 邮件工作流族（同工具链自动注入） | `egm-bootstrap`, `egm-brainstorm`, `egm-draft`, `egm-drift-report`, `egm-lite`, `egm-resolve`, `egm-review`, `egm-review-loop` |
 | 写作素材/结构族 | `writing-beats`, `writing-fragments`, `writing-shape`, `writing-for-agents` |
 | 办公产出基座（12 bot 共享） | `pptx`, `xlsx`, `doc-coauthoring`, `algorithmic-art`, `pptagent` |
+| 售前模板蒸馏（解决方案＋WorkBuddy） | `hf-dangxiao-ppt-template` |
 | 性能瓶颈定位 / 优化方案对比 / 跨语言移植 / 移植后行为校验 | `fast-anything`, `fast-optimize`, `fast-port`, `fast-verify` |
 | 高质量生产级代码交付（形式化验证方法） | `100x-engineer` |
 | Rust 移植行为一致性核对 | `rust-anything` |

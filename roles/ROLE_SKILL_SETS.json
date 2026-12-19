@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-19",
   "shared": [
     "using-agent-skills",
     "evolve-skills",
@@ -10,7 +10,15 @@
     "pptx",
     "xlsx",
     "doc-coauthoring",
-    "algorithmic-art"
+    "algorithmic-art",
+    "wikiskill-evolve",
+    "wikiskill-maintainer",
+    "wikiskill-proposer",
+    "script-exec-blocked",
+    "search-miss-binary",
+    "spec-literal-execution",
+    "trace-harness-launch-failure",
+    "verify-output-readback"
   ],
   "collab": [
     "dingtalk-shared",
@@ -169,7 +177,8 @@
         "cro",
         "research",
         "senior-architect",
-        "pptagent"
+        "pptagent",
+        "hf-dangxiao-ppt-template"
       ]
     }
   }

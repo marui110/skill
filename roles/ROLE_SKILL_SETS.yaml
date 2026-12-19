@@ -13,6 +13,14 @@ shared:
   - writing-skills
   - agent-kb
   - global-agent-standards
+  - wikiskill-evolve
+  - wikiskill-maintainer
+  - wikiskill-proposer
+  - script-exec-blocked
+  - search-miss-binary
+  - spec-literal-execution
+  - trace-harness-launch-failure
+  - verify-output-readback
 
 # 钉钉协作（本机已在 ~/.agents/skills；单独成包，便于启停）
 collab:
@@ -173,3 +181,4 @@ roles:
       - cro
       - research
       - senior-architect
+      - hf-dangxiao-ppt-template
