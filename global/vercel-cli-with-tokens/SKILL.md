@@ -1,6 +1,8 @@
 ---
 name: vercel-cli-with-tokens
-description: Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login — e.g. "deploy to vercel", "set up vercel", "add environment variables to vercel".
+description: >-
+  Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login — e.g.
+
 metadata:
   author: vercel
   version: "1.0.0"
@@ -351,3 +353,9 @@ Common causes:
 ```bash
 npm install -g vercel
 ```
+
+## 何时使用（触发与边界全文）
+
+"deploy to vercel", "set up vercel", "add environment varia
+
+bles to vercel".

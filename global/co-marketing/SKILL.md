@@ -1,6 +1,8 @@
 ---
 name: co-marketing
-description: "When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. Use when the user says 'co-marketing,' 'partner marketing,' 'joint campaign,' 'who should we partner with,' 'integration marketing,' 'cross-promotion,' 'collaborate with another company,' 'partnership ideas,' or 'co-brand.' For customer referral programs, see referrals. For launch-specific partnerships, see launch."
+description: >-
+  When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities.
+
 metadata:
   version: 2.0.1
 ---
@@ -308,3 +310,9 @@ For implementation, see the [tools registry](../../tools/REGISTRY.md). Key tools
 - **launch** — For product launches with partners; covers co-marketing as a "borrowed channel"
 - **content-strategy** — For content planning including co-created content
 - **sales-enablement** — For partner-facing collateral and enablement materials
+
+## 何时使用（触发与边界全文）
+
+Use when the user says 'co-marketing,' 'partner marketing,' 'joint campaign,' 'who should we partner with,
+
+' 'integration marketing,' 'cross-promotion,' 'collaborate with another company,' 'partnership ideas,' or 'co-brand.' For customer referral programs, see referrals. For launch-specific partnerships, see launch.

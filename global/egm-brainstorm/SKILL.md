@@ -3,11 +3,8 @@ name: egm-brainstorm
 license: Apache-2.0
 disable-model-invocation: true
 description: >-
-  Interactive ideation and brainstorming skill for the Elephant &
-  Goldfish Model (EGM). Helps turn half-baked concepts into structured
-  hypotheses via clarifying questions, review, and iterative refinement.
-  Produces an RFC summary for human review or more detailed design with
-  egm-draft.
+  Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypotheses via clarifying questions, review, and iterative refinement. Produces an RFC
+
 ---
 
 # EGM Brainstorm: Interactive Multi-Lens Ideation & Refinement
@@ -270,3 +267,7 @@ these into Alternatives Considered and has no other source for them.]
     *   **Option 3: `Conclude brainstorming and keep brief for later`**:
         *   Conclude the session gracefully. Remind the user that
             `concepts_brief.md` remains saved for future reference.
+
+## 何时使用（触发与边界全文）
+
+summary for human review or more detailed design with egm-draft.

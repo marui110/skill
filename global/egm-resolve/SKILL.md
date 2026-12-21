@@ -3,10 +3,8 @@ name: egm-resolve
 license: Apache-2.0
 disable-model-invocation: true
 description: >-
-  The Elephant resolution skill. Ingests flat deficiency reports from
-  concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX
-  items via UI multiple-choice gates, and presents interactive
-  negotiation/re-sync checkpoints.
+  The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX items via UI multiple-choice gates, and presents interactive negotiation/re-sync
+
 ---
 
 # Goldfish Review: Resolve
@@ -185,3 +183,7 @@ Interpret the user's action/response as follows:
 3.  **Handoff**: Exit cleanly back to the caller (such as `egm-review-loop`)
     with the count of accepted fixes, contested items, escalated items,
     declined items, and remaining unaddressed issues.
+
+## 何时使用（触发与边界全文）
+
+checkpoints.

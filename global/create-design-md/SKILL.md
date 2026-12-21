@@ -1,6 +1,8 @@
 ---
 name: create-design-md
-description: Create or update a DESIGN.md from an existing product repository or public website (reverse-engineering evidence into a design language). For writing or validating against Google's open DESIGN.md spec / lintable interop, use google-design-md instead. Use when asked to document an interface's design language, reconstruct its visual system, extract design tokens and guidance from current evidence, or give coding agents persistent UI context. Do not modify product source or promote accidental implementation patterns into design decisions.
+description: >-
+  Create or update a DESIGN.md from an existing product repository or public website (reverse-engineering evidence into a design language).
+
 ---
 
 # Create DESIGN.md
@@ -252,3 +254,9 @@ Return:
 - final lint and export results
 
 In URL mode, label the output as a reconstructed draft.
+
+## 何时使用（触发与边界全文）
+
+For writing or validating against Google's open DESIGN.md spec / lintable interop,
+
+use google-design-md instead. Use when asked to document an interface's design language, reconstruct its visual system, extract design tokens and guidance from current evidence, or give coding agents persistent UI context. Do not modify product source or promote accidental implementation patterns into design decisions.

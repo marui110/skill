@@ -1,10 +1,8 @@
 ---
 name: full-delivery-no-shortcuts
 description: >-
-  Enforce 100% / 1:1 task completion with no cut corners. Use when the user
-  asks for full parity, 1:1 alignment, complete implementation, or corrects
-  the agent for shortcuts, stubs, placeholders, or “good enough” delivery;
-  also before claiming any such task is done.
+  Enforce 100% / 1:1 task completion with no cut corners. Use when the user asks for full parity, 1:1 alignment, complete implementation, or corrects the agent for shortcuts, stubs, placeholders, or “good enough” delivery
+
 ---
 
 # Full Delivery · No Shortcuts
@@ -71,3 +69,7 @@ description: >-
 - [ ] 参考默认集是否每一项都有对应实现？
 - [ ] 是否把「做不到」升级成了「不做」而未经用户确认？
 - [ ] 完成声明是否附带对照表 + 验证证据？
+
+## 何时使用（触发与边界全文）
+
+also before claiming any such task is done.

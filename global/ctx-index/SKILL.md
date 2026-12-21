@@ -1,9 +1,7 @@
 ---
 name: ctx-index
-description: |
-  Index a local file or directory into context-mode's persistent FTS5 knowledge base
-  so future ctx_search calls can retrieve focused snippets without rereading raw files.
-  Trigger: /context-mode:ctx-index
+description: >-
+  Index a local file or directory into context-mode's persistent FTS5 knowledge base so future ctx_search calls can retrieve focused snippets without rereading raw files.
 user-invocable: true
 ---
 
@@ -44,3 +42,7 @@ ctx_search({ source: "project:<name>", queries: ["..."] })
 - Do not index dependency directories, build outputs, secrets, or generated artifacts.
 - Prefer `--exclude` or `exclude` for project-specific noisy paths.
 - For broad repos, ask the user before raising `maxFiles` above 500.
+
+## 何时使用（触发与边界全文）
+
+Trigger: /context-mode:ctx-index

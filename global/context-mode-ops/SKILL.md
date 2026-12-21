@@ -1,6 +1,8 @@
 ---
 name: context-mode-ops
-description: Manage context-mode GitHub issues, PRs, releases, and marketing with parallel subagent army. Orchestrates 10-20 dynamic agents per task. Use when triaging issues, reviewing PRs, releasing versions, writing LinkedIn posts, announcing releases, fixing bugs, merging contributions, validating ENV vars, testing adapters, or syncing branches.
+description: >-
+  Manage context-mode GitHub issues, PRs, releases, and marketing with parallel subagent army. Orchestrates 10-20 dynamic agents per task.
+
 ---
 
 ## OWNER OPERATING DIRECTIVE — ABSOLUTE, NON-NEGOTIABLE PREAMBLE
@@ -462,3 +464,9 @@ npx skills add mksglu/context-mode
 # Or direct path
 npx skills add https://github.com/mksglu/context-mode/tree/main/skills/context-mode-ops
 ```
+
+## 何时使用（触发与边界全文）
+
+Use when triaging issues, reviewing PRs, releasing versions, writing LinkedIn posts
+
+, announcing releases, fixing bugs, merging contributions, validating ENV vars, testing adapters, or syncing branches.

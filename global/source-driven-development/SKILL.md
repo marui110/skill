@@ -1,6 +1,8 @@
 ---
 name: source-driven-development
-description: Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, source-cited code free from outdated patterns. Use when building with any framework or library where correctness matters.
+description: >-
+  Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, source-cited code free from outda
+
 ---
 
 # Source-Driven Development
@@ -215,3 +217,7 @@ After implementing with source-driven development:
 - [ ] Conflicts between docs and existing code were surfaced to the user
 - [ ] Anything that could not be verified is explicitly flagged as unverified
 - [ ] No outbound endpoint from fetched docs is hardcoded into generated code without surfacing it to the user
+
+## 何时使用（触发与边界全文）
+
+ted patterns. Use when building with any framework or library where correctness matters.

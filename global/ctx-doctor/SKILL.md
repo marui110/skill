@@ -1,9 +1,7 @@
 ---
 name: ctx-doctor
-description: |
-  Run context-mode diagnostics. Checks runtimes, hooks, FTS5,
-  plugin registration, npm and marketplace versions.
-  Trigger: /context-mode:ctx-doctor
+description: >-
+  Run context-mode diagnostics. Checks runtimes, hooks, FTS5, plugin registration, npm and marketplace versions.
 user-invocable: true
 ---
 
@@ -20,3 +18,7 @@ Run diagnostics and display results directly in the conversation.
    CLI="<PLUGIN_ROOT>/cli.bundle.mjs"; [ ! -f "$CLI" ] && CLI="<PLUGIN_ROOT>/build/cli.js"; node "$CLI" doctor
    ```
    Re-display results verbatim with the same `[OK]`/`[FAIL]`/`[WARN]` prefixes.
+
+## 何时使用（触发与边界全文）
+
+Trigger: /context-mode:ctx-doctor

@@ -1,10 +1,8 @@
 ---
 name: dingtalk-aicard
-description: >
-  Create, edit, and validate DingTalk AI Card (A2UI) JSON files offline.
-  Use for cards built from requirements or images, structural protocol errors,
-  and named component or function contract lookup through native DWS commands.
-  Send a card to the current user only when a preview is requested.
+description: >-
+  Create, edit, and validate DingTalk AI Card (A2UI) JSON files offline. Use for cards built from requirements or images, structural protocol errors, and named component or function contract lookup through native DWS com
+
 metadata:
   cli_version: ">=0.2.14"
   category: product
@@ -129,3 +127,7 @@ Creation starts in PROCESSING. Update with `dws chat message update-a2ui-card --
 After sending, use the available readback capability under the same profile and target to identify this exact card from returned instance/message identifiers. Generic card text and a nearby timestamp are not sufficient. Report request acceptance, same-target readback, client rendering and interaction separately. If readback is unavailable or inconclusive, mark it unverified; do not claim the user received or correctly rendered the card from API acceptance alone.
 
 Report the file, checks actually run, and delivery result when requested. Local validation and request acceptance do not prove client rendering.
+
+## 何时使用（触发与边界全文）
+
+mands. Send a card to the current user only when a preview is requested.

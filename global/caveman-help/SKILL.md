@@ -1,9 +1,7 @@
 ---
 name: caveman-help
-description: >
-  Quick-reference card for all caveman modes, skills, and commands.
-  One-shot display, not a persistent mode. Trigger: /caveman-help,
-  "caveman help", "what caveman commands", "how do I use caveman".
+description: >-
+  Quick-reference card for all caveman modes, skills, and commands. One-shot display, not a persistent mode.
 ---
 
 # Caveman Help
@@ -61,3 +59,7 @@ Resolution: env var > config file > `full`.
 ## More
 
 Full docs: https://github.com/JuliusBrussee/caveman
+
+## 何时使用（触发与边界全文）
+
+Trigger: /caveman-help, "caveman help", "what caveman commands", "how do I use caveman".

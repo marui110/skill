@@ -1,6 +1,8 @@
 ---
 name: deprecation-and-migration
-description: Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dropping a column without downtime (expand/contract). Use when deciding whether to maintain or sunset existing code.
+description: >-
+  Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another.
+
 ---
 
 # Deprecation and Migration
@@ -250,3 +252,9 @@ After a database schema migration:
 - [ ] Old and new code are both valid against the schema at every deploy step
 - [ ] Each migration has a tested down path; backfills run in throttled batches
 - [ ] Destructive steps (drop/rename) ship in their own deploy after no code references the old shape
+
+## 何时使用（触发与边界全文）
+
+Use when migrating a database schema in production, such as renaming or dr
+
+opping a column without downtime (expand/contract). Use when deciding whether to maintain or sunset existing code.

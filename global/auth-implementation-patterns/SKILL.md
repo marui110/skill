@@ -1,6 +1,8 @@
 ---
 name: auth-implementation-patterns
-description: Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing APIs, or debugging security issues.
+description: >-
+  Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems.
+
 ---
 
 # Authentication & Authorization Implementation Patterns
@@ -81,3 +83,9 @@ Detailed pattern documentation lives in `references/details.md`. Read that file 
 - **Insecure Password Reset**: Use secure tokens with expiration
 - **No Rate Limiting**: Vulnerable to brute force
 - **Trusting Client Data**: Always validate on server
+
+## 何时使用（触发与边界全文）
+
+Use when implementing auth systems, securing APIs, or debugging secur
+
+ity issues.

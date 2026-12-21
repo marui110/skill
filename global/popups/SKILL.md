@@ -1,6 +1,8 @@
 ---
 name: popups
-description: When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also use when the user mentions "exit intent," "popup conversions," "modal optimization," "lead capture popup," "email popup," "announcement banner," "overlay," "collect emails with a popup," "exit popup," "scroll trigger," "sticky bar," or "notification bar." Use this for any overlay or interrupt-style conversion element. For forms outside of popups, see cro. For general page conversion optimization, see cro.
+description: >-
+  When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes.
+
 metadata:
   version: 2.0.1
 ---
@@ -451,3 +453,9 @@ Ideas to A/B test with expected outcomes
 - **cro**: For optimizing the form inside the popup and the page around it
 - **emails**: For what happens after popup conversion
 - **ab-testing**: For testing popup variations
+
+## 何时使用（触发与边界全文）
+
+Also use when the user mentions "exit intent," "popup conversions," "modal optimization," "lead capture p
+
+opup," "email popup," "announcement banner," "overlay," "collect emails with a popup," "exit popup," "scroll trigger," "sticky bar," or "notification bar." Use this for any overlay or interrupt-style conversion element. For forms outside of popups, see cro. For general page conversion optimization, see cro.

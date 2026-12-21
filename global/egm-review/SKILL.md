@@ -3,10 +3,8 @@ name: egm-review
 license: Apache-2.0
 disable-model-invocation: true
 description: >-
-  Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM
-  process to perform design document reviews. Executes five review phases:
-  Initial Zoom Out Review, Comprehension Review, Design Critique, Intermediate
-  Zoom Out Review, and Implementation Readiness.
+  Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews.
+
 ---
 
 # Review, Validation & Automated Remediation
@@ -99,3 +97,9 @@ Conclude each stage (unless `uninterrupted`) by notifying the user of the report
 * **Resolution Semantics (Option 1 in Stages 7 & 9)**: Run [egm-resolve](../egm-resolve/SKILL.md) in-thread on `FeatureRange` (`critic_report.md` or `goldfish_review_report.md`) or `DetailedRange` (`implementation_readiness_report.md` or `goldfish_review_report.md`) to classify findings (`PROPOSE FIX`, `CONTEST`, `ESCALATE`, `DECLINE`), write `goldfish_review_report.md`, apply approved edits to `TargetFile`, re-read `TargetFile` for shifted line bounds, then advance to Stage 8 (Stage 7) or conclude the review session (Stage 9), or re-run the current stage (**max 1 re-audit**).
 * **Pause & Resume (Manual Doc Updates)**: Confirm in chat that review is paused for manual edits and yield immediately. When edits are done, re-read `TargetFile` for line shifts, apply Step 1.3 to newly added links if Step 1.3 has run, and re-run the current stage (**max 1 re-audit per stage**; on a second manual-update request, note the cap is reached, record residual findings as accepted trade-offs, auto-bind Option 0, and advance).
 * **Graceful Halt (`Pause Review`)**: Halt immediately with zero tools, keeping all report files.
+
+## 何时使用（触发与边界全文）
+
+Executes five review phases: Initial Zoom Out Review, Comprehension Review, Design Critique, Intermediate
+
+Zoom Out Review, and Implementation Readiness.

@@ -1,6 +1,8 @@
 ---
 name: improve-ui
-description: Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-contained implementation plans for another agent. Strictly read-only on product source. Use when asked to review, refine, improve, or clean up an interface without replacing its identity; investigate design-system drift; or prepare a design handoff.
+description: >-
+  Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-contained implementation plans for another agent. Strictly read-only on product source. Use when asked to r
+
 ---
 
 # Improve UI
@@ -114,3 +116,7 @@ Before writing, re-open every cited source, record the current commit when avail
 Do not invent values when the repository provides a token or component contract. Introduce a primitive only after proving why the existing system cannot express the decision and which consumers should share it.
 
 If asked to reconcile, recheck existing plans against current source and documented decisions; update stale evidence, affected surfaces, and status.
+
+## 何时使用（触发与边界全文）
+
+eview, refine, improve, or clean up an interface without replacing its identity; investigate design-system drift; or prepare a design handoff.

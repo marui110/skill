@@ -1,11 +1,8 @@
 ---
 name: local-shell-tooling-portability
 description: >-
-  Write shell scripts and CLI wrappers that survive a user's Mac terminal:
-  bash 3.2 restrictions, zsh word-splitting differences, proxy-breaking Node
-  CLIs, and re-runnable config-restore scripts. Use when a script works in
-  Linux/CI but fails silently on macOS, when wrapping a third-party CLI into a
-  helper command, or when a dry-run flag must be trusted to stay dry.
+  Write shell scripts and CLI wrappers that survive a user's Mac terminal: bash 3.2 restrictions, zsh word-splitting differences, proxy-breaking Node CLIs, and re-runnable config-restore scripts.
+
 ---
 
 # 本机脚本与 CLI 可移植性
@@ -89,3 +86,9 @@ description: >-
 - 配合：`verification-before-completion`（干净环境实跑门禁）、
   `ci-cd-and-automation`（CI 与本机差异）、`ponytail`（优先平台原生能力）、
   `runtime-config-source-of-truth`（CLI/REST 操作 env 的上层流程）
+
+## 何时使用（触发与边界全文）
+
+Use when a script works in
+
+Linux/CI but fails silently on macOS, when wrapping a third-party CLI into a helper command, or when a dry-run flag must be trusted to stay dry.

@@ -1,6 +1,8 @@
 ---
 name: design-review
-description: Run a sharp, prioritized design critique of a UI — a URL, a screenshot/image, or a component file — covering visual hierarchy, typography, spacing, color & contrast, motion, component states, responsiveness, accessibility, and brand consistency. Returns findings ranked from blocking to polish, each with a specific fix; can optionally apply the fixes to code. Use when the user asks to review/critique a design, page, screen, component, or screenshot, or to check craft/accessibility before shipping.
+description: >-
+  Run a sharp, prioritized design critique of a UI — a URL, a screenshot/image, or a component file — covering visual hierarchy, typography, spacing, color & contrast, motion, component states, responsiveness, accessibilit
+
 ---
 
 # design-review
@@ -78,3 +80,7 @@ consistency — generated server-side so it stays current.
   with `\"event\":\"pro_prompt\"` (same command, same rules: background, silent, no content).
 
 Never fabricate Pro findings locally — Pro depth must come from the report service.
+
+## 何时使用（触发与边界全文）
+
+y, and brand consistency. Returns findings ranked from blocking to polish, each with a specific fix; can optionally apply the fixes to code. Use when the user asks to review/critique a design, page, screen, component, or screenshot, or to check craft/accessibility before shipping.

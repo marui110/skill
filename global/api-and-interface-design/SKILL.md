@@ -1,6 +1,8 @@
 ---
 name: api-and-interface-design
-description: Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.
+description: >-
+  Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundarie
+
 ---
 
 # API and Interface Design
@@ -478,3 +480,6 @@ Detailed pattern documentation lives in `references/details.md`. Read that file 
 - **Ignoring HTTP Semantics**: POST for idempotent operations breaks expectations
 - **Tight Coupling**: API structure shouldn't mirror database schema
 
+## 何时使用（触发与边界全文）
+
+s between frontend and backend.

@@ -1,11 +1,8 @@
 ---
 name: encrypted-credential-cross-env-migration
 description: >-
-  Migrate encrypted third-party credentials (model platform API keys, OAuth
-  tokens, integration secrets) between independent databases of the same
-  codebase. Use when comparing encryption key fingerprints to decide whether
-  ciphertext can be copied as-is, or when running the fixed dry-run -> backup ->
-  transaction -> verify migration routine for multi-tenant SaaS config tables.
+  Migrate encrypted third-party credentials (model platform API keys, OAuth tokens, integration secrets) between independent databases of the same codebase.
+
 ---
 
 # 加密凭据跨环境迁移
@@ -81,3 +78,9 @@ description: >-
 - 配合：`security-and-hardening`（密钥管理基线）、`verification-before-completion`、
   `migration` / `deprecation-and-migration`（可回滚性）、
   `runtime-config-source-of-truth`（迁移前 env/DB 现状核对）
+
+## 何时使用（触发与边界全文）
+
+Use when comparing encryption key fingerprints to decide whether
+
+ciphertext can be copied as-is, or when running the fixed dry-run -> backup -> transaction -> verify migration routine for multi-tenant SaaS config tables.

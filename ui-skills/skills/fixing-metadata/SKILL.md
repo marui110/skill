@@ -1,10 +1,8 @@
 ---
 name: fixing-metadata
-description: >
-  Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph
-  tags, Twitter cards, favicons, JSON-LD structured data, and robots directives. Use when adding
-  SEO metadata, fixing social share previews, reviewing Open Graph tags, setting up canonical URLs,
-  or shipping new pages that need correct meta tags.
+description: >-
+  Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD structured data, and robots directives.
+
 version: 1.0.1
 license: MIT
 ---
@@ -110,3 +108,9 @@ Reference these guidelines when:
 - verify social cards on a real URL, not localhost
 - prefer stable, boring metadata over clever or dynamic
 - keep diffs minimal and scoped to metadata only
+
+## 何时使用（触发与边界全文）
+
+Use when adding SEO metadata, fixing socia
+
+l share previews, reviewing Open Graph tags, setting up canonical URLs, or shipping new pages that need correct meta tags.

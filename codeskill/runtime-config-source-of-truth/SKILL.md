@@ -1,12 +1,8 @@
 ---
 name: runtime-config-source-of-truth
 description: >-
-  Resolve runtime configuration truth via online env pull -> DB rows -> code
-  fallback chain, and align multi-environment differences with instance-level
-  single-point overrides instead of flipping product switches. Use when config
-  changes do not take effect, two environments behave differently, an env panel
-  shows no variable but code reads a value, or batch-editing hosted platform env
-  (proxy-breaking CLI, REST API fallback).
+  Resolve runtime configuration truth via online env pull -> DB rows -> code fallback chain, and align multi-environment differences with instance-level single-point overrides instead of flipping product switches. Use when
+
 ---
 
 # 运行时配置真相来源
@@ -73,3 +69,7 @@ description: >-
 - 知识库 playbook：`agent_KB/playbooks/runtime-config-source-of-truth.md`
 - 配合：`vercel-post-deploy-verify`、`vercel-cli-with-tokens`、`deploy-to-vercel`、
   `prod-error-layered-triage`（本 skill 解决其 L2 层）、`local-shell-tooling-portability`
+
+## 何时使用（触发与边界全文）
+
+config changes do not take effect, two environments behave differently, an env panel shows no variable but code reads a value, or batch-editing hosted platform env (proxy-breaking CLI, REST API fallback).

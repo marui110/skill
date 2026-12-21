@@ -1,11 +1,8 @@
 ---
 name: prod-error-layered-triage
 description: >-
-  Triage production errors by layer before touching code: client stale JS,
-  runtime env, data/dialect, build/minifier. Use when production shows a
-  sanitized shell error (Minified React error #441, site-wide 500, Server
-  Action TypeError) that dev cannot reproduce, or when errors appear right
-  after a deploy and you must decide rollback vs cache vs real fault.
+  Triage production errors by layer before touching code: client stale JS, runtime env, data/dialect, build/minifier.
+
 ---
 
 # 生产报错分层分流
@@ -65,3 +62,9 @@ description: >-
 - 知识库 playbook：`agent_KB/playbooks/prod-error-layered-triage.md`
 - 配合：`systematic-debugging` / `debugging-and-error-recovery`（定层后深入）、
   `vercel-post-deploy-verify`（L2 托管侧）、`verification-before-completion`（修复后验收）
+
+## 何时使用（触发与边界全文）
+
+Use when production shows a sanitized shell error (Minified React error #441, site-wide 500, Server Acti
+
+on TypeError) that dev cannot reproduce, or when errors appear right after a deploy and you must decide rollback vs cache vs real fault.

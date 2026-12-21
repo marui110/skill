@@ -1,6 +1,8 @@
 ---
 name: google-design-md
-description: Write or validate a DESIGN.md that follows Google's open DESIGN.md format (google-labs-code/design.md, alpha). Use when asked for a machine-readable design system file — colors, typography, rounded, spacing tokens plus prose — readable by Stitch, aistudio and coding agents, and checkable with `npx @google/design.md lint`. Prefer this over create-design-md when the project must interop with the DESIGN.md spec or a lintable file is required.
+description: >-
+  Write or validate a DESIGN.md that follows Google's open DESIGN.md format (google-labs-code/design.md, alpha).
+
 metadata:
   author: Google Labs (vendored spec + examples)
   origin: https://github.com/google-labs-code/design.md
@@ -35,3 +37,9 @@ A DESIGN.md is one file: YAML frontmatter carries machine-readable tokens, the b
 - The spec is **alpha**: token set and lint rules may change; re-vendor from upstream before relying on new syntax.
 - Do not silently rewrite a project's existing DESIGN.md into this format unless asked — frontmatter renames break Stitch/AI Studio ingestion.
 - Prose sections (Overview, Colors rationale, Do/Don't) stay in the body; do not move rationale into frontmatter.
+
+## 何时使用（触发与边界全文）
+
+Use when asked for a machine-readable design system file — colors, typography, rounded, spacing tokens plus p
+
+rose — readable by Stitch, aistudio and coding agents, and checkable with `npx @google/design.md lint`. Prefer this over create-design-md when the project must interop with the DESIGN.md spec or a lintable file is required.

@@ -1,16 +1,8 @@
 ---
 name: chrome-extensions
-description: >
-  Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill
-  whenever the user asks to create, modify, debug, or understand Chrome browser extensions,
-  add-ons, or anything involving the Chrome Extensions API. Trigger on mentions of: 'Chrome
-  extension', 'browser extension', 'manifest.json', 'content script', 'service worker' (in
-  browser context), 'popup' (in browser extension context), 'side panel', 'chrome.* API',
-  'declarativeNetRequest', 'omnibox', 'context menu' (in extension context), 'userScripts',
-  'user script', 'script manager', or any request to build functionality that integrates with
-  the Chrome browser UI. Also trigger for publishing to the Chrome Web Store: 'publish
-  extension', preparing an extension for publishing, responding to a review rejection, writing
-  permission justifications, or drafting a privacy policy.
+description: >-
+  Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, modify, debug, or understand Chrome browser extensions, add-ons, or anything involving the Chrome E
+
 ---
 
 # Chrome Extensions
@@ -528,3 +520,7 @@ Verify EVERY item before delivering:
 - [ ] `host_permissions` scoped to specific domains (not `<all_urls>` unless needed)
 - [ ] `return true` in `onMessage` listeners with async responses
 - [ ] Any use of `"tab"` in `chrome.contextMenus` `contexts` requires Chrome M150+
+
+## 何时使用（触发与边界全文）
+
+xtensions API. Trigger on mentions of: 'Chrome extension', 'browser extension', 'manifest.json', 'content script', 'service worker' (in browser context), 'popup' (in browser extension context), 'side panel', 'chrome.* API', 'declarativeNetRequest', 'omnibox', 'context menu' (in extension context), 'userScripts', 'user script', 'script manager', or any request to build functionality that integrates with the Chrome browser UI. Also trigger for publishing to the Chrome Web Store: 'publish extension', preparing an extension for publishing, responding to a review rejection, writing permission justifications, or drafting a privacy policy.

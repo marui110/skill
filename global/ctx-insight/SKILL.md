@@ -1,10 +1,8 @@
 ---
 name: ctx-insight
-description: |
-  Open the context-mode Insight dashboard in your default browser.
-  Insight is the hosted analytics layer for AI-assisted engineering teams —
-  per-engineer productive rate, retry waste, blocker detection, role-narrowed views.
-  Trigger: /context-mode:ctx-insight
+description: >-
+  Open the context-mode Insight dashboard in your default browser. Insight is the hosted analytics layer for AI-assisted engineering teams — per-engineer productive rate, retry waste, blocker detection, role-narrowed vie
+
 user-invocable: true
 ---
 
@@ -22,3 +20,7 @@ Open the hosted Insight dashboard in the user's default browser.
    - "Insight opened at https://context-mode.com/insight"
    - The landing page at context-mode.com/insight is the single source of truth for sign-in and pricing details.
    - If the browser did not open automatically, share the URL so they can open it manually.
+
+## 何时使用（触发与边界全文）
+
+ws. Trigger: /context-mode:ctx-insight

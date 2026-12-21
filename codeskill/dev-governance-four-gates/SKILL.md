@@ -1,12 +1,8 @@
 ---
 name: dev-governance-four-gates
 description: >-
-  Four hard gates for code work: risk tier before coding, separation of
-  powers (no self-acceptance), hard CI gates with honest untested boundaries,
-  and fuse after two consecutive identical failures. Use when starting any
-  non-trivial code task, multi-agent orchestration, high-risk changes
-  (money/security/auth/prod), repeated test failures, or when the user
-  mentions 风险级别 / 三权分立 / 硬门禁 / 熔断 / 禁止自己验收.
+  Four hard gates for code work: risk tier before coding, separation of powers (no self-acceptance), hard CI gates with honest untested boundaries, and fuse after two consecutive identical failures. Use when starting any n
+
 ---
 
 # 代码开发四门禁（风险 · 三权 · 门禁 · 熔断）
@@ -95,3 +91,7 @@ description: >-
 ## 权威记忆
 
 agent_KB：`memory/2026-12-14-代码开发四门禁-风险三权门禁熔断.md`
+
+## 何时使用（触发与边界全文）
+
+on-trivial code task, multi-agent orchestration, high-risk changes (money/security/auth/prod), repeated test failures, or when the user mentions 风险级别 / 三权分立 / 硬门禁 / 熔断 / 禁止自己验收.

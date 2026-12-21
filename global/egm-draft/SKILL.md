@@ -3,10 +3,8 @@ name: egm-draft
 license: Apache-2.0
 disable-model-invocation: true
 description: >-
-  Drafts a design document section-by-section using the concepts brief from
-  egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM)
-  feature flow. Use when you are ready to write a design doc after aligning on
-  requirements + solution.
+  Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM) feature flow.
+
 ---
 
 # Design Drafting (Document Construction)
@@ -321,3 +319,9 @@ strictly:
     `<DESIGN_PATH>` with the host's command form (for example
     `/egm:egm-review <DESIGN_PATH>` in Claude Code and agy CLI, or the skill
     picker in Codex).
+
+## 何时使用（触发与边界全文）
+
+Use when you are ready to write a design doc
+
+after aligning on requirements + solution.

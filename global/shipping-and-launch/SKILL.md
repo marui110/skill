@@ -1,6 +1,8 @@
 ---
 name: shipping-and-launch
-description: Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.
+description: >-
+  Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping.
+
 ---
 
 # Shipping and Launch
@@ -334,3 +336,9 @@ After deploying:
 For every shipped service:
 
 - [ ] Error budget policy in place: know what action to take when budget drops below 20% and when it's exhausted
+
+## 何时使用（触发与边界全文）
+
+Use when you need a pre-launch checklist, when setting up monitoring, when planning a st
+
+aged rollout, or when you need a rollback strategy.

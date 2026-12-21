@@ -3,10 +3,8 @@ name: egm-drift-report
 license: Apache-2.0
 disable-model-invocation: true
 description: >-
-  Runs drift detection on all design documents to check for document and
-  code consistency. Produces an actionable report with differences. Use when the
-  user asks to detect drift or check for consistency across all design documents
-  or READMEs in a directory.
+  Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences.
+
 ---
 
 # Detect Drift In Designs and Code
@@ -65,3 +63,9 @@ implement the specifications described by those designs or READMEs.
         of the code, not relying on memory.
     -   Process the files sequentially to ensure the tool output buffer doesn't
         overflow.
+
+## 何时使用（触发与边界全文）
+
+Use when the user asks to detect drift or check for consistency across all design d
+
+ocuments or READMEs in a directory.

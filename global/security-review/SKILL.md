@@ -1,6 +1,8 @@
 ---
 name: security-review
-description: Security code review for vulnerabilities. Use when asked to "security review", "find vulnerabilities", "check for security issues", "audit security", "OWASP review", or review code for injection, XSS, authentication, authorization, cryptography issues. Provides systematic review with confidence-based reporting.
+description: >-
+  Security code review for vulnerabilities. Use when asked to "security review", "find vulnerabilities", "check for security issues", "audit security", "OWASP review", or review code for injection, XSS, authentication, aut
+
 allowed-tools: Read Grep Glob Bash Task
 license: LICENSE
 ---
@@ -302,3 +304,7 @@ If no vulnerabilities found, state: "No high-confidence vulnerabilities identifi
 
 ### Infrastructure (`infrastructure/`)
 - `docker.md` - Container security
+
+## 何时使用（触发与边界全文）
+
+horization, cryptography issues. Provides systematic review with confidence-based reporting.

@@ -1,6 +1,8 @@
 ---
 name: onboarding
-description: When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions "onboarding flow," "activation rate," "user activation," "first-run experience," "empty states," "onboarding checklist," "aha moment," "new user experience," "users aren't activating," "nobody completes setup," "low activation rate," "users sign up but don't use the product," "time to value," or "first session experience." Use this whenever users are signing up but not sticking around. For signup/registration optimization, see signup. For ongoing email sequences, see emails.
+description: >-
+  When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value.
+
 metadata:
   version: 2.0.1
 ---
@@ -259,3 +261,9 @@ When recommending experiments, consider tests for:
 - **emails**: For onboarding email series
 - **paywalls**: For converting to paid during/after onboarding
 - **ab-testing**: For testing onboarding changes
+
+## 何时使用（触发与边界全文）
+
+Also use when the user mentions "onboarding flow," "activation rate," "user activation," "first-run experie
+
+nce," "empty states," "onboarding checklist," "aha moment," "new user experience," "users aren't activating," "nobody completes setup," "low activation rate," "users sign up but don't use the product," "time to value," or "first session experience." Use this whenever users are signing up but not sticking around. For signup/registration optimization, see signup. For ongoing email sequences, see emails.

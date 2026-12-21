@@ -1,6 +1,8 @@
 ---
 name: "observability-designer"
-description: "Use when adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards. Designs SLIs with slo_designer.py, tunes alerts with alert_optimizer.py and generates dashboards with dashboard_generator.py."
+description: >-
+  Use when adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards. Designs SLIs with slo_designer.py, tunes alerts with alert_optimizer.py and generates dashboards with dashboard_generato
+
 ---
 
 # Observability Designer (POWERFUL)
@@ -278,3 +280,7 @@ Load these only when the task needs them.
 - [references/alert_design_patterns.md](references/alert_design_patterns.md) — Alert Design Patterns: A Guide to Effective Alerting
 - [references/dashboard_best_practices.md](references/dashboard_best_practices.md) — Dashboard Best Practices: Design for Insight and Action
 - [references/slo_cookbook.md](references/slo_cookbook.md) — SLO Cookbook: A Practical Guide to Service Level Objectives
+
+## 何时使用（触发与边界全文）
+
+r.py.

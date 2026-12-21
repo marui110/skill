@@ -1,6 +1,8 @@
 ---
 name: "senior-architect"
-description: "System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams. Load whenever the user asks should we split, which database, will it scale, or wants an ADR."
+description: >-
+  System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams.
+
 ---
 
 # Senior Architect
@@ -456,3 +458,8 @@ Maintained by [@jeffallan](https://github.com/jeffallan), Principal Consultant a
 
 [Documentation](https://jeffallan.github.io/claude-skills/skills/api-architecture/architecture-designer/)
 
+## 何时使用（触发与边界全文）
+
+Load whenever the user asks should we split, which database, will it scale, or w
+
+ants an ADR.

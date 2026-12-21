@@ -3,12 +3,8 @@ name: egm-lite
 license: Apache-2.0
 disable-model-invocation: true
 description: >-
-  Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol
-  for small, rapid iterations, specification revisions, code refactors, and
-  bug fixes. Use when the user invokes /egm-lite, issues a phase command
-  (checklist, exec, review, goldfish), or resolves a subagent review response.
-  Don't use for large multi-component features requiring a formal design doc
-  (use egm-brainstorm).
+  Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes.
+
 ---
 
 # EGM-Lite: Rapid Ad-Hoc Engineering Protocol
@@ -432,3 +428,9 @@ modify repository files in this section.
         no fixes remain, to confirm completion in chat).
 
     *(Model Rule: Halt for user response.)*
+
+## 何时使用（触发与边界全文）
+
+Use when the user invokes /egm-lite, issues a phase command (check
+
+list, exec, review, goldfish), or resolves a subagent review response. Don't use for large multi-component features requiring a formal design doc (use egm-brainstorm).

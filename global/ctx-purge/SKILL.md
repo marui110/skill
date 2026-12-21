@@ -1,9 +1,7 @@
 ---
 name: ctx-purge
-description: |
-  Purge the context-mode knowledge base. Permanently deletes all indexed content
-  and resets session stats. This is destructive and cannot be undone.
-  Trigger: /context-mode:ctx-purge
+description: >-
+  Purge the context-mode knowledge base. Permanently deletes all indexed content and resets session stats. This is destructive and cannot be undone.
 user-invocable: true
 ---
 
@@ -47,3 +45,7 @@ Permanently deletes session data for this project. Two scopes are supported (iss
 - `ctx_stats` is read-only — shows statistics only.
 - `/clear` and `/compact` do NOT affect any context-mode data.
 - There is no undo. Re-index content if you need it again.
+
+## 何时使用（触发与边界全文）
+
+Trigger: /context-mode:ctx-purge

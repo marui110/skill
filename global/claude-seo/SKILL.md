@@ -1,6 +1,8 @@
 ---
 name: claude-seo
-description: "Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (crawlability, indexability, Core Web Vitals with INP), schema markup, content quality (E-E-A-T), image optimization, sitemap analysis, and GEO for AI Overviews/ChatGPT/Perplexity. Industry detection for SaaS, e-commerce, local, publishers, agencies. Triggers on: SEO, audit, schema, Core Web Vitals, sitemap, E-E-A-T, AI Overviews, GEO, technical SEO, content quality, page speed. Use this hub only when the SEO domain is clear and the requested workflow is not; otherwise use the specific seo-* skill."
+description: >-
+  Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (crawlability, indexability, Core Web Vitals with INP), schema markup, content quality (E-E-A-T), image o
+
 user-invocable: true
 argument-hint: "[command] [url]"
 license: MIT
@@ -347,3 +349,7 @@ For parallel analysis during audits:
 内容类：seo-content / seo-content-brief / seo-cluster / seo-plan / seo-sxo
 渠道类：seo-backlinks / seo-bing / seo-google / seo-local / seo-maps / seo-ecommerce / seo-shopify / seo-programmatic / seo-hreflang / seo-competitor-pages
 数据类：seo-dataforseo / seo-posthog / seo-drift / seo-flow / seo-image-gen / seo-agentic
+
+## 何时使用（触发与边界全文）
+
+ptimization, sitemap analysis, and GEO for AI Overviews/ChatGPT/Perplexity. Industry detection for SaaS, e-commerce, local, publishers, agencies. Triggers on: SEO, audit, schema, Core Web Vitals, sitemap, E-E-A-T, AI Overviews, GEO, technical SEO, content quality, page speed. Use this hub only when the SEO domain is clear and the requested workflow is not; otherwise use the specific seo-* skill.

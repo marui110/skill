@@ -1,6 +1,8 @@
 ---
 name: revops
-description: "When the user wants help with revenue operations, lead lifecycle management, or marketing-to-sales handoff processes. Also use when the user mentions 'RevOps,' 'revenue operations,' 'lead scoring,' 'outbound pipeline stages,' 'lead routing,' 'MQL,' 'SQL,' 'pipeline stages,' 'deal desk,' 'CRM automation,' 'marketing-to-sales handoff,' 'data hygiene,' 'leads aren't getting to sales,' 'pipeline management,' 'lead qualification,' or 'when should marketing hand off to sales.' Use this for anything involving the systems and processes that connect marketing to revenue. For cold outreach emails, see cold-email. For email drip campaigns, see emails. For pricing decisions, see pricing."
+description: >-
+  When the user wants help with revenue operations, lead lifecycle management, or marketing-to-sales handoff processes.
+
 metadata:
   version: 2.2.2
 ---
@@ -347,3 +349,9 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 - **analytics**: For tracking pipeline metrics and attribution
 - **launch**: For go-to-market launch planning
 - **sales-enablement**: For sales collateral, decks, and objection handling
+
+## 何时使用（触发与边界全文）
+
+Also use when the user mentions 'RevOps,' 'revenue operations,' 'lead scoring,' 'outbound pipeline sta
+
+ges,' 'lead routing,' 'MQL,' 'SQL,' 'pipeline stages,' 'deal desk,' 'CRM automation,' 'marketing-to-sales handoff,' 'data hygiene,' 'leads aren't getting to sales,' 'pipeline management,' 'lead qualification,' or 'when should marketing hand off to sales.' Use this for anything involving the systems and processes that connect marketing to revenue. For cold outreach emails, see cold-email. For email drip campaigns, see emails. For pricing decisions, see pricing.

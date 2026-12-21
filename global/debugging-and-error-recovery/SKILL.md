@@ -1,6 +1,8 @@
 ---
 name: debugging-and-error-recovery
-description: Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root cause rather than guessing.
+description: >-
+  Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error.
+
 ---
 
 # Debugging and Error Recovery
@@ -298,3 +300,9 @@ After fixing a bug:
 - [ ] All existing tests pass
 - [ ] Build succeeds
 - [ ] The original bug scenario is verified end-to-end
+
+## 何时使用（触发与边界全文）
+
+Use when you need to figure ou
+
+t what broke and why — a systematic approach to finding and fixing the root cause rather than guessing.
